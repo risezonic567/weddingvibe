@@ -320,7 +320,7 @@ export const venues = [
   location: 'Bujara, Sisarma Road, Udaipur',
   capacity: '50 - 250 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 150,
   priceIncludes: [
     'Heritage terrace and garden spaces',
@@ -347,7 +347,7 @@ export const venues = [
   location: 'Lake Bagela, Nagda, Eklingji, Udaipur',
   capacity: '250 - 500 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 250,
   priceIncludes: [
     'Indoor hall for weddings',
@@ -379,7 +379,7 @@ export const venues = [
   location: 'Rani Road, near Sajjangarh Bio Park, Udaipur',
   capacity: '60 - 600 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 300,
   priceIncludes: [
     'Several lawns, decks and gardens',
@@ -416,7 +416,7 @@ export const venues = [
   location: 'Haridas Ji Ki Magri, Lake Pichola, Udaipur',
   capacity: '25 - 800 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 400,
   priceIncludes: [
     'Palace lawn, garden and poolside settings',
@@ -452,7 +452,7 @@ export const venues = [
   location: 'Lake Pichola, Udaipur',
   capacity: '50 - 500 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 300,
   priceIncludes: [
     'Island palace lawn, terrace and poolside settings',
@@ -486,7 +486,7 @@ export const venues = [
   location: 'NH 8, Leelera, Kotri Ka Dhana, Udaipur',
   capacity: '1250 - 1500 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 1250,
   priceIncludes: [
     'Combined hall and lawn for large weddings',
@@ -517,7 +517,7 @@ export const venues = [
   location: 'Balicha, near IIM, Udaipur-Ahmedabad Highway',
   capacity: '500 - 800 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 500,
   priceIncludes: [
     'Banquet and lawn space for large weddings',
@@ -549,7 +549,7 @@ export const venues = [
   location: 'Lake Pichola, outside Chandpole, Udaipur',
   capacity: '10 - 750 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 500,
   priceIncludes: [
     'Palace courtyard, terrace and indoor halls',
@@ -587,7 +587,7 @@ export const venues = [
   location: 'NH8, near Eklingji Temple, Delwara, Udaipur',
   capacity: '80 - 150 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 80,
   priceIncludes: [
     'Fort-palace garden and poolside lawns',
@@ -622,7 +622,7 @@ export const venues = [
   location: 'Santoshpur Choi, near Hanuman Dham, Ramnagar',
   capacity: '100 - 8000 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 5000,
   priceIncludes: [
     'Very large lawn and indoor halls',
@@ -667,7 +667,7 @@ export const venues = [
   location: 'Chattarpur Mandir Road, Mehrauli, Delhi',
   capacity: '60 - 1500 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 600,
   priceIncludes: [
     'Choice of lawns, courtyards and a grand ballroom',
@@ -684,26 +684,22 @@ export const venues = [
     'Terrace (up to 60 seated)',
   ],
   images: [
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
+    "/images/delhi/The Tivoli/98857715-e4de-46c2-9734-0b41df82498f.webp",
+    "/images/delhi/The Tivoli/0b36eb5a-89d1-4221-afcf-0d1b9c492f30.jpg",
+    "/images/delhi/The Tivoli/3c19ce8d-2d90-40d5-871e-50813c28d47b.webp",
+    "/images/delhi/The Tivoli/5cf86293-054c-4ba7-affa-db3531d284f6.jpg",
+    "/images/delhi/The Tivoli/1007d297-0035-4c3c-bee3-16646ca0ea78.webp",
+    "/images/delhi/The Tivoli/d27bbbdf-ccbc-4217-ac08-5d5583b5982e.jpg",
+    "/images/delhi/The Tivoli/dbc02166-2853-4cfd-9faf-0f814d610958.webp",
+    "/images/delhi/The Tivoli/ee839439-8567-4d8d-bb25-ad899af7026d.jpg",
+   
   ],
   meta: {
     title: 'The Tivoli Chattarpur Wedding Venue in Delhi | Weddings Vibe',
     description: 'The Tivoli in Chattarpur offers two big lawns, a grand ballroom and a poolside for weddings of 60 to 1500 guests. Send an enquiry for dates and rates.',
   },
 },
+
 {
   slug: 'pullman-and-novotel-aerocity',
   citySlug: 'delhi-ncr',
@@ -711,7 +707,7 @@ export const venues = [
   location: 'Aerocity, near Delhi Airport, New Delhi',
   capacity: '700 - 1500 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 700,
   priceIncludes: [
     'Large Peacock Ballroom for big weddings',
@@ -721,25 +717,20 @@ export const venues = [
   spaces: [
     'Peacock Ballroom (up to 700 seated)',
   ],
-  images: ["",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",],
+  images: [
+    "/images/delhi/The Pullman & novotel/953e6e3d-6283-4929-a7a5-80e63aa4a3e3.webp",
+    "/images/delhi/The Pullman & novotel/3c7f2381-1cf4-41db-bc10-593e34d7b251.webp",
+    "/images/delhi/The Pullman & novotel/68b77d60-2de3-4dfc-a02d-eedf28d50c60.webp",
+    "/images/delhi/The Pullman & novotel/194208c8-112c-449c-a8e6-5268a41c9747.webp",
+    "/images/delhi/The Pullman & novotel/a6266335-314e-4ffc-946b-e56932318191.png",
+    "/images/delhi/The Pullman & novotel/f964c6ea-a31e-4fb7-96e9-9715414f9f93.png",
+  ],
   meta: {
     title: 'Pullman Novotel Aerocity Delhi Wedding Venue | Weddings Vibe',
     description: 'Pullman and Novotel at Aerocity has the Peacock Ballroom for large weddings of 700 to 1500 guests, with plenty of rooms and parking. Enquire with us.',
   },
 },
+
 {
   slug: 'the-roseate-delhi',
   citySlug: 'delhi-ncr',
@@ -747,7 +738,7 @@ export const venues = [
   location: 'NH 8, Samalkha, New Delhi',
   capacity: '50 - 200 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 120,
   priceIncludes: [
     'Pool deck, lawn and indoor spaces',
@@ -761,26 +752,19 @@ export const venues = [
     'Second Lawn (up to 60 seated)',
     'Iak Ban (up to 50 seated)',
   ],
-  images: ["",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
+  images: ["/images/delhi/The Roseate/ddafa13e-c8a3-4cc7-a65e-8a3fc2b5831b.jpg",
+    "/images/delhi/The Roseate/9cd94c7f-42e5-4da8-bda5-41970c6bcc2a.webp",
+    "/images/delhi/The Roseate/672928ad-0ea3-41d6-b911-177c7aa57962.webp",
+    "/images/delhi/The Roseate/daeab75a-b886-4163-9396-65f1be5b32c5.jpg",
+    "/images/delhi/The Roseate/e81ab199-87da-447a-b8e2-a101af83ea3a.jpg",
+    "/images/delhi/The Roseate/f856bb09-eb5f-4dd6-8534-ee99c8c5619f.jpg",
   ],
   meta: {
     title: 'The Roseate Delhi NH 8 Wedding Venue | Weddings Vibe',
     description: 'The Roseate on NH 8 is a good choice for small weddings of 50 to 200 guests, with a pool deck, lawn and ballroom. Send us your enquiry for a quote.',
   },
 },
+
 {
   slug: 'roseate-house-aerocity',
   citySlug: 'delhi-ncr',
@@ -788,7 +772,7 @@ export const venues = [
   location: 'Hospitality District, Aerocity, New Delhi',
   capacity: '200 - 300 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 200,
   priceIncludes: [
     'Indoor hall for weddings',
@@ -798,26 +782,20 @@ export const venues = [
   spaces: [
     'Indoor hall (up to 200 seated)',
   ],
-  images: ["",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
+    images: ["/images/delhi/Roseate House/cf69bed8-63cc-4151-9a45-d2b030de8511.webp",
+    "/images/delhi/Roseate House/03db5e50-4b1e-486e-a77b-d3edf8fa456b.jpg",
+    "/images/delhi/Roseate House/15db6002-fbae-4779-b801-039dfc794fd7.jpg",
+    "/images/delhi/Roseate House/522adeae-8baa-4430-ba14-3640ce149d68.jpg",
+    "/images/delhi/Roseate House/0974b3ad-465e-41f6-92a9-db2e6d2a7435.jpg",
+    "/images/delhi/Roseate House/cf69bed8-63cc-4151-9a45-d2b030de8511_compressed.webp",
+    "/images/delhi/Roseate House/f5c5db09-7274-4a5a-8f78-5a59eae7b74c.jpg",
   ],
   meta: {
     title: 'Roseate House Aerocity Wedding Venue in Delhi | Weddings Vibe',
     description: 'Roseate House at Aerocity has an indoor hall for weddings of 200 to 300 guests, close to the airport. Share your date and get a quote from our team.',
   },
 },
+
 {
   slug: 'the-grand-vasant-kunj',
   citySlug: 'delhi-ncr',
@@ -825,7 +803,7 @@ export const venues = [
   location: 'Nelson Mandela Marg, Vasant Kunj, New Delhi',
   capacity: '70 - 1000 guests',
   // FILL THIS: ask the client. The source showed an unusually high figure (about 60 lakh), which may be a typo. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 800,
   priceIncludes: [
     'Choice of lawn, garden and indoor halls',
@@ -840,28 +818,22 @@ export const venues = [
     'Jade (up to 70 seated)',
     'Onyx (up to 70 seated)',
   ],
-  images: ["",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
+  images: [
+    "/images/delhi/The Grand - Vasant Kunj/ac15ab18-6997-4e44-8cce-e8a1f20435bc.jpg",
+    "/images/delhi/The Grand - Vasant Kunj/1c643760-bd98-4562-a628-678cd1a259af.jpg",
+    "/images/delhi/The Grand - Vasant Kunj/9c5c8ff1-fb60-4f1a-a63d-865321351e6d.jpg",
+    "/images/delhi/The Grand - Vasant Kunj/47c63c1b-802c-4ece-8170-35c3475900cf.jpg",
+    "/images/delhi/The Grand - Vasant Kunj/a8de0e23-4588-4e06-a770-c0f651f8fba9.webp",
+    "/images/delhi/The Grand - Vasant Kunj/eb49c8a7-50c7-4543-a3af-2fac431cface.jpg",
+    
   ],
   meta: {
     title: 'The Grand Vasant Kunj Wedding Venue in Delhi | Weddings Vibe',
     description: 'The Grand in Vasant Kunj has a large green lawn, a ballroom with terrace and a rooftop garden for weddings of up to 1000 guests. Enquire with us.',
   },
 },
+
+
 {
   slug: 'crowne-plaza-rohini',
   citySlug: 'delhi-ncr',
@@ -869,7 +841,7 @@ export const venues = [
   location: 'Sector 10, Rohini, New Delhi',
   capacity: '35 - 500 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 250,
   priceIncludes: [
     'Several ballrooms and an open terrace',
@@ -884,28 +856,21 @@ export const venues = [
     'Pearl (up to 75 seated)',
     'Solitaire (up to 35 seated)',
   ],
-  images: ["",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
+  images: [
+    "/images/delhi/Crowne Plaza Rohini/7aefa9a2-3775-469e-b699-71c8b79b9b2d.webp",
+    "/images/delhi/Crowne Plaza Rohini/2f004332-8e98-424a-a5aa-9b686d5424cd.png",
+    "/images/delhi/Crowne Plaza Rohini/3eeab6a3-4587-4365-be9f-54c7ab647dda.png",
+    "/images/delhi/Crowne Plaza Rohini/bf048f3f-5645-4bd8-8120-e45c6a28851f.webp",
+    "/images/delhi/Crowne Plaza Rohini/d8c3aa14-16b7-469b-8bfe-a1a730447737.png",
+    "/images/delhi/Crowne Plaza Rohini/d62a447d-3515-49fa-a29b-16195c8cd341.png",
+   
   ],
   meta: {
     title: 'Crowne Plaza Rohini Delhi Wedding Venue | Weddings Vibe',
     description: 'Crowne Plaza Rohini offers multiple ballrooms and a terrace for weddings of 35 to 500 guests in North Delhi. Send an enquiry for dates and pricing.',
   },
 },
+
 {
   slug: 'the-imperial-new-delhi',
   citySlug: 'delhi-ncr',
@@ -913,7 +878,7 @@ export const venues = [
   location: 'Janpath, Connaught Place, New Delhi',
   capacity: '150 - 1000 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 400,
   priceIncludes: [
     'Heritage lawn and indoor ballroom',
@@ -924,77 +889,71 @@ export const venues = [
     'Lawn (up to 400 seated)',
     'Ballroom (up to 150 seated)',
   ],
-  images: ["",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
+  images: [
+    "/images/delhi/The Imperial/936fd0b4-803f-40fb-a3c9-761bbb0c5045.jpg",
+    "/images/delhi/The Imperial/127f2849-59cb-4d64-9a7e-b77d2c395a85.webp",
+    "/images/delhi/The Imperial/745402c7-3eb6-4328-80c4-e567fdac4beb.png",
+    "/images/delhi/The Imperial/bda0df0f-4331-4c6c-b87a-87a203d957ca.jpg",
+    "/images/delhi/The Imperial/c67e5777-6d01-4862-af41-2e2bf22c4472.png",
+    "/images/delhi/The Imperial/f2ce7f3e-f950-4a7e-b53c-50edc481851f.png",
+   
   ],
   meta: {
     title: 'The Imperial Janpath Wedding Venue in Delhi | Weddings Vibe',
     description: 'Hold a central Delhi wedding at The Imperial on Janpath, with a garden lawn and ballroom for 150 to 1000 guests. Tell us your date and get a quote.',
   },
 },
-{
-  slug: 'sheraton-new-delhi-saket',
-  citySlug: 'delhi-ncr',
-  name: 'Sheraton New Delhi Saket',
-  location: 'District Centre, Saket, New Delhi',
-  capacity: '100 - 700 guests',
-  // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
-  startingPriceGuests: 450,
-  priceIncludes: [
-    'Ballroom, pre-function area and poolside',
-    'Guest rooms on site (10 to 220)',
-    'On-site parking (about 600 cars)',
-  ],
-  spaces: [
-    'Ballroom with Dynasty and Pre-function (up to 450 seated)',
-    'Ballroom (up to 250 seated)',
-    'Dynasty with Pre-function (up to 150 seated)',
-    'Poolside (up to 100 seated)',
-  ],
-  images: ["",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-  ],
-  meta: {
-    title: 'Sheraton Saket Delhi Wedding Venue | Weddings Vibe',
-    description: 'Sheraton New Delhi in Saket has a ballroom, a pre-function area and a poolside for weddings of 100 to 700 guests, with huge parking. Enquire now.',
-  },
-},
+
+// {
+//   slug: 'sheraton-new-delhi-saket',
+//   citySlug: 'delhi-ncr',
+//   name: 'Sheraton New Delhi Saket',
+//   location: 'District Centre, Saket, New Delhi',
+//   capacity: '100 - 700 guests',
+//   // FILL THIS: ask the client. 0 means "price on request".
+//   startingPrice: 10,
+//   startingPriceGuests: 450,
+//   priceIncludes: [
+//     'Ballroom, pre-function area and poolside',
+//     'Guest rooms on site (10 to 220)',
+//     'On-site parking (about 600 cars)',
+//   ],
+//   spaces: [
+//     'Ballroom with Dynasty and Pre-function (up to 450 seated)',
+//     'Ballroom (up to 250 seated)',
+//     'Dynasty with Pre-function (up to 150 seated)',
+//     'Poolside (up to 100 seated)',
+//   ],
+//   images: [
+//     "",
+//     "",
+//     "",
+//     "",
+//     "",
+//     "",
+//     "",
+//     "",
+//     "",
+//     "",
+//     "",
+//     "",
+//     "",
+//     "",
+//     "",
+//   ],
+//   meta: {
+//     title: 'Sheraton Saket Delhi Wedding Venue | Weddings Vibe',
+//     description: 'Sheraton New Delhi in Saket has a ballroom, a pre-function area and a poolside for weddings of 100 to 700 guests, with huge parking. Enquire now.',
+//   },
+// },
+
 {
   slug: 'shangri-la-eros-new-delhi',
   citySlug: 'delhi-ncr',
   name: 'Shangri-La New Delhi',
   location: 'Ashoka Road, Connaught Place, New Delhi',
   capacity: '180 - 600 guests',
-  startingPrice: 1.2,
+  startingPrice: 10,
   startingPriceGuests: 360,
   priceIncludes: [
     'Venue rental for one day',
@@ -1006,28 +965,21 @@ export const venues = [
     'Indoor hall (up to 360 seated)',
     'Lawn (up to 180 seated)',
   ],
-  images: ["",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
+  images: [
+    "/images/delhi/Shangri La/2f3e7684-119b-4264-993a-5e379836b81f.jpg",
+    "/images/delhi/Shangri La/46725d2b-06fa-4816-adca-f0a5ecb00b3c.png",
+    "/images/delhi/Shangri La/bcb31450-70a6-4e3c-92a3-478795dba89e.png",
+    "/images/delhi/Shangri La/bce9b4ce-49a8-446b-84b6-1ec90649e04e.png",
+    "/images/delhi/Shangri La/dbc89953-0e72-4c6d-8167-263418639abb.png",
+    "/images/delhi/Shangri La/fef5bf9d-361d-45ba-bb7b-a4aefe102302.png",
+    
   ],
   meta: {
     title: 'Shangri-La New Delhi Wedding Venue | Weddings Vibe',
     description: 'Shangri-La on Ashoka Road has an indoor hall and a lawn for weddings of 180 to 600 guests in central Delhi. Send an enquiry to check dates and rates.',
   },
 },
+
 {
   slug: 'the-leela-palace-chanakyapuri',
   citySlug: 'delhi-ncr',
@@ -1035,7 +987,7 @@ export const venues = [
   location: 'Diplomatic Enclave, Chanakyapuri, New Delhi',
   capacity: '25 - 350 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 150,
   priceIncludes: [
     'Ballrooms and a palace terrace',
@@ -1047,22 +999,14 @@ export const venues = [
     'Palace Terrace (up to 100 seated)',
     'Royal Ballroom (up to 25 seated)',
   ],
-  images: ["",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
-    "",
+  images: [
+    "/images/delhi/Leela Chankyapuri/d90c1316-3290-4afb-9642-c30a28a3fa64.jpg",
+    "/images/delhi/Leela Chankyapuri/2f5742c4-f492-4a65-8287-f76addb38f58.jpg",
+    "/images/delhi/Leela Chankyapuri/8fe4a1e3-cb32-484c-9c2e-a836dc17c7f9.png",
+    "/images/delhi/Leela Chankyapuri/791be29e-1dce-46a9-9303-31f3bb49a258.png",
+    "/images/delhi/Leela Chankyapuri/e1c181c0-1c28-43a5-b4bc-ca2c7a12d5c0.png",
+    "/images/delhi/Leela Chankyapuri/e1312130-37c9-4da4-8fe0-35205ce1b51d.png",
+  
   ],
   meta: {
     title: 'The Leela Chanakyapuri Delhi Wedding Venue | Weddings Vibe',
@@ -1076,14 +1020,14 @@ export const venues = [
     slug: 'garden-courtyard-retreat',
     // Copy the slug of the city where this venue is located.
     citySlug: 'jaipur',
-    // Write the venue's public name.
+    // Write the venue's  name.
     name: 'Garden Courtyard Retreat',
     // Write the neighbourhood or a short address line.
     location: 'Fateh Sagar Road, Jaipur',
     // Write the approximate guest capacity as an easy-to-read range.
     capacity: '80 - 500 guests',
     // Enter the starting price in lakhs, without a currency symbol.
-    startingPrice: 6.5,
+    startingPrice: 10,
     // Enter the number of guests covered by the starting price.
     startingPriceGuests: 150,
     // List what the starting price includes; remove or change items to match the venue.
@@ -1114,7 +1058,7 @@ export const venues = [
     // Write the approximate guest capacity as an easy-to-read range.
     capacity: '80 - 500 guests',
     // Enter the starting price in lakhs, without a currency symbol.
-    startingPrice: 6.5,
+    startingPrice: 10,
     // Enter the number of guests covered by the starting price.
     startingPriceGuests: 150,
     // List what the starting price includes; remove or change items to match the venue.
@@ -1145,7 +1089,7 @@ export const venues = [
     // Write the approximate guest capacity as an easy-to-read range.
     capacity: '80 - 500 guests',
     // Enter the starting price in lakhs, without a currency symbol.
-    startingPrice: 6.5,
+    startingPrice: 10,
     // Enter the number of guests covered by the starting price.
     startingPriceGuests: 150,
     // List what the starting price includes; remove or change items to match the venue.
@@ -1176,7 +1120,7 @@ export const venues = [
     // Write the approximate guest capacity as an easy-to-read range.
     capacity: '80 - 500 guests',
     // Enter the starting price in lakhs, without a currency symbol.
-    startingPrice: 6.5,
+    startingPrice: 10,
     // Enter the number of guests covered by the starting price.
     startingPriceGuests: 150,
     // List what the starting price includes; remove or change items to match the venue.
@@ -1207,7 +1151,7 @@ export const venues = [
     // Write the approximate guest capacity as an easy-to-read range.
     capacity: '80 - 500 guests',
     // Enter the starting price in lakhs, without a currency symbol.
-    startingPrice: 6.5,
+    startingPrice: 10,
     // Enter the number of guests covered by the starting price.
     startingPriceGuests: 150,
     // List what the starting price includes; remove or change items to match the venue.
@@ -1237,7 +1181,7 @@ export const venues = [
     // Write the approximate guest capacity as an easy-to-read range.
     capacity: '80 - 500 guests',
     // Enter the starting price in lakhs, without a currency symbol.
-    startingPrice: 6.5,
+    startingPrice: 10,
     // Enter the number of guests covered by the starting price.
     startingPriceGuests: 150,
     // List what the starting price includes; remove or change items to match the venue.
@@ -1268,7 +1212,7 @@ export const venues = [
     // Write the approximate guest capacity as an easy-to-read range.
     capacity: '80 - 500 guests',
     // Enter the starting price in lakhs, without a currency symbol.
-    startingPrice: 6.5,
+    startingPrice: 10,
     // Enter the number of guests covered by the starting price.
     startingPriceGuests: 150,
     // List what the starting price includes; remove or change items to match the venue.
@@ -1298,7 +1242,7 @@ export const venues = [
     // Write the approximate guest capacity as an easy-to-read range.
     capacity: '80 - 500 guests',
     // Enter the starting price in lakhs, without a currency symbol.
-    startingPrice: 6.5,
+    startingPrice: 10,
     // Enter the number of guests covered by the starting price.
     startingPriceGuests: 150,
     // List what the starting price includes; remove or change items to match the venue.
@@ -1325,7 +1269,7 @@ export const venues = [
   name: 'Novotel Goa Dona Sylvia Resort',
   location: 'Cavelossim Beach, Salcete, South Goa',
   capacity: '60 - 1500 guests',
-  startingPrice: 5,
+  startingPrice: 10,
   startingPriceGuests: 1000,
   priceIncludes: [
     'Venue rental for one day',
@@ -1360,7 +1304,7 @@ export const venues = [
   name: 'Caravela Beach Resort',
   location: 'Varca Beach, South Goa',
   capacity: '180 - 2000 guests',
-  startingPrice: 4.4,
+  startingPrice: 10,
   startingPriceGuests: 800,
   priceIncludes: [
     'Venue rental for one day',
@@ -1393,7 +1337,7 @@ export const venues = [
   name: 'Kenilworth Resort & Spa',
   location: 'Utorda, South Goa',
   capacity: '120 - 1500 guests',
-  startingPrice: 2.2,
+  startingPrice: 10,
   startingPriceGuests: 600,
   priceIncludes: [
     'Venue rental for one day',
@@ -1427,7 +1371,7 @@ export const venues = [
   name: 'Resort Rio',
   location: 'Arpora, near Baga Beach, North Goa',
   capacity: '30 - 1600 guests',
-  startingPrice: 6,
+  startingPrice: 10,
   startingPriceGuests: 600,
   priceIncludes: [
     'Venue rental for one day',
@@ -1462,7 +1406,7 @@ export const venues = [
   location: 'Baga Road, Calangute, North Goa',
   capacity: '50 - 900 guests',
   // FILL THIS: no rental price was available. Ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 600,
   priceIncludes: [
     'Lawn, poolside and indoor spaces',
@@ -1493,7 +1437,7 @@ export const venues = [
   name: 'Royal Orchid Beach Resort & Spa',
   location: 'Utorda Beach Road, South Goa',
   capacity: '80 - 1000 guests',
-  startingPrice: 2,
+  startingPrice: 10,
   startingPriceGuests: 800,
   priceIncludes: [
     'Venue rental for one day',
@@ -1526,7 +1470,7 @@ export const venues = [
   name: 'ITC Grand Goa, a Luxury Collection Resort & Spa',
   location: 'Arossim Beach Road, South Goa',
   capacity: '120 - 500 guests',
-  startingPrice: 4,
+  startingPrice: 10,
   startingPriceGuests: 300,
   priceIncludes: [
     'Venue rental for one day',
@@ -1586,7 +1530,7 @@ export const venues = [
   location: 'Bambolim, near Goa University, North Goa',
   capacity: '30 - 600 guests',
   // FILL THIS: no rental price was available. Ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 400,
   priceIncludes: [
     'Lawn, terrace and ballroom spaces',
@@ -1620,7 +1564,7 @@ export const venues = [
   name: 'Alila Diwa Goa - A Hyatt Brand',
   location: 'Majorda, South Goa',
   capacity: '14 - 450 guests',
-  startingPrice: 0.7,
+  startingPrice: 10,
   startingPriceGuests: 275,
   priceIncludes: [
     'Venue rental for one day',
