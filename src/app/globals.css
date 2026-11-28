@@ -3124,6 +3124,8 @@ textarea:focus-visible {
 }
 
 .city-venues-panel {
+  max-height: 310px;
+  overflow-y: auto;
   animation: city-panel-in .15s ease-out both
 }
 

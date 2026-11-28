@@ -718,12 +718,12 @@ export const venues = [
     'Peacock Ballroom (up to 700 seated)',
   ],
   images: [
-    "/images/delhi/The Pullman & novotel/953e6e3d-6283-4929-a7a5-80e63aa4a3e3.webp",
-    "/images/delhi/The Pullman & novotel/3c7f2381-1cf4-41db-bc10-593e34d7b251.webp",
-    "/images/delhi/The Pullman & novotel/68b77d60-2de3-4dfc-a02d-eedf28d50c60.webp",
-    "/images/delhi/The Pullman & novotel/194208c8-112c-449c-a8e6-5268a41c9747.webp",
-    "/images/delhi/The Pullman & novotel/a6266335-314e-4ffc-946b-e56932318191.png",
-    "/images/delhi/The Pullman & novotel/f964c6ea-a31e-4fb7-96e9-9715414f9f93.png",
+    "/images/delhi/Thepallam/953e6e3d-6283-4929-a7a5-80e63aa4a3e3.webp",
+    "/images/delhi/Thepallam/3c7f2381-1cf4-41db-bc10-593e34d7b251.webp",
+    "/images/delhi/Thepallam/68b77d60-2de3-4dfc-a02d-eedf28d50c60.webp",
+    "/images/delhi/Thepallam/194208c8-112c-449c-a8e6-5268a41c9747.webp",
+    "/images/delhi/Thepallam/a6266335-314e-4ffc-946b-e56932318191.png",
+    "/images/delhi/Thepallam/f964c6ea-a31e-4fb7-96e9-9715414f9f93.png",
   ],
   meta: {
     title: 'Pullman Novotel Aerocity Delhi Wedding Venue | Weddings Vibe',
@@ -1014,68 +1014,360 @@ export const venues = [
   },
 },
 
+//////////// jaipur venues //////////////////////////////////
 
-  {
-    // Use a unique lowercase URL name for this venue.
-    slug: 'garden-courtyard-retreat',
-    // Copy the slug of the city where this venue is located.
-    citySlug: 'jaipur',
-    // Write the venue's  name.
-    name: 'Garden Courtyard Retreat',
-    // Write the neighbourhood or a short address line.
-    location: 'Fateh Sagar Road, Jaipur',
-    // Write the approximate guest capacity as an easy-to-read range.
-    capacity: '80 - 500 guests',
-    // Enter the starting price in lakhs, without a currency symbol.
-    startingPrice: 10,
-    // Enter the number of guests covered by the starting price.
-    startingPriceGuests: 150,
-    // List what the starting price includes; remove or change items to match the venue.
-    priceIncludes: ['Venue rental', 'Garden seating', 'Changing room'],
-    // List the kinds of event spaces available at this venue.
-    spaces: ['Garden lawn', 'Indoor ballroom', 'Poolside'],
-    // Add paths or URLs for photos of this venue.
-    images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
-    // Add search-result details for this venue page.
-    meta: {
-      // Write a page title of about 60 characters, including the venue and city.
-      title: 'Garden Courtyard Udaipur Wedding Venue | Weddings Vibe',
-      // Write a useful search description of about 150–160 characters.
-      description: 'See Garden Courtyard Retreat, a relaxed Udaipur wedding venue for 80 to 500 guests. Browse its garden, ballroom and poolside spaces, then enquire.',
-    },
+ {
+  slug: 'jaipur-marriott-hotel',
+  citySlug: 'jaipur',
+  name: 'Jaipur Marriott Hotel',
+  location: 'Ashram Marg, near Jawahar Circle, Jaipur',
+  capacity: '10 - 750 guests',
+  // FILL THIS: ask the client. 0 means "price on request".
+  startingPrice: 0,
+  startingPriceGuests: 500,
+  priceIncludes: [
+    'Ballrooms, a garden and a poolside',
+    'Guest rooms on site (100 to 374)',
+    'On-site parking (about 100 cars)',
+  ],
+  spaces: [
+    'Ruby Ballroom (up to 500 seated)',
+    'Sapphire Ballroom (up to 450 seated)',
+    'Jade Garden (up to 420 seated)',
+    'Diamond halls (up to 260 seated)',
+    'Poolside (up to 125 seated)',
+    'Amber (up to 110 seated)',
+    'Quartz (up to 100 seated)',
+  ],
+  images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
+  meta: {
+    title: 'Jaipur Marriott Hotel Wedding Venue | Weddings Vibe',
+    description: 'Jaipur Marriott Hotel has several ballrooms, a garden and a poolside for weddings of 10 to 750 guests. Share your date and get a quote from our team.',
   },
-
-
-  {
-    // Use a unique lowercase URL name for this venue.
-    slug: "royal-garden-wedding-resort",
-    // Copy the slug of the city where this venue is located.
-    citySlug: 'jaipur',
-    // Write the venue's public name.
-    name: "Royal Garden Wedding Resort",
-    // Write the neighbourhood or a short address line.
-    location: "City Center, Jaipur",
-    // Write the approximate guest capacity as an easy-to-read range.
-    capacity: '80 - 500 guests',
-    // Enter the starting price in lakhs, without a currency symbol.
-    startingPrice: 10,
-    // Enter the number of guests covered by the starting price.
-    startingPriceGuests: 150,
-    // List what the starting price includes; remove or change items to match the venue.
-    priceIncludes: ['Venue rental', 'Garden seating', 'Changing room'],
-    // List the kinds of event spaces available at this venue.
-    spaces: ['Garden lawn', 'Indoor ballroom', 'Poolside'],
-    // Add paths or URLs for photos of this venue.
-    images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
-    // Add search-result details for this venue page.
-    meta: {
-      // Write a page title of about 60 characters, including the venue and city.
-      title: "Royal Garden Wedding Resort in Jaipur | Weddings Vibe",
-      // Write a useful search description of about 150–160 characters.
-      description: "Discover Royal Garden Wedding Resort in Jaipur, a wedding setting for 80 to 500 guests. Explore its lawns, ballroom and poolside spaces, then enquire.",
-    },
+},
+{
+  slug: 'le-meridien-jaipur',
+  citySlug: 'jaipur',
+  name: 'Le Meridien Jaipur',
+  location: 'Kukas, Jaipur',
+  capacity: '30 - 1500 guests',
+  // FILL THIS: ask the client. 0 means "price on request".
+  startingPrice: 0,
+  startingPriceGuests: 800,
+  priceIncludes: [
+    'Large lawns, poolside and indoor ballroom',
+    'Guest rooms on site (100 to 106)',
+    'On-site parking (about 200 cars)',
+  ],
+  spaces: [
+    'Amer Lawns (up to 800 seated)',
+    'Amer Ballroom (up to 250 seated)',
+    'Aravali Lawn (up to 200 seated)',
+    'Poolside (up to 200 seated)',
+    'Diwan e Khas (up to 60 seated)',
+    'Aravali Hall (up to 30 seated)',
+  ],
+  images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
+  meta: {
+    title: 'Le Meridien Jaipur Kukas Wedding Venue | Weddings Vibe',
+    description: 'Le Meridien Jaipur in Kukas offers big lawns, a ballroom and a poolside for weddings of 30 to 1500 guests. Send an enquiry for dates and pricing.',
   },
+},
+{
+  slug: 'holiday-inn-jaipur',
+  citySlug: 'jaipur',
+  name: 'Holiday Inn Jaipur',
+  location: 'Sardar Patel Marg, Shivaji Nagar, Jaipur',
+  capacity: '35 - 1500 guests',
+  // FILL THIS: ask the client. The source showed an unusually high figure (about 35 lakh), which may be a typo. 0 means "price on request".
+  startingPrice: 0,
+  startingPriceGuests: 850,
+  priceIncludes: [
+    'Large lawn, poolside and indoor banquet',
+    'Guest rooms on site (100 to 172)',
+    'On-site parking (about 200 cars)',
+  ],
+  spaces: [
+    'Kingston Lawn (up to 850 seated)',
+    'Chancellor Banquet (up to 165 seated)',
+    'Poolside Area (up to 75 seated)',
+    'Executive Lounge (up to 40 seated)',
+    'Viceroy (up to 35 seated)',
+  ],
+  images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
+  meta: {
+    title: 'Holiday Inn Jaipur Wedding Venue | Weddings Vibe',
+    description: 'Holiday Inn Jaipur has a large lawn, a banquet and a poolside for weddings of 35 to 1500 guests in a central location. Send us your enquiry today.',
+  },
+},
+{
+  slug: 'anantara-jewel-bagh-jaipur',
+  citySlug: 'jaipur',
+  name: 'Anantara Jewel Bagh Jaipur',
+  location: 'Tonk Road, Sitapura, Jaipur',
+  capacity: '30 - 1200 guests',
+  // FILL THIS: ask the client. 0 means "price on request".
+  startingPrice: 0,
+  startingPriceGuests: 1000,
+  priceIncludes: [
+    'Many lawns, courtyards and indoor halls',
+    'Guest rooms on site (140 to 150)',
+    'On-site parking (about 100 cars)',
+  ],
+  spaces: [
+    'Amer Bagh (up to 1000 seated)',
+    'Bardari Chowk (up to 400 seated)',
+    'Jai Bagh (up to 400 seated)',
+    'Kohinoor Banquet (up to 300 seated)',
+    'Mor Bagh (up to 200 seated)',
+    'Bawdi Bagh (up to 125 seated)',
+    'Swarna Mahal (up to 50 seated)',
+    'Anand Mahal (up to 30 seated)',
+  ],
+  images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
+  meta: {
+    title: 'Anantara Jewel Bagh Jaipur Wedding Venue | Weddings Vibe',
+    description: 'Anantara Jewel Bagh in Sitapura has many gardens, courtyards and a banquet for weddings of 30 to 1200 guests. Enquire with us for a custom quote.',
+  },
+},
+{
+  slug: 'taj-amer',
+  citySlug: 'jaipur',
+  name: 'Taj Amer',
+  location: 'Kunda, Amer, Jaipur',
+  capacity: '150 - 700 guests',
+  // FILL THIS: ask the client. 0 means "price on request".
+  startingPrice: 0,
+  startingPriceGuests: 250,
+  priceIncludes: [
+    'Indoor halls, pre-function area and lawn',
+    'Guest rooms on site (150 to 245)',
+  ],
+  spaces: [
+    'Jaigarh halls (up to 250 seated each)',
+    'Pre Function area (up to 150 seated)',
+    'Outside Lawn (up to 150 seated)',
+  ],
+  images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
+  meta: {
+    title: 'Taj Amer Jaipur Wedding Venue near Amer | Weddings Vibe',
+    description: 'Taj Amer near Amer offers the Jaigarh halls, a pre-function area and a lawn for weddings of 150 to 700 guests. Send an enquiry for dates and rates.',
+  },
+},
+{
+  slug: 'novotel-jaipur',
+  citySlug: 'jaipur',
+  name: 'Novotel Jaipur',
+  location: 'NH 12, Tonk Road, Sitapura, Jaipur',
+  capacity: '1000 - 2000 guests',
+  startingPrice: 3,
+  startingPriceGuests: 1000,
+  priceIncludes: [
+    'Venue rental for one day',
+    'Combined banquet hall and lawn',
+    'Guest rooms on site (150 to 226)',
+  ],
+  spaces: [
+    'Banquet Hall and Lawn (up to 1000 seated)',
+  ],
+  images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
+  meta: {
+    title: 'Novotel Jaipur Sitapura Wedding Venue | Weddings Vibe',
+    description: 'Novotel Jaipur on Tonk Road has a combined banquet hall and lawn for big weddings of 1000 to 2000 guests. Share your date and ask us for a quote.',
+  },
+},
+{
+  slug: 'itc-rajputana',
+  citySlug: 'jaipur',
+  name: 'ITC Rajputana',
+  location: 'Gopalbari, Jaipur',
+  capacity: '250 - 500 guests',
+  // FILL THIS: ask the client. 0 means "price on request".
+  startingPrice: 0,
+  startingPriceGuests: 300,
+  priceIncludes: [
+    'Indoor hall and open terrace',
+    'Guest rooms on site (100 to 218)',
+    'On-site parking (about 100 cars)',
+  ],
+  spaces: [
+    'Hall (up to 300 seated)',
+    'Terrace (up to 250 seated)',
+  ],
+  images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
+  meta: {
+    title: 'ITC Rajputana Jaipur Wedding Venue | Weddings Vibe',
+    description: 'ITC Rajputana in Jaipur has an indoor hall and a terrace for weddings of 250 to 500 guests, with rooms and parking on site. Enquire with us today.',
+  },
+},
+{
+  slug: 'fairmont-jaipur',
+  citySlug: 'jaipur',
+  name: 'Fairmont Jaipur',
+  location: 'Kukas, Jaipur',
+  capacity: '500 - 700 guests',
+  // FILL THIS: ask the client. 0 means "price on request".
+  startingPrice: 0,
+  startingPriceGuests: 500,
+  priceIncludes: [
+    'Lawn and indoor hall',
+    'Guest rooms on site (100 to 245)',
+    'On-site parking (about 60 cars)',
+  ],
+  spaces: [
+    'Lawn (up to 500 seated)',
+    'Indoor hall (up to 500 seated)',
+  ],
+  images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
+  meta: {
+    title: 'Fairmont Jaipur Kukas Luxury Wedding Venue | Weddings Vibe',
+    description: 'Fairmont Jaipur in Kukas offers a lawn and an indoor hall for weddings of 500 to 700 guests. Send us your date and guest count to get a quote.',
+  },
+},
+{
+  slug: 'the-jaibagh-palace',
+  citySlug: 'jaipur',
+  name: 'The JaiBagh Palace',
+  location: 'Kacherawalla, Amer, Jaipur',
+  capacity: '150 - 1800 guests',
+  startingPrice: 3,
+  startingPriceGuests: 1600,
+  priceIncludes: [
+    'Venue rental for one day',
+    'Large lawns, courtyard and poolside',
+    'Guest rooms on site (100 to 140)',
+    'On-site parking (about 250 cars)',
+  ],
+  spaces: [
+    'Bageecha Lawn (up to 1600 seated)',
+    'Sarover Lawn (up to 900 seated)',
+    'Chowk Courtyard (up to 200 seated)',
+    'Poolside Area (up to 200 seated)',
+    'Banquet Hall (up to 150 seated)',
+  ],
+  images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
+  meta: {
+    title: 'The JaiBagh Palace Amer Wedding Venue | Weddings Vibe',
+    description: 'The JaiBagh Palace near Amer has two big lawns, a courtyard and a banquet hall for weddings of up to 1800 guests. Enquire with us for dates.',
+  },
+},
+{
+  slug: 'bhanwar-singh-palace-jaipur',
+  citySlug: 'jaipur',
+  name: 'Bhanwar Singh Palace Jaipur',
+  location: 'Dahmi Kalan, Bagru, Jaipur',
+  capacity: '100 - 2500 guests',
+  // FILL THIS: ask the client. 0 means "price on request".
+  startingPrice: 0,
+  startingPriceGuests: 1500,
+  priceIncludes: [
+    'Many gardens, lawns and indoor halls',
+    'Guest rooms on site (150)',
+  ],
+  spaces: [
+    'Charbagh (up to 1500 seated)',
+    'Poolside Lawn 2 (up to 1500 seated)',
+    'Maharaja Lawn (up to 1000 seated)',
+    'Poolside Lawn 1 (up to 1000 seated)',
+    'Darbar Hall (up to 500 seated)',
+    'Saheliyon Ki Baadi (up to 250 seated)',
+    'Vatika Hall (up to 150 seated)',
+    'Diwan Hall (up to 100 seated)',
+  ],
+  images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
+  meta: {
+    title: 'Bhanwar Singh Palace Jaipur Wedding Venue | Weddings Vibe',
+    description: 'Bhanwar Singh Palace near Jaipur has large gardens, poolside lawns and halls for weddings of 100 to 2500 guests. Send an enquiry for a quote today.',
+  },
+},
 
+{
+  slug: 'mundota-palace',
+  citySlug: 'jaipur',
+  name: 'Mundota Palace',
+  location: 'Mundota, near Jaipur',
+  capacity: '200 - 3500 guests',
+  // FILL THIS: ask the client. 0 means "price on request".
+  startingPrice: 0,
+  startingPriceGuests: 3000,
+  priceIncludes: [
+    'Polo lawns, hilltop fort and garden settings',
+    'Indoor Rangmahal hall',
+    'Guest rooms on site (125 to 133)',
+  ],
+  spaces: [
+    'Polo Lawns (up to 3000 seated)',
+    'Bagh-e-Inayat (up to 500 seated)',
+    'Hilltop Fort (up to 400 seated)',
+    'Rangmahal (up to 200 seated)',
+  ],
+  images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
+  meta: {
+    title: 'Mundota Palace Jaipur Fort Wedding Venue | Weddings Vibe',
+    description: 'Mundota Palace offers polo lawns, a hilltop fort and gardens for weddings of 200 to 3500 guests near Jaipur. Enquire with us to check your date.',
+  },
+},
+{
+  slug: 'the-raj-palace-jaipur',
+  citySlug: 'jaipur',
+  name: 'The Raj Palace Jaipur',
+  location: 'Jorawar Singh Gate, Amer Road, Jaipur',
+  capacity: '80 - 1200 guests',
+  startingPrice: 0.8,
+  startingPriceGuests: 700,
+  priceIncludes: [
+    'Venue rental for one day',
+    'Palace gardens, courtyards and ballrooms',
+    'Guest rooms on site (65)',
+    'On-site parking (about 300 cars)',
+  ],
+  spaces: [
+    'Charbagh (up to 700 seated)',
+    'Maharani Bagh (up to 700 seated)',
+    'Shahi Bagh (up to 500 seated)',
+    'Mehfil Mahal Ballroom (up to 200 seated)',
+    'Fountain Courtyard (up to 150 seated)',
+    'Diwan E Khaas, Diwan e Aam and Baithal Ballroom (up to 120 seated each)',
+    'Moti Chowk (up to 80 seated)',
+  ],
+  images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
+  meta: {
+    title: 'The Raj Palace Jaipur Heritage Wedding Venue | Weddings Vibe',
+    description: 'The Raj Palace on Amer Road has royal gardens, courtyards and ballrooms for weddings of 80 to 1200 guests. Send us an enquiry to get your quote.',
+  },
+},
+{
+  slug: 'rambagh-palace-jaipur',
+  citySlug: 'jaipur',
+  name: 'Rambagh Palace Jaipur',
+  location: 'Bhawani Singh Road, Rambagh, Jaipur',
+  capacity: '100 - 2000 guests',
+  startingPrice: 3,
+  startingPriceGuests: 1000,
+  priceIncludes: [
+    'Venue rental for one day',
+    'Palace lawns and gardens',
+    'Guest rooms on site (116 to 120)',
+    'On-site parking (about 100 cars)',
+  ],
+  spaces: [
+    'Naksha Garden (up to 1200 seated)',
+    'Panghat Lawn (up to 1000 seated)',
+    'Mughal Lawn (up to 1000 seated)',
+    'Maharani Mahal and Maharani Bagh (up to 800 seated)',
+    'Oriental Garden (up to 120 seated)',
+    'Chandra Mahal and Garden (up to 100 seated)',
+  ],
+  images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
+  meta: {
+    title: 'Rambagh Palace Jaipur Royal Wedding Venue | Weddings Vibe',
+    description: 'Rambagh Palace in Jaipur has grand lawns and gardens for royal weddings of 100 to 2000 guests. Share your date and ask us for a personal quote.',
+  },
+},
+
+
+
+  /////////////// uttarakhand venues //////////////////////////////////
 
   {
     // Use a unique lowercase URL name for this venue.

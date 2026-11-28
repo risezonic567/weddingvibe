@@ -1,5 +1,5 @@
 ﻿import Link from 'next/link';
-import { cities, venues } from '@data/venues';
+import { cities, getVenuesByCity, venues } from '@data/venues';
 import { weddings, testimonials, faqs } from '@/data/content';
 import { ImageBox, VenueCard, BudgetPlanner } from '@/components/Site';
 import LocationThumb from '@/components/LocationThumb';
@@ -61,7 +61,10 @@ export default function Home() {
                   <LocationThumb cityName={c.name} className="arch-photo" />
                 </span>
                 <strong>{c.name}</strong>
-                <small>{venues.filter((venue) => venue.citySlug === c.slug).length} venues</small>
+                <small>
+                  {getVenuesByCity(c.slug).length}{' '}
+                  {getVenuesByCity(c.slug).length === 1 ? 'venue' : 'venues'}
+                </small>
               </Link>
             ))}
           </div>

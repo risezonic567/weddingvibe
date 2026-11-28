@@ -234,7 +234,7 @@ export function Header() {
                     <Link className="underline" href={`/wedding-venues/${selectedCity.slug}`}>View all in {selectedCity.name}</Link>
                   </div>
                   <div className="vg city-venues-panel" key={selectedCity.slug}>
-                    {selectedVenues.slice(0, 3).map((venue) => (
+                    {selectedVenues.map((venue) => (
                       <Link className="vc" href={`/wedding-venues/${venue.citySlug}/${venue.slug}`} key={`${venue.citySlug}-${venue.slug}`}>
                         <div className="vc-image">
                           <VenueCardImage image={venue.images[0]} alt={venue.name} />

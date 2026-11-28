@@ -41,6 +41,9 @@ export default async function CityVenuesPage({ params }) {
       <div className="wrap">
         <p className="eyebrow">WEDDING VENUES IN {city.name.toUpperCase()}</p>
         <h1 className="h2">Wedding venues in {city.name}</h1>
+        <p className="sub">
+          {cityVenues.length} {cityVenues.length === 1 ? 'venue' : 'venues'}
+        </p>
         <p className="sub">{city.intro}</p>
 
         <div className="grid venue-grid">
