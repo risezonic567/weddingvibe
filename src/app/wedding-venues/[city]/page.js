@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { cities, getCityBySlug, getVenuesByCity } from '@data/venues';
-import { VenueCardImage } from '@/components/Site';
+import VenueInfiniteGrid from '@/components/VenueInfiniteGrid';
 
 const baseUrl = 'https://weddingsvibe.com';
 
@@ -46,33 +46,7 @@ export default async function CityVenuesPage({ params }) {
         </p>
         <p className="sub">{city.intro}</p>
 
-        <div className="grid venue-grid">
-          {cityVenues.map((venue) => (
-            <article className="card venue-card" key={`${venue.citySlug}-${venue.slug}`}>
-              <Link
-                className="venue-card-link"
-                href={`/wedding-venues/${venue.citySlug}/${venue.slug}`}
-                aria-label={`View ${venue.name} in ${city.name}`}
-              />
-              <VenueCardImage image={venue.images[0]} alt={venue.name} />
-              <div className="cardbody">
-                <h2>{venue.name}</h2>
-                <p className="venue-location">{venue.location}</p>
-                <p>{venue.capacity}</p>
-                <strong>Starting from Rs {venue.startingPrice} Lakh</strong>
-              </div>
-              <div className="venue-card-actions">
-                <Link className="btn btn-outline venue-card-details" href={`/wedding-venues/${venue.citySlug}/${venue.slug}`}>
-                  View Details
-                </Link>
-                <Link className="btn venue-card-quote" href={`/wedding-venues/${venue.citySlug}/${venue.slug}#enquiry`}>
-                  Get Quote
-                </Link>
-              </div>
-           
-            </article>
-          ))}
-        </div>
+        <VenueInfiniteGrid venues={cityVenues} cityName={city.name} variant="actions" />
 
         <div className="city-cta">
           <span>Looking for a smaller budget?</span>{' '}

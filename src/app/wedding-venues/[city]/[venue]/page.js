@@ -1,7 +1,7 @@
 ﻿import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getCityBySlug, getVenue, getVenuesByCity, venues } from '@data/venues';
-import { ImageBox } from '@/components/Site';
+import VenueInfiniteGrid from '@/components/VenueInfiniteGrid';
 import VenueEnquiryForm from '@/components/VenueEnquiryForm';
 import VenueGallery from '@/components/VenueGallery';
 
@@ -75,19 +75,7 @@ export default async function VenueDetailsPage({ params }) {
         {similarVenues.length > 0 && (
           <section className="seo-copy">
             <h2>More wedding venues in {city.name}</h2>
-            <div className="grid venue-grid">
-              {similarVenues.map((item) => (
-                <article className="card" key={`${item.citySlug}-${item.slug}`}>
-                  <ImageBox image={item.images[0]} alt={item.name} />
-                  <div className="cardbody">
-                    <h3>{item.name}</h3>
-                    <p>{item.location} Â· {item.capacity}</p>
-                    <strong>Starting from Rs {item.startingPrice} Lakh</strong>
-                  </div>
-                  <Link className="btn" href={`/wedding-venues/${city.slug}/${item.slug}`}>View venue</Link>
-                </article>
-              ))}
-            </div>
+            <VenueInfiniteGrid venues={similarVenues} variant="similar" />
           </section>
         )}
       </div>

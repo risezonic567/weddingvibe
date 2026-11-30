@@ -465,12 +465,12 @@ export const venues = [
     'Poolside (up to 50 seated)',
   ],
   images: [
-    "/images/Udaipur/Taj Lake Palace, Udaipur/9eff3f9e-2c87-4b4b-bbef-c71919c345bd.png",
-    "/images/Udaipur/Taj Lake Palace, Udaipur/1ee90bf2-0022-4c1a-a2f3-a9238468024a.png",
-    "/images/Udaipur/Taj Lake Palace, Udaipur/5177e1fc-b51e-4c79-8d17-1a3264b51c53.png",
-    "/images/Udaipur/Taj Lake Palace, Udaipur/72809a94-9f85-4753-8f99-051b79c745ec.webp",
-    "/images/Udaipur/Taj Lake Palace, Udaipur/b3f234c5-5475-4811-bcff-0ba5f099befb.png",
-    "/images/Udaipur/Taj Lake Palace, Udaipur/eb86e56f-32cc-402d-9865-923b097b5331.webp",
+    "/images/Udaipur/Taj Lake PalaceUdaipur/9eff3f9e-2c87-4b4b-bbef-c71919c345bd.png",
+    "/images/Udaipur/Taj Lake PalaceUdaipur/1ee90bf2-0022-4c1a-a2f3-a9238468024a.png",
+    "/images/Udaipur/Taj Lake PalaceUdaipur/5177e1fc-b51e-4c79-8d17-1a3264b51c53.png",
+    "/images/Udaipur/Taj Lake PalaceUdaipur/72809a94-9f85-4753-8f99-051b79c745ec.webp",
+    "/images/Udaipur/Taj Lake PalaceUdaipur/b3f234c5-5475-4811-bcff-0ba5f099befb.png",
+    "/images/Udaipur/Taj Lake PalaceUdaipur/eb86e56f-32cc-402d-9865-923b097b5331.webp",
     
   ],
   meta: {
@@ -528,12 +528,12 @@ export const venues = [
     'Banquet and Lawn (up to 500 seated)',
   ],
   images: [
-    "/images/Udaipur/Ramee Royal Resort & Spa/0f6b3a00-30b5-4330-a8b2-d2559e121b69.png",
-    "/images/Udaipur/Ramee Royal Resort & Spa/7a35cfba-44ae-4be5-a327-c3892fb8c7c6.jpg",
-    "/images/Udaipur/Ramee Royal Resort & Spa/53f74f0c-bec0-42d1-a4fd-75f5521d5848.png",
-    "/images/Udaipur/Ramee Royal Resort & Spa/90e62536-e77a-449a-9a96-2c9141d8527f.png",
-    "/images/Udaipur/Ramee Royal Resort & Spa/1575671d-641b-4bc5-b96f-6db6e2a32796.jpg",
-    "/images/Udaipur/Ramee Royal Resort & Spa/e0806540-0786-43f9-bdf2-5d908d794975.jpg",
+    "/images/Udaipur/Ramee Royal ResortSpa/0f6b3a00-30b5-4330-a8b2-d2559e121b69.png",
+    "/images/Udaipur/Ramee Royal ResortSpa/7a35cfba-44ae-4be5-a327-c3892fb8c7c6.jpg",
+    "/images/Udaipur/Ramee Royal ResortSpa/53f74f0c-bec0-42d1-a4fd-75f5521d5848.png",
+    "/images/Udaipur/Ramee Royal ResortSpa/90e62536-e77a-449a-9a96-2c9141d8527f.png",
+    "/images/Udaipur/Ramee Royal ResortSpa/1575671d-641b-4bc5-b96f-6db6e2a32796.jpg",
+    "/images/Udaipur/Ramee Royal ResortSpa/e0806540-0786-43f9-bdf2-5d908d794975.jpg",
     
   ],
   meta: {
@@ -1430,126 +1430,501 @@ export const venues = [
   },
 
 
-  {
-    // Use a unique lowercase URL name for this venue.
-    slug: 'garden-courtyard-retreat',
-    // Copy the slug of the city where this venue is located.
+  /////////// jiaisalmer venues //////////////////////////////////
+
+
+{
+    slug: 'chokhi-dhani-the-palace-hotel-jaisalmer',
     citySlug: 'jaisalmer',
-    // Write the venue's public name.
-    name: 'Garden Courtyard Retreat',
-    // Write the neighbourhood or a short address line.
-    location: 'Fateh Sagar Road, Jaisalmer',
-    // Write the approximate guest capacity as an easy-to-read range.
-    capacity: '80 - 500 guests',
-    // Enter the starting price in lakhs, without a currency symbol.
-    startingPrice: 10,
-    // Enter the number of guests covered by the starting price.
-    startingPriceGuests: 150,
-    // List what the starting price includes; remove or change items to match the venue.
-    priceIncludes: ['Venue rental', 'Garden seating', 'Changing room'],
-    // List the kinds of event spaces available at this venue.
-    spaces: ['Garden lawn', 'Indoor ballroom', 'Poolside'],
-    // Add paths or URLs for photos of this venue.
-    images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
-    // Add search-result details for this venue page.
+    name: 'Chokhi Dhani The Palace Hotel Jaisalmer',
+    location: 'National Highway 15, Barmer Road, opposite Maheshwari Hospital, Suthar Para, Jaisalmer, Rajasthan',
+    capacity: '100 - 1500 guests',
+    startingPrice: 750,
+    startingPriceGuests: 100,
+    priceIncludes: [
+      'Expansive outdoor lawn, poolside area, and indoor banquet hall',
+      'Guest rooms on site (57 rooms)',
+      'On-site parking (approx 20 cars)',
+    ],
+    spaces: [
+      'Lawn Area (up to 1000 seated, 1500 floating)',
+      'Poolside Area (up to 150 seated, 200 floating)',
+      'Banquet Hall (up to 100 seated, 150 floating)',
+    ],
+    images: [],
     meta: {
-      // Write a page title of about 60 characters, including the venue and city.
-      title: 'Garden Courtyard Udaipur Wedding Venue | Weddings Vibe',
-      // Write a useful search description of about 150–160 characters.
-      description: 'See Garden Courtyard Retreat, a relaxed Udaipur wedding venue for 80 to 500 guests. Browse its garden, ballroom and poolside spaces, then enquire.',
+      title: 'Chokhi Dhani The Palace Hotel Jaisalmer Wedding | Weddings Vibe',
+      description: 'Host a traditional Rajasthani wedding for 100 to 1500 guests at Chokhi Dhani The Palace Hotel Jaisalmer, featuring a grand lawn, poolside, and 57 rooms.',
     },
   },
-
   {
-    // Use a unique lowercase URL name for this venue.
-    slug: "royal-garden-wedding-resort",
-    // Copy the slug of the city where this venue is located.
+    slug: 'suryagarh-jaisalmer',
     citySlug: 'jaisalmer',
-    // Write the venue's public name.
-    name: "Royal Garden Wedding Resort",
-    // Write the neighbourhood or a short address line.
-    location: "City Center, Jaisalmer",
-    // Write the approximate guest capacity as an easy-to-read range.
-    capacity: '80 - 500 guests',
-    // Enter the starting price in lakhs, without a currency symbol.
-    startingPrice: 10,
-    // Enter the number of guests covered by the starting price.
-    startingPriceGuests: 150,
-    // List what the starting price includes; remove or change items to match the venue.
-    priceIncludes: ['Venue rental', 'Garden seating', 'Changing room'],
-    // List the kinds of event spaces available at this venue.
-    spaces: ['Garden lawn', 'Indoor ballroom', 'Poolside'],
-    // Add paths or URLs for photos of this venue.
-    images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
-    // Add search-result details for this venue page.
+    name: 'Suryagarh Jaisalmer',
+    location: 'Kahala Phata, Jaisalmer - Sam - Dhanana Road, Jaisalmer, Rajasthan',
+    capacity: '100 - 1200 guests',
+    startingPrice: 12500,
+    startingPriceGuests: 100,
+    priceIncludes: [
+      'Multiple luxury outdoor courtyards, lakeside deck, and Khuzamsha Hall',
+      'Luxury suites and haveli rooms on site (113 rooms)',
+      'On-site parking (approx 80 cars)',
+    ],
+    spaces: [
+      'Celebration Lawn (up to 800 seated, 1200 floating)',
+      'Lakeside (up to 400 seated, 600 floating)',
+      'Sunset Patio (up to 300 seated, 450 floating)',
+      'Khuzamsha Hall (up to 100 seated, 150 floating)',
+      'Yoga Garden (up to 100 seated, 150 floating)',
+    ],
+    images: [],
     meta: {
-      // Write a page title of about 60 characters, including the venue and city.
-      title: "Royal Garden Wedding Resort in Jaisalmer | Weddings Vibe",
-      // Write a useful search description of about 150–160 characters.
-      description: "Discover Royal Garden Wedding Resort in Jaisalmer, a wedding setting for 80 to 500 guests. Explore its lawns, ballroom and poolside spaces, then enquire.",
+      title: 'Suryagarh Jaisalmer Royal Wedding Venue | Weddings Vibe',
+      description: 'Celebrate an iconic Thar Desert palace wedding at Suryagarh Jaisalmer. Suits 100 to 1200 guests with lakeside venues, celebration lawns, and 113 rooms.',
+    },
+  },
+  {
+    slug: 'jaisalkot',
+    citySlug: 'jaisalmer',
+    name: 'Jaisalkot',
+    location: 'Off Jaisalmer - Sam - Dhanana Road, Kuldhara Turn, Jaisalmer, Rajasthan',
+    capacity: '100 - 1500 guests',
+    startingPrice: 900,
+    startingPriceGuests: 100,
+    priceIncludes: [
+      'Sprawling outdoor lawn, poolside area, and indoor banquet hall',
+      'Heritage-style guest rooms on site (50 rooms)',
+      'Scenic desert fort ambiance near Kuldhara',
+    ],
+    spaces: [
+      'Lawn (up to 1000 seated, 1500 floating)',
+      'Banquet Hall (up to 250 seated, 350 floating)',
+      'Poolside (up to 100 seated, 150 floating)',
+    ],
+    images: [],
+    meta: {
+      title: 'Jaisalkot Jaisalmer Destination Wedding Venue | Weddings Vibe',
+      description: 'Plan a regal fort-style celebration at Jaisalkot for 100 to 1500 guests, offering vast lawns, a poolside setting, and 50 heritage rooms.',
+    },
+  },
+  {
+    slug: 'skk-the-fern-jaisalmer',
+    citySlug: 'jaisalmer',
+    name: 'SKK The Fern, Jaisalmer',
+    location: 'SD Vyas Hotel Complex, Jodhpur-Barmer Link Rd, Jaisalmer, Rajasthan',
+    capacity: '150 - 3000 guests',
+    startingPrice: 2200,
+    startingPriceGuests: 150,
+    priceIncludes: [
+      'Massive main lawn, two intimate lawns, and indoor banquet hall',
+      'Eco-friendly guest rooms on site (102 to 105)',
+      'Ideal for large-scale destination gatherings',
+    ],
+    spaces: [
+      'Lawn 1 (up to 2500 seated, 3000 floating)',
+      'Small Lawn 1 (up to 150 seated, 300 floating)',
+      'Small Lawn 2 (up to 150 seated, 300 floating)',
+      'Hall 1 (up to 150 seated, 200 floating)',
+    ],
+    images: [],
+    meta: {
+      title: 'SKK The Fern Jaisalmer Wedding Venue | Weddings Vibe',
+      description: 'Host grand weddings of 150 to 3000 guests at SKK The Fern, Jaisalmer. Features expansive outdoor lawns, an indoor hall, and over 100 rooms.',
+    },
+  },
+  {
+    slug: 'hotel-heritage-inn-jaisalmer',
+    citySlug: 'jaisalmer',
+    name: 'Hotel Heritage Inn',
+    location: 'Hotel Complex, 4, Jaisalmer - Sam - Dhanana Rd, CVS Colony, Kishan Ghat, Jaisalmer, Rajasthan',
+    capacity: '50 - 150 guests',
+    startingPrice: 850,
+    startingPriceGuests: 50,
+    priceIncludes: [
+      'Indoor banquet hall, garden lawn, and poolside venue',
+      'Guest rooms on site (78 to 80)',
+      'On-site parking (approx 30 cars)',
+    ],
+    spaces: [
+      'Banquet Hall (up to 100 seated, 150 floating)',
+      'Lawn (up to 50 seated, 100 floating)',
+      'Poolside (up to 50 seated, 100 floating)',
+    ],
+    images: [],
+    meta: {
+      title: 'Hotel Heritage Inn Jaisalmer Wedding Venue | Weddings Vibe',
+      description: 'An intimate wedding retreat at Hotel Heritage Inn on Sam Road, Jaisalmer. Tailored for 50 to 150 guests with indoor hall, lawn, and poolside spaces.',
+    },
+  },
+  {
+    slug: 'taj-gorbandh-palace',
+    citySlug: 'jaisalmer',
+    name: 'Taj Gorbandh Palace',
+    location: 'Tourist Complex, Jaisalmer - Sam - Dhanana Rd, near Kishan Ghat, Ram Kund, Jaisalmer, Rajasthan',
+    capacity: '35 - 1500 guests',
+    startingPrice: 4000,
+    startingPriceGuests: 35,
+    priceIncludes: [
+      'Mewar Lawn, poolside deck, and two indoor banquet venues',
+      'Palace guest rooms on site (83 rooms)',
+      'On-site parking (approx 100 cars)',
+    ],
+    spaces: [
+      'Mewar Lawn (up to 1000 seated, 1500 floating)',
+      'Mewar Banquet Room (up to 200 seated, 280 floating)',
+      'Qafila (up to 100 seated, 150 floating)',
+      'Poolside (up to 35 seated, 50 floating)',
+    ],
+    images: [],
+    meta: {
+      title: 'Taj Gorbandh Palace Jaisalmer Wedding Venue | Weddings Vibe',
+      description: 'Experience royal Taj hospitality at Taj Gorbandh Palace, Jaisalmer. Accommodates 35 to 1500 guests across Mewar Lawn, indoor halls, and poolside spaces.',
+    },
+  },
+  {
+    slug: 'himmatgarh-palace-heritage-boutique-hotel',
+    citySlug: 'jaisalmer',
+    name: 'Himmatgarh Palace Heritage Boutique Hotel',
+    location: 'Ramgarh Road, Ram Kund, Jaisalmer, Rajasthan',
+    capacity: '70 - 1000 guests',
+    startingPrice: 850,
+    startingPriceGuests: 70,
+    priceIncludes: [
+      'Panoramic outdoor lawn, poolside terrace, and indoor hall',
+      'Heritage boutique rooms on site (up to 40 rooms)',
+      'Fortress-inspired architecture overlooking Jaisalmer',
+    ],
+    spaces: [
+      'Lawn (up to 700 seated, 1000 floating)',
+      'Poolside (up to 100 seated, 150 floating)',
+      'Hall (up to 70 seated, 100 floating)',
+    ],
+    images: [],
+    meta: {
+      title: 'Himmatgarh Palace Heritage Boutique Hotel Wedding | Weddings Vibe',
+      description: 'Celebrate amidst sandstone ramparts at Himmatgarh Palace Heritage Boutique Hotel in Jaisalmer, suitable for weddings of 70 to 1000 guests.',
+    },
+  },
+  {
+    slug: 'storii-by-itc-hotels-jaisalmer',
+    citySlug: 'jaisalmer',
+    name: 'Storii By ITC Hotels, Jaisalmer',
+    location: 'Hotel Complex, Plot No 7, Jodhpur - Jaisalmer Rd, Jaisalmer, Rajasthan',
+    capacity: 'Contact for capacity',
+    startingPrice: 3500,
+    startingPriceGuests: 100,
+    priceIncludes: [
+      'Air-conditioned indoor event spaces and poolside area',
+      'Luxury guest rooms on site (130 rooms)',
+      'In-house gourmet catering by ITC Hotels',
+    ],
+    spaces: [
+      'AC Event Space',
+      'Poolside Space',
+    ],
+    images: [],
+    meta: {
+      title: 'Storii By ITC Hotels Jaisalmer Wedding Venue | Weddings Vibe',
+      description: 'Curate a bespoke destination wedding at Storii By ITC Hotels, Jaisalmer, offering 130 luxury rooms, poolside venues, and signature ITC hospitality.',
+    },
+  },
+  {
+    slug: 'jaisalmer-marriott-resort-and-spa',
+    citySlug: 'jaisalmer',
+    name: 'Jaisalmer Marriott Resort & Spa',
+    location: 'Jaisalmer - Sam - Dhanana Rd, Police Line, Kishan Ghat, Jaisalmer, Rajasthan',
+    capacity: '180 - 2000 guests',
+    startingPrice: 3500,
+    startingPriceGuests: 180,
+    priceIncludes: [
+      'Central Courtyard, Ballroom with Palm Garden, poolside, and indoor banquet',
+      'Luxury rooms and suites on site (137 rooms)',
+      'On-site parking (approx 25 cars)',
+    ],
+    spaces: [
+      'Central Courtyard (up to 300 seated, 2000 floating)',
+      'Ballroom + Palm Garden (up to 500 seated, 600 floating)',
+      'Indoor Banquet (up to 300 seated, 400 floating)',
+      'Poolside (up to 180 seated, 200 floating)',
+    ],
+    images: [],
+    meta: {
+      title: 'Jaisalmer Marriott Resort & Spa Wedding Venue | Weddings Vibe',
+      description: 'Host a lavish Golden City wedding for 180 to 2000 guests at Jaisalmer Marriott Resort & Spa, featuring a grand central courtyard and 137 rooms.',
+    },
+  },
+  {
+    slug: 'fort-rajwada-jaisalmer',
+    citySlug: 'jaisalmer',
+    name: 'Fort Rajwada, Jaisalmer',
+    location: 'No.1, Hotel Complex, Jodhpur Barmer Link Road, Indira Colony, Jaisalmer, Rajasthan',
+    capacity: '50 - 1500 guests',
+    startingPrice: 5500,
+    startingPriceGuests: 50,
+    priceIncludes: [
+      'Two expansive lawns, open terrace, poolside, and indoor dining hall',
+      'Royal guest rooms and suites on site (95 rooms)',
+      'Authentic sandstone architecture and courtyard charm',
+    ],
+    spaces: [
+      'Lawn 2 (up to 1000 seated, 1500 floating)',
+      'Lawn 1 (up to 500 seated, 750 floating)',
+      'Terrace (up to 250 seated, 400 floating)',
+      'Dining Hall (up to 120 seated, 200 floating)',
+      'Poolside (up to 50 seated, 100 floating)',
+    ],
+    images: [],
+    meta: {
+      title: 'Fort Rajwada Jaisalmer Royal Wedding Venue | Weddings Vibe',
+      description: 'Step into royal splendor at Fort Rajwada, Jaisalmer. Ideal for weddings of 50 to 1500 guests across twin lawns, scenic terraces, and 95 rooms.',
+    },
+  },
+  {
+    slug: 'welcomheritage-mandir-palace',
+    citySlug: 'jaisalmer',
+    name: 'WelcomHeritage Mandir Palace',
+    location: 'Gandhi Chowk Rd, Sadar Bazar, Kishan Ghat, Jaisalmer, Rajasthan',
+    capacity: '200 - 250 guests',
+    startingPrice: 1200,
+    startingPriceGuests: 200,
+    priceIncludes: [
+      'Historic palace outdoor lawn',
+      'Heritage palace rooms on site (up to 35 rooms)',
+      'On-site parking (approx 50 cars)',
+    ],
+    spaces: [
+      'Lawn (up to 200 seated, 250 floating)',
+    ],
+    images: [],
+    meta: {
+      title: 'WelcomHeritage Mandir Palace Jaisalmer Wedding | Weddings Vibe',
+      description: 'Exchange vows inside a centuries-old royal residence at WelcomHeritage Mandir Palace, Jaisalmer, suited for intimate weddings of 200 to 250 guests.',
+    },
+  },
+  {
+    slug: 'desert-tulip-jaisalmer',
+    citySlug: 'jaisalmer',
+    name: 'Desert Tulip Jaisalmer',
+    location: 'Plot No 4, Hotel Complex, Jodhpur Road, NH 15, Jaisalmer, Rajasthan',
+    capacity: '80 - 1200 guests',
+    startingPrice: 850,
+    startingPriceGuests: 80,
+    priceIncludes: [
+      'Central Courtyard, Meherab Rooftop, Saanjh Terrace, and indoor ballroom',
+      'Guest rooms on site (64 rooms)',
+      'On-site parking (approx 100 cars)',
+    ],
+    spaces: [
+      'Central Courtyard (up to 800 seated, 1200 floating)',
+      'Meherab Rooftop (up to 450 seated, 700 floating)',
+      'Ballroom (up to 250 seated, 400 floating)',
+      'Saanjh Terrace (up to 80 seated, 150 floating)',
+    ],
+    images: [],
+    meta: {
+      title: 'Desert Tulip Jaisalmer Wedding Venue | Weddings Vibe',
+      description: 'Celebrate under the desert sky at Desert Tulip Jaisalmer. Hosts 80 to 1200 guests across Meherab Rooftop, Central Courtyard, and indoor ballroom.',
+    },
+  },
+  {
+    slug: 'sairafort-sarovar-portico-jaisalmer',
+    citySlug: 'jaisalmer',
+    name: 'Sairafort Sarovar Portico, Jaisalmer',
+    location: 'SPL-1, Industrial Area, RIICO, Jaisalmer, Rajasthan',
+    capacity: '70 - 500 guests',
+    startingPrice: 1200,
+    startingPriceGuests: 70,
+    priceIncludes: [
+      'Outdoor lawn area and indoor banquet hall',
+      'Contemporary guest rooms on site (50 to 53)',
+      'Modern hospitality with traditional Rajasthani accents',
+    ],
+    spaces: [
+      'Lawn Area (up to 300 seated, 500 floating)',
+      'Banquet Hall (up to 70 seated, 150 floating)',
+    ],
+    images: [],
+    meta: {
+      title: 'Sairafort Sarovar Portico Jaisalmer Wedding | Weddings Vibe',
+      description: 'Host a seamless wedding of 70 to 500 guests at Sairafort Sarovar Portico, Jaisalmer, offering an outdoor lawn, indoor banquet hall, and 53 rooms.',
+    },
+  },
+  {
+    slug: 'club-mahindra-jaisalmer',
+    citySlug: 'jaisalmer',
+    name: 'Club Mahindra, Jaisalmer',
+    location: 'New Civil Airport Road, Thawha, Jaisalmer, Rajasthan',
+    capacity: '150 - 300 guests',
+    startingPrice: 500,
+    startingPriceGuests: 150,
+    priceIncludes: [
+      'Spacious indoor banquet hall',
+      'Desert-themed resort rooms on site (69 rooms)',
+      'Convenient access near Jaisalmer Airport Road',
+    ],
+    spaces: [
+      'Banquet Hall (up to 150 seated, 300 floating)',
+    ],
+    images: [],
+    meta: {
+      title: 'Club Mahindra Jaisalmer Wedding Venue | Weddings Vibe',
+      description: 'Plan a memorable family wedding at Club Mahindra, Jaisalmer for 150 to 300 guests, featuring an indoor banquet hall and 69 comfortable resort rooms.',
+    },
+  },
+  {
+    slug: 'hotel-lal-garh-fort-and-palace',
+    citySlug: 'jaisalmer',
+    name: 'Hotel Lal Garh Fort And Palace',
+    location: 'Patwa Haveli Foundation, Amar Sagar Pol, Jaisalmer, Rajasthan',
+    capacity: '20 - 500 guests',
+    startingPrice: 0,
+    startingPriceGuests: 20,
+    priceIncludes: [
+      'Outdoor lawn, terrace, poolside, and indoor hall',
+      'Heritage guest rooms on site (up to 32 rooms)',
+      'Historic location near Amar Sagar Pol',
+    ],
+    spaces: [
+      'Lawn (up to 70 seated, 500 floating)',
+      'Hall (up to 50 seated, 100 floating)',
+      'Terrace (up to 50 seated, 100 floating)',
+      'Poolside (up to 20 seated, 100 floating)',
+    ],
+    images: [],
+    meta: {
+      title: 'Hotel Lal Garh Fort And Palace Jaisalmer Wedding | Weddings Vibe',
+      description: 'Host an intimate heritage wedding at Hotel Lal Garh Fort And Palace in Jaisalmer. Ideal for 20 to 500 guests with lawn, terrace, and poolside spaces.',
     },
   },
 
+  
+  ////////////////// Rishikesh venues //////////////////////////////////
+
+
+{
+    slug: 'hotel-indira-nikunj',
+    citySlug: 'rishikesh',
+    name: 'Hotel Indira Nikunj',
+    location: 'Unit No.46, Sivananda Ashram Road, Shisham Jhari, Muni Ki Reti, Rishikesh, Uttarakhand',
+    capacity: '100 - 500 guests',
+    // FILL THIS: ask the client. 0 means "price on request".
+    startingPrice: 0,
+    startingPriceGuests: 100,
+    priceIncludes: [
+      'Multiple indoor banquet halls and a scenic rooftop',
+      'Guest rooms on site (32 to 43)',
+      'On-site parking (approx 20 cars)',
+    ],
+    spaces: [
+      'The Neeraj Ganga Indira Nikunj (up to 300 seated, 500 floating)',
+      'Rooftop (up to 120 seated, 200 floating)',
+      'Banquet Hall - First Floor (up to 100 seated, 150 floating)',
+      'Banquet Hall - Ground Floor (up to 100 seated, 150 floating)',
+    ],
+    images: [],
+    meta: {
+      title: 'Hotel Indira Nikunj Rishikesh Wedding Venue | Weddings Vibe',
+      description: 'Host your spiritual riverside wedding at Hotel Indira Nikunj in Muni Ki Reti, Rishikesh. Ideal for 100 to 500 guests with rooftop and indoor banquet options.',
+    },
+  },
 
   {
-    // Use a unique lowercase URL name for this venue.
-    slug: 'garden-courtyard-retreat',
-    // Copy the slug of the city where this venue is located.
+    slug: 'the-westin-resort-and-spa-himalayas',
     citySlug: 'rishikesh',
-    // Write the venue's public name.
-    name: 'Garden Courtyard Retreat',
-    // Write the neighbourhood or a short address line.
-    location: 'Fateh Sagar Road, Rishikesh',
-    // Write the approximate guest capacity as an easy-to-read range.
-    capacity: '80 - 500 guests',
-    // Enter the starting price in lakhs, without a currency symbol.
-    startingPrice: 10,
-    // Enter the number of guests covered by the starting price.
-    startingPriceGuests: 150,
-    // List what the starting price includes; remove or change items to match the venue.
-    priceIncludes: ['Venue rental', 'Garden seating', 'Changing room'],
-    // List the kinds of event spaces available at this venue.
-    spaces: ['Garden lawn', 'Indoor ballroom', 'Poolside'],
-    // Add paths or URLs for photos of this venue.
-    images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
-    // Add search-result details for this venue page.
+    name: 'The Westin Resort & Spa, Himalayas',
+    location: 'Khasra No 605, Narendra Nagar, Sakalana, Rishikesh, Uttarakhand',
+    capacity: '750 - 1000 guests',
+    // FILL THIS: ask the client. 0 means "price on request".
+    startingPrice: 0,
+    startingPriceGuests: 750,
+    priceIncludes: [
+      'Expansive outdoor Grand Ballroom space',
+      'Luxury guest rooms and suites on site (120 to 141)',
+      'Mountain-view hospitality in Narendra Nagar',
+    ],
+    spaces: [
+      'Grand Ballroom (up to 750 seated, 1000 floating)',
+    ],
+    images: [],
     meta: {
-      // Write a page title of about 60 characters, including the venue and city.
-      title: 'Garden Courtyard Udaipur Wedding Venue | Weddings Vibe',
-      // Write a useful search description of about 150–160 characters.
-      description: 'See Garden Courtyard Retreat, a relaxed Udaipur wedding venue for 80 to 500 guests. Browse its garden, ballroom and poolside spaces, then enquire.',
+      title: 'The Westin Resort & Spa Himalayas Rishikesh Wedding | Weddings Vibe',
+      description: 'Plan a grand destination celebration for 750 to 1000 guests at The Westin Resort & Spa, Himalayas. Featuring luxury stays and panoramic valley views.',
+    },
+  },
+  {
+    slug: 'the-grand-shiva-resort-and-spa',
+    citySlug: 'rishikesh',
+    name: 'The Grand Shiva Resort and Spa',
+    location: 'Shivpuri-Rishikesh Highway Near GREEF Camp, Bawani, Badrinath Highway, Rishikesh, Uttarakhand',
+    capacity: '150 - 250 guests',
+    // FILL THIS: ask the client. 0 means "price on request".
+    startingPrice: 0,
+    startingPriceGuests: 150,
+    priceIncludes: [
+      'Spacious indoor banquet hall for intimate gatherings',
+      'Scenic location along the Shivpuri-Rishikesh Highway',
+      'Flexible catering and decor setup options',
+    ],
+    spaces: [
+      'Banquet Hall (up to 150 seated, 250 floating)',
+    ],
+    images: [],
+    meta: {
+      title: 'The Grand Shiva Resort and Spa Rishikesh Wedding | Weddings Vibe',
+      description: 'Celebrate your special day amidst nature at The Grand Shiva Resort and Spa on Badrinath Highway, Rishikesh. Well-suited for 150 to 250 guests.',
+    },
+  },
+  {
+    slug: 'justa-rasa-retreat-and-spa-rishikesh',
+    citySlug: 'rishikesh',
+    name: 'JuSTa Rasa Retreat & Spa, Rishikesh',
+    location: 'Mohan Chatti, Rishikesh, Uttarakhand',
+    capacity: '80 - 200 guests',
+    // FILL THIS: ask the client. 0 means "price on request".
+    startingPrice: 0,
+    startingPriceGuests: 80,
+    priceIncludes: [
+      'Indoor banquet hall, poolside deck, and open lawn',
+      'Boutique guest rooms on site (54 rooms)',
+      'Serene Mohan Chatti valley setting',
+    ],
+    spaces: [
+      'Banquet Hall (up to 170 seated, 200 floating)',
+      'Lawn (up to 80 seated, 150 floating)',
+      'Poolside (up to 80 seated, 100 floating)',
+    ],
+    images: [],
+    meta: {
+      title: 'JuSTa Rasa Retreat & Spa Rishikesh Wedding Venue | Weddings Vibe',
+      description: 'Discover JuSTa Rasa Retreat & Spa in Mohan Chatti for boutique weddings of 80 to 200 guests, offering poolside, lawn, and indoor banquet spaces.',
+    },
+  },
+  {
+    slug: 'taj-rishikesh-resort-and-spa-uttarakhand',
+    citySlug: 'rishikesh',
+    name: 'Taj Rishikesh Resort & Spa, Uttarakhand',
+    location: 'Singthali, Near Pebble Beach, Byasi, Rishikesh, Uttarakhand',
+    capacity: '100 - 250 guests',
+    // FILL THIS: ask the client. 0 means "price on request".
+    startingPrice: 0,
+    startingPriceGuests: 100,
+    priceIncludes: [
+      'Riverside outdoor lawn and elegant indoor banquet hall',
+      'Luxury rooms and villas on site (75 to 79)',
+      'Signature Taj hospitality near Byasi',
+    ],
+    spaces: [
+      'Banquet Hall (up to 100 seated, 250 floating)',
+      'Lawn Area (up to 150 seated, 200 floating)',
+    ],
+    images: [],
+    meta: {
+      title: 'Taj Rishikesh Resort & Spa Wedding Venue | Weddings Vibe',
+      description: 'Experience riverside luxury at Taj Rishikesh Resort & Spa in Byasi. Tailor-made for bespoke weddings of 100 to 250 guests with lawn and banquet venues.',
     },
   },
 
-  {
-    // Use a unique lowercase URL name for this venue.
-    slug: "royal-garden-wedding-resort",
-    // Copy the slug of the city where this venue is located.
-    citySlug: 'rishikesh',
-    // Write the venue's public name.
-    name: "Royal Garden Wedding Resort",
-    // Write the neighbourhood or a short address line.
-    location: "City Center, Rishikesh",
-    // Write the approximate guest capacity as an easy-to-read range.
-    capacity: '80 - 500 guests',
-    // Enter the starting price in lakhs, without a currency symbol.
-    startingPrice: 10,
-    // Enter the number of guests covered by the starting price.
-    startingPriceGuests: 150,
-    // List what the starting price includes; remove or change items to match the venue.
-    priceIncludes: ['Venue rental', 'Garden seating', 'Changing room'],
-    // List the kinds of event spaces available at this venue.
-    spaces: ['Garden lawn', 'Indoor ballroom', 'Poolside'],
-    // Add paths or URLs for photos of this venue.
-    images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
-    // Add search-result details for this venue page.
-    meta: {
-      // Write a page title of about 60 characters, including the venue and city.
-      title: "Royal Garden Wedding Resort in Rishikesh | Weddings Vibe",
-      // Write a useful search description of about 150–160 characters.
-      description: "Discover Royal Garden Wedding Resort in Rishikesh, a wedding setting for 80 to 500 guests. Explore its lawns, ballroom and poolside spaces, then enquire.",
-    },
-  },
+
 
 
 // Goa Veneues Name And locations with 

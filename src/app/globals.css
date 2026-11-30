@@ -676,6 +676,13 @@ textarea:focus-visible {
   grid-template-columns: repeat(3, minmax(0, 1fr))
 }
 
+.venue-scroll-status {
+  grid-column: 1 / -1;
+  margin: 12px 0;
+  color: var(--muted);
+  text-align: center;
+}
+
 .cream {
   background: var(--cream)
 }

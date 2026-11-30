@@ -1,6 +1,6 @@
 ﻿import Link from 'next/link';
 import { cities, venues } from '@data/venues';
-import { VenueCard } from '@/components/Site';
+import VenueInfiniteGrid from '@/components/VenueInfiniteGrid';
 
 export const metadata = {
   title: 'Wedding venues',
@@ -17,9 +17,7 @@ export default function VenuesPage() {
         <div className="chips">
           {cities.map((city) => <Link className="chip" href={`/wedding-venues/${city.slug}`} key={city.slug}>{city.name}</Link>)}
         </div>
-        <div className="grid venue-grid">
-          {venues.map((venue) => <VenueCard key={`${venue.citySlug}-${venue.slug}`} venue={venue} />)}
-        </div>
+        <VenueInfiniteGrid venues={venues} />
       </div>
     </section>
   );

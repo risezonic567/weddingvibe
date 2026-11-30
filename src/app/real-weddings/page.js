@@ -1,26 +1,40 @@
-﻿import Link from 'next/link';
-import { weddings } from '@/data/content';
-import { ImageBox } from '@/components/Site';
+import Link from 'next/link';
+import { cities, getVenuesByCity } from '@data/venues';
+import { VenueCardImage } from '@/components/Site';
+
+const venueListings = cities.flatMap((city) => getVenuesByCity(city.slug).slice(0, 3));
 
 export const metadata = {
-  title: 'Real weddings',
-  description: 'Read wedding stories and ideas from couples who planned their celebration with Weddings Vibe.',
+  title: 'Wedding venues | Weddings Vibe',
+  description: 'Explore wedding venues from the Weddings Vibe venue collection, with locations, guest capacity and starting prices.',
 };
 
 export default function RealWeddings() {
   return (
     <section className="sec">
       <div className="wrap">
-        <p className="eyebrow">REAL COUPLES, REAL CELEBRATIONS</p>
-        <h1 className="h2">Weddings that feel like them.</h1>
-        <p className="sub">Stories, ideas and little moments from celebrations.</p>
+        <p className="eyebrow">VENUES FOR YOUR CELEBRATION</p>
+        <h1 className="h2">Find a place for your wedding.</h1>
+        <p className="sub">Explore our venue collection by location, guest capacity and starting price.</p>
         <div className="grid venue-grid">
-          {weddings.map((wedding) => (
-            <Link className="card" href={`/real-weddings/${wedding.slug}`} key={wedding.slug}>
-              <ImageBox image={wedding.images[0]} alt={wedding.title} />
-              <div className="cardbody"><h2>{wedding.title}</h2><p>{wedding.couple}</p></div>
-            </Link>
-          ))}
+          {venueListings.slice(0,10).map((venue) => {
+            const city = cities.find((item) => item.slug === venue.citySlug);
+            return (
+              <Link
+                className="card venue-card"
+                href={`/wedding-venues/${venue.citySlug}/${venue.slug}`}
+                key={`${venue.citySlug}-${venue.slug}`}
+              >
+                <VenueCardImage image={venue.images?.[0]} alt={venue.name} />
+                <div className="cardbody">
+                  <h2>{venue.name}</h2>
+                  <p className="venue-location">{venue.location} · {city?.name}</p>
+                  <p>{venue.capacity}</p>
+                  <strong>{venue.startingPrice ? `Starting from Rs ${venue.startingPrice} Lakh` : 'Price on request'}</strong>
+                </div>
+              </Link>
+            );
+          })}
         </div>
       </div>
     </section>
