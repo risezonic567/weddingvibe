@@ -12,6 +12,7 @@
   "dependencies": {
     "@next/third-parties": "^16.4.6",
     "next": "16.4.5",
+    "nodemailer": "^10.6.2",
     "qr-code-styling": "^1.9.2",
     "qrcode.react": "^4.2.0",
     "react": "19.3.0",

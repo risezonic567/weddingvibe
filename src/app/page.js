@@ -7,6 +7,7 @@ import { weddingImages } from '@/data/wedding-images';
 import HeroLocationSlider from '@/components/HeroLocationSlider';
 import About from '@/components/About';
 import ServicesScroll from '@/components/ServicesScroll';
+import VenueQuiz from "@/components/VenueQuiz";
 // import HowItWorks from '@/components/HowItWorks';
 import StoryScroll from '@/components/StoryScroll';
 
@@ -81,6 +82,8 @@ export default function Home() {
           </Link>
         </div>
       </section>
+<VenueQuiz />
+      
 
       {/* Featured venues */}
       <section className="sec ">
