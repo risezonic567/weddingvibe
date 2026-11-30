@@ -1202,7 +1202,7 @@ export const venues = [
   location: 'Ashram Marg, near Jawahar Circle, Jaipur',
   capacity: '10 - 750 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 500,
   priceIncludes: [
     'Ballrooms, a garden and a poolside',
@@ -1237,7 +1237,7 @@ export const venues = [
   location: 'Kukas, Jaipur',
   capacity: '30 - 1500 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 800,
   priceIncludes: [
     'Large lawns, poolside and indoor ballroom',
@@ -1271,7 +1271,7 @@ export const venues = [
   location: 'Sardar Patel Marg, Shivaji Nagar, Jaipur',
   capacity: '35 - 1500 guests',
   // FILL THIS: ask the client. The source showed an unusually high figure (about 35 lakh), which may be a typo. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 850,
   priceIncludes: [
     'Large lawn, poolside and indoor banquet',
@@ -1342,7 +1342,7 @@ export const venues = [
   location: 'Kunda, Amer, Jaipur',
   capacity: '150 - 700 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 250,
   priceIncludes: [
     'Indoor halls, pre-function area and lawn',
@@ -1372,7 +1372,7 @@ export const venues = [
   name: 'Novotel Jaipur',
   location: 'NH 12, Tonk Road, Sitapura, Jaipur',
   capacity: '1000 - 2000 guests',
-  startingPrice: 3,
+  startingPrice: 10,
   startingPriceGuests: 1000,
   priceIncludes: [
     'Venue rental for one day',
@@ -1402,7 +1402,7 @@ export const venues = [
   location: 'Gopalbari, Jaipur',
   capacity: '250 - 500 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 300,
   priceIncludes: [
     'Indoor hall and open terrace',
@@ -1433,7 +1433,7 @@ export const venues = [
   location: 'Kukas, Jaipur',
   capacity: '500 - 700 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 500,
   priceIncludes: [
     'Lawn and indoor hall',
@@ -1463,7 +1463,7 @@ export const venues = [
   name: 'The JaiBagh Palace',
   location: 'Kacherawalla, Amer, Jaipur',
   capacity: '150 - 1800 guests',
-  startingPrice: 3,
+  startingPrice: 10,
   startingPriceGuests: 1600,
   priceIncludes: [
     'Venue rental for one day',
@@ -1499,7 +1499,7 @@ export const venues = [
   location: 'Dahmi Kalan, Bagru, Jaipur',
   capacity: '100 - 2500 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 1500,
   priceIncludes: [
     'Many gardens, lawns and indoor halls',
@@ -1535,7 +1535,7 @@ export const venues = [
   location: 'Mundota, near Jaipur',
   capacity: '200 - 3500 guests',
   // FILL THIS: ask the client. 0 means "price on request".
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 3000,
   priceIncludes: [
     'Polo lawns, hilltop fort and garden settings',
@@ -1567,7 +1567,7 @@ export const venues = [
   name: 'The Raj Palace Jaipur',
   location: 'Jorawar Singh Gate, Amer Road, Jaipur',
   capacity: '80 - 1200 guests',
-  startingPrice: 0.8,
+  startingPrice: 10,
   startingPriceGuests: 700,
   priceIncludes: [
     'Venue rental for one day',
@@ -1607,7 +1607,7 @@ export const venues = [
   name: 'Rambagh Palace Jaipur',
   location: 'Bhawani Singh Road, Rambagh, Jaipur',
   capacity: '100 - 2000 guests',
-  startingPrice: 3,
+  startingPrice: 10,
   startingPriceGuests: 1000,
   priceIncludes: [
     'Venue rental for one day',
