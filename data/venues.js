@@ -1106,7 +1106,6 @@ export const venues = [
   name: 'Anantara Jewel Bagh Jaipur',
   location: 'Tonk Road, Sitapura, Jaipur',
   capacity: '30 - 1200 guests',
-  // FILL THIS: ask the client. 0 means "price on request".
   startingPrice: 0,
   startingPriceGuests: 1000,
   priceIncludes: [
