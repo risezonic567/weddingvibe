@@ -4,6 +4,7 @@ import { getCityBySlug, getVenue, getVenuesByCity, venues } from '@data/venues';
 import VenueInfiniteGrid from '@/components/VenueInfiniteGrid';
 import VenueEnquiryForm from '@/components/VenueEnquiryForm';
 import VenueGallery from '@/components/VenueGallery';
+import VenueQuiz from '@/components/VenueQuiz';
 
 const baseUrl = 'https://weddingsvibe.com';
 
@@ -45,14 +46,16 @@ export default async function VenueDetailsPage({ params }) {
     <section className="sec">
       <div className="wrap">
         <p className="crumb">
-          <Link href="/">Home</Link> / <Link href={`/wedding-venues/${city.slug}`}>{city.name}</Link> / {venue.name}
+          <Link href="/">Home</Link> / <Link href="/venues">Venues</Link> / <Link href={`/venues/${city.slug}`}>{city.name}</Link> / {venue.name}
         </p>
+        <p><Link className="btn btn-outline" href={`/venues/${city.slug}`}>← Back to {city.name}</Link></p>
         <VenueGallery images={venue.images} venueName={venue.name} />
 
         <div className="detail-layout">
           <article>
             <p className="eyebrow">{venue.location}</p>
             <h1 className="h2">{venue.name}</h1>
+            <Link className="btn" href="#venue-quiz">Get a quote</Link>
             <p>{venue.capacity}</p>
             <h2>Available spaces</h2>
             <ul className="check-list">
@@ -78,6 +81,12 @@ export default async function VenueDetailsPage({ params }) {
             <VenueInfiniteGrid venues={similarVenues} variant="similar" />
           </section>
         )}
+        <section className="seo-copy">
+          <h2>Not sure about this venue? Tell us what you need and we will suggest similar options.</h2>
+          <div id="venue-quiz" className="venue-quiz-anchor">
+            <VenueQuiz source={`venue-${venueSlug}`} defaultCity={city.name} />
+          </div>
+        </section>
       </div>
     </section>
   );

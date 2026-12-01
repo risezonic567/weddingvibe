@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { cities, getCityBySlug, getVenuesByCity } from '@data/venues';
 import VenueInfiniteGrid from '@/components/VenueInfiniteGrid';
+import VenueQuiz from '@/components/VenueQuiz';
 
 const baseUrl = 'https://weddingsvibe.com';
 
@@ -39,14 +40,30 @@ export default async function CityVenuesPage({ params }) {
   return (
     <section className="sec">
       <div className="wrap">
+        <p className="crumb"><Link href="/">Home</Link> / <Link href="/venues">Venues</Link> / {city.name}</p>
+        <p><Link href="/venues" className="btn btn-outline">← Back to all venues</Link></p>
         <p className="eyebrow">WEDDING VENUES IN {city.name.toUpperCase()}</p>
         <h1 className="h2">Wedding venues in {city.name}</h1>
         <p className="sub">
-          {cityVenues.length} {cityVenues.length === 1 ? 'venue' : 'venues'}
+          {cityVenues.length} wedding {cityVenues.length === 1 ? 'venue' : 'venues'} in {city.name}
         </p>
         <p className="sub">{city.intro}</p>
 
-        <VenueInfiniteGrid venues={cityVenues} cityName={city.name} variant="actions" />
+        {cityVenues.length ? (
+          <>
+            <VenueInfiniteGrid
+              venues={cityVenues}
+              cityName={city.name}
+              variant="actions"
+              afterFirstSix={<VenueQuiz source={`destination-${citySlug}`} defaultCity={city.name} />}
+            />
+          </>
+        ) : (
+          <>
+            <p className="sub">We are adding venues in this destination. Share your requirement and we will send options within 24 hours.</p>
+            <VenueQuiz source={`destination-${citySlug}`} defaultCity={city.name} />
+          </>
+        )}
 
         <div className="city-cta">
           <span>Looking for a smaller budget?</span>{' '}
@@ -62,6 +79,7 @@ export default async function CityVenuesPage({ params }) {
             </details>
           ))}
         </section>
+        {cityVenues.length > 0 && <VenueQuiz source={`destination-${citySlug}`} defaultCity={city.name} />}
       </div>
     </section>
   );

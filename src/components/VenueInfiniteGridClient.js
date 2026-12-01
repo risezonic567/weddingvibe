@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { Fragment, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import InfiniteScroll from 'react-infinite-scroll-component';
@@ -73,7 +73,7 @@ function CompactVenueCard({ venue }) {
   );
 }
 
-export default function VenueInfiniteGrid({ venues, cityName, variant = 'compact' }) {
+export default function VenueInfiniteGrid({ venues, cityName, variant = 'compact', afterFirstSix }) {
   const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
   const visibleVenues = venues.slice(0, visibleCount);
 
@@ -83,8 +83,13 @@ export default function VenueInfiniteGrid({ venues, cityName, variant = 'compact
     return <CompactVenueCard venue={venue} key={`${venue.citySlug}-${venue.slug}`} />;
   };
 
-  if (venues.length <= PAGE_SIZE) {
-    return <div className="grid venue-grid">{venues.map(renderVenue)}</div>;
+  if (venues.length <= 6) {
+    return (
+      <>
+        <div className="grid venue-grid">{venues.map(renderVenue)}</div>
+        {afterFirstSix}
+      </>
+    );
   }
 
   return (
@@ -98,7 +103,12 @@ export default function VenueInfiniteGrid({ venues, cityName, variant = 'compact
       hasChildren={visibleVenues.length > 0}
       scrollThreshold="300px"
     >
-      {visibleVenues.map(renderVenue)}
+      {visibleVenues.map((venue, index) => (
+        <Fragment key={`${venue.citySlug}-${venue.slug}`}>
+          {renderVenue(venue)}
+          {index === 5 && afterFirstSix ? <div className="col-span-full">{afterFirstSix}</div> : null}
+        </Fragment>
+      ))}
     </InfiniteScroll>
   );
 }

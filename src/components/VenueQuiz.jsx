@@ -10,10 +10,10 @@ const STEPS = [
 const LISTED = ["Delhi NCR", "Jaipur", "Udaipur", "Goa", "Jim Corbett"];
 const WHATSAPP = "91XXXXXXXXXX"; // apna number daalo (country code ke saath, + ke bina)
 
-export default function VenueQuiz({ source = "quiz" }) {
+export default function VenueQuiz({ source = "quiz", defaultCity }) {
   const [open, setOpen] = useState(false);
   const [step, setStep] = useState(0);
-  const [answers, setAnswers] = useState({});
+  const [answers, setAnswers] = useState(() => defaultCity ? { city: defaultCity } : {});
   const [otherMode, setOtherMode] = useState(false);
   const [otherCity, setOtherCity] = useState("");
   const [name, setName] = useState("");
@@ -22,17 +22,18 @@ export default function VenueQuiz({ source = "quiz" }) {
   const [loading, setLoading] = useState(false);
   const [done, setDone] = useState(false);
 
-  const total = STEPS.length + 1;
+  const activeSteps = defaultCity ? STEPS.slice(1) : STEPS;
+  const total = activeSteps.length + 1;
   const progress = done ? 100 : ((step + 1) / total) * 100;
 
   const reset = () => {
-    setStep(0); setAnswers({}); setOtherMode(false); setOtherCity("");
+    setStep(0); setAnswers(defaultCity ? { city: defaultCity } : {}); setOtherMode(false); setOtherCity("");
     setName(""); setPhone(""); setError(""); setDone(false);
   };
 
   const pick = (value) => {
     if (value === "Other city") { setOtherMode(true); return; }
-    setAnswers((a) => ({ ...a, [STEPS[step].key]: value }));
+    setAnswers((a) => ({ ...a, [activeSteps[step].key]: value }));
     setStep((s) => s + 1);
     setError("");
   };
@@ -122,7 +123,7 @@ export default function VenueQuiz({ source = "quiz" }) {
             </a>
             <button onClick={reset} className="text-xs text-neutral-500 underline">Start again</button>
           </div>
-        ) : step < STEPS.length ? (
+        ) : step < activeSteps.length ? (
           otherMode ? (
             <div className="space-y-3">
               <h3 className="text-lg font-semibold text-[#0C2E16]">Which city are you looking at?</h3>
@@ -131,9 +132,9 @@ export default function VenueQuiz({ source = "quiz" }) {
             </div>
           ) : (
             <div>
-              <h3 className="mb-4 text-lg font-semibold text-[#0C2E16]">{STEPS[step].title}</h3>
+              <h3 className="mb-4 text-lg font-semibold text-[#0C2E16]">{activeSteps[step].title}</h3>
               <div className="grid grid-cols-2 gap-3">
-                {STEPS[step].options.map((o) => (
+                {activeSteps[step].options.map((o) => (
                   <button key={o} onClick={() => pick(o)} className={btn}>{o}</button>
                 ))}
               </div>

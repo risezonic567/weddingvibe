@@ -5486,3 +5486,12 @@ body {
     gap: 10px;
   }
 }
+.venue-quiz-anchor {
+  scroll-margin-top: 6rem;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
