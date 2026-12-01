@@ -1642,66 +1642,236 @@ export const venues = [
   /////////////// uttarakhand venues //////////////////////////////////
 
   {
-    // Use a unique lowercase URL name for this venue.
-    slug: 'garden-courtyard-retreat',
-    // Copy the slug of the city where this venue is located.
+    slug: 'pebbles-resort',
     citySlug: 'uttarakhand',
-    // Write the venue's  name.
-    name: 'Garden Courtyard Retreat',
-    // Write the neighbourhood or a short address line.
-    location: 'Fateh Sagar Road, Uttarakhand',
-    // Write the approximate guest capacity as an easy-to-read range.
-    capacity: '80 - 500 guests',
-    // Enter the starting price in lakhs, without a currency symbol.
+    name: 'Pebbles Resort',
+    location: 'Rishikesh, Dehradun, Uttarakhand',
+    capacity: '30 - 300 guests',
     startingPrice: 10,
-    // Enter the number of guests covered by the starting price.
-    startingPriceGuests: 150,
-    // List what the starting price includes; remove or change items to match the venue.
-    priceIncludes: ['Venue rental', 'Garden seating', 'Changing room'],
-    // List the kinds of event spaces available at this venue.
-    spaces: ['Garden lawn', 'Indoor ballroom', 'Poolside'],
-    // Add paths or URLs for photos of this venue.
-    images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
-    // Add search-result details for this venue page.
+    startingPriceGuests: 30,
+    priceIncludes: [
+      'Scenic outdoor marriage garden and lawn area',
+      'On-site guest accommodation and in-house restaurant',
+      'Hill and River Heval surroundings in Rishikesh',
+    ],
+    spaces: [
+      'Lawn Area & Marriage Garden (up to 300 guests)',
+    ],
+    images: [
+      '/images/uttarakhand/Pebbles%20Resort/1_15_269235-177495484644675.webp',
+      '/images/uttarakhand/Pebbles%20Resort/2_15_269235-177495484680410.webp',
+      '/images/uttarakhand/Pebbles%20Resort/5_15_269235-177495484515945.jpeg',
+      '/images/uttarakhand/Pebbles%20Resort/20251123-1245512-edit_15_269235-176743523483384.webp',
+      '/images/uttarakhand/Pebbles%20Resort/riverside-mandap-1_15_269235-171102374642422.webp',
+      '/images/uttarakhand/Pebbles%20Resort/ashish-digital-art-1719307037-3398116184399618614-48160066273_15_269235-175039809924213.jpeg',
+    ],
     meta: {
-      // Write a page title of about 60 characters, including the venue and city.
-      title: 'Garden Courtyard Udaipur Wedding Venue | Weddings Vibe',
-      // Write a useful search description of about 150–160 characters.
-      description: 'See Garden Courtyard Retreat, a relaxed Udaipur wedding venue for 80 to 500 guests. Browse its garden, ballroom and poolside spaces, then enquire.',
+      title: 'Pebbles Resort Rishikesh Wedding Venue | Weddings Vibe',
+      description: 'Host an intimate mountain wedding for 30 to 300 guests at Pebbles Resort in Rishikesh, surrounded by scenic hills, River Heval, and lush lawns.',
     },
   },
+  {
+    slug: 'forest-vines-by-dls-hotels',
+    citySlug: 'uttarakhand',
+    name: 'Forest Vines by DLS Hotels',
+    location: 'Jim Corbett, Nainital, Uttarakhand',
+    capacity: '100 - 1000 guests',
+    startingPrice: 10,
+    startingPriceGuests: 100,
+    priceIncludes: [
+      'Indoor banquet hall, expansive lawn area, and poolside deck',
+      'Destination resort stay amidst Corbett greenery',
+      'Full-service event planning and catering options',
+    ],
+    spaces: [
+      'Banquet Hall (up to 1000 guests)',
+      'Lawn Area (up to 1000 guests)',
+      'Poolside (for intimate functions)',
+    ],
+    images: [
+      '/images/uttarakhand/forest/12_15_470292-178152513710453.webp',
+      '/images/uttarakhand/forest/16_15_470292-178152516473068.jpeg',
+      '/images/uttarakhand/forest/16_15_470292-178152516473068.webp',
+      '/images/uttarakhand/forest/22_15_470292-178152520182857.webp',
+      '/images/uttarakhand/forest/ambr0647_15_470292-178152534168499.webp',
+      '/images/uttarakhand/forest/pool-raj-0051-hdr_15_470292-171705900519895.webp',
+      '/images/uttarakhand/forest/pool-raj-0249-hdr_15_470292-172381017964706.webp',
+     
+    ],
+    meta: {
+      title: 'Forest Vines by DLS Hotels Jim Corbett Wedding | Weddings Vibe',
+      description: 'Celebrate your destination wedding for 100 to 1000 guests at Forest Vines by DLS Hotels in Jim Corbett, featuring a banquet hall, lawn, and poolside.',
+    },
+  },
+  {
+    slug: 'trideus-the-wild-fraser-corbett',
+    citySlug: 'uttarakhand',
+    name: 'Trideus The Wild Fraser Corbett',
+    location: 'Ramnagar - Jim Corbett, Nainital, Uttarakhand',
+    capacity: '50 - 150 guests',
+    startingPrice: 10,
+    startingPriceGuests: 50,
+    priceIncludes: [
+      'Boutique forest-view wedding and event spaces',
+      'Luxury resort stay in Ramnagar, Jim Corbett',
+      'Curated in-house dining and nature-inspired ambiance',
+    ],
+    spaces: [
+      'Resort Event Spaces (up to 150 guests)',
+    ],
+    images: [
+      '/images/uttarakhand/Trideus/whatsapp-image-2026-05-21-at-11-46-29-am_15_495167-177935084629909.webp',
+      '/images/uttarakhand/Trideus/whatsapp-image-2026-06-23-at-3-41-01-pm_15_495167-178220963982611.webp',
+      '/images/uttarakhand/Trideus/whatsapp-image-2026-06-23-at-3-41-07-pm_15_495167-178220963910504.jpeg',
+      '/images/uttarakhand/Trideus/whatsapp-image-2026-06-23-at-3-41-08-pm_15_495167-178220963926539.jpeg',
+      '/images/uttarakhand/Trideus/whatsapp-image-2026-06-23-at-3-41-18-pm_15_495167-178220964476386.webp',
+    ],
+    meta: {
+      title: 'Trideus The Wild Fraser Corbett Wedding Venue | Weddings Vibe',
+      description: 'Plan an exclusive nature-wrapped wedding for 50 to 150 guests at Trideus The Wild Fraser Corbett in Ramnagar, blending luxury hospitality with forest views.',
+    },
+  },
+  {
+    slug: 'hotel-elara',
+    citySlug: 'uttarakhand',
+    name: 'Hotel Elara',
+    location: 'Rajpur, Dehradun, Uttarakhand',
+    capacity: '50 - 500 guests',
+    startingPrice: 10,
+    startingPriceGuests: 50,
+    priceIncludes: [
+      'Versatile event spaces for mid-to-large gatherings',
+      'Prime location on Rajpur Road, Dehradun',
+      'Custom catering packages for wedding functions',
+    ],
+    spaces: [
+      'Main Event Venue (up to 500 guests)',
+    ],
+    images: [
+      '/images/uttarakhand/hotelerara/2024-09-05-2_15_494387-177381263490161.jpeg',
+      '/images/uttarakhand/hotelerara/2025-04-15_15_494387-177381264744153.jpeg',
+      '/images/uttarakhand/hotelerara/2025-11-21_15_494387-177381265316883.webp',
+      '/images/uttarakhand/hotelerara/banquet-area_15_494387-177737804991538.webp',
+      '/images/uttarakhand/hotelerara/whatsapp-image-2026-08-25-at-15-58-22-1_15_494387-178816462042624.webp',
+      '/images/uttarakhand/hotelerara/whatsapp-image-2026-08-25-at-15-58-22_15_494387-178816462285832.webp',
+      '/images/uttarakhand/hotelerara/whatsapp-image-2026-08-25-at-15-58-23_15_494387-178816462221276.jpeg',
 
+    ],
+    meta: {
+      title: 'Hotel Elara Rajpur Dehradun Wedding Venue | Weddings Vibe',
+      description: 'Host a memorable wedding celebration for 50 to 500 guests at Hotel Elara in Rajpur, Dehradun, offering accessible hospitality and customizable packages.',
+    },
+  },
+  {
+    slug: 'hotel-highland-resort-by-dls-hotels',
+    citySlug: 'uttarakhand',
+    name: 'Hotel Highland Resort by DLS Hotels',
+    location: 'Mussoorie, Dehradun, Uttarakhand',
+    capacity: '100 - 300 guests',
+    startingPrice: 10,
+    startingPriceGuests: 100,
+    priceIncludes: [
+      'Hill-station wedding spaces with panoramic mountain views',
+      'Comfortable guest accommodation in Mussoorie',
+      'In-house hospitality and event support',
+    ],
+    spaces: [
+      'Resort Event Area (up to 300 guests)',
+    ],
+    images: [
+      '/images/uttarakhand/hotelhighland/03_15_470294-178152312021757.webp',
+      '/images/uttarakhand/hotelhighland/img-6720_15_470294-178152313692499.webp',
+      '/images/uttarakhand/hotelhighland/img-9986_15_470294-178152318141460.webp',
+      '/images/uttarakhand/hotelhighland/img-9965_15_470294-172414961970416.webp',
+      '/images/uttarakhand/hotelhighland/img-9886_15_470294-172414968634951.jpeg',
+      '/images/uttarakhand/hotelhighland/screenshot-2024-05-30-143414_15_470294-171705997297109.webp',
+      '/images/uttarakhand/hotelhighland/screenshot-2024-05-30-143519_15_470294-171705998138255.jpeg',
+    ],
+    meta: {
+      title: 'Hotel Highland Resort by DLS Hotels Mussoorie Wedding | Weddings Vibe',
+      description: 'Exchange vows in the Queen of Hills at Hotel Highland Resort by DLS Hotels, Mussoorie. Well-suited for scenic destination weddings of 100 to 300 guests.',
+    },
+  },
+  {
+    slug: 'dls-park-grace-haridwar',
+    citySlug: 'uttarakhand',
+    name: 'DLS Park Grace, Haridwar',
+    location: 'Haridwar City, Haridwar, Uttarakhand',
+    capacity: '50 - 400 guests',
+    startingPrice: 10,
+    startingPriceGuests: 50,
+    priceIncludes: [
+      'Well-appointed event venues for traditional ceremonies',
+      'Convenient city-center accessibility in Haridwar',
+      'In-house catering and guest stay facilities',
+    ],
+    spaces: [
+      'Banquet & Event Space (up to 400 guests)',
+    ],
+    images: [
+      '/images/uttarakhand/dlspark/banquet-dsc-9459-hdr-a2264cfd_15_492229-178394279152630.jpeg',
+      '/images/uttarakhand/dlspark/banquet-dsc-9480-hdr-9bd10545_15_492229-178394279530131.webp',
+      '/images/uttarakhand/dlspark/exterior-dsc-9721-hdr-70d16bd8_15_492229-178394280316365.webp',
+      '/images/uttarakhand/dlspark/garden-dsc-9648-hdr-3639a712_15_492229-178394280726647.webp',
+      '/images/uttarakhand/dlspark/resutrant-dsc-9195-hdr-f090a51e_15_492229-178394282264279.webp',
+    ],
+    meta: {
+      title: 'DLS Park Grace Haridwar Wedding Venue | Weddings Vibe',
+      description: 'Celebrate your wedding festivities for 50 to 400 guests at DLS Park Grace in Haridwar City, combining modern amenities with traditional hospitality.',
+    },
+  },
+  {
+    slug: 'the-divine-river-resort-by-dls-hotels',
+    citySlug: 'uttarakhand',
+    name: 'The Divine River Resort by DLS Hotels',
+    location: 'Rishikesh, Dehradun, Uttarakhand',
+    capacity: '100 - 600 guests',
+    startingPrice: 10,
+    startingPriceGuests: 100,
+    priceIncludes: [
+      'Expansive riverside wedding and reception venues',
+      'Scenic resort accommodation in Rishikesh',
+      'Full-service banquet and hospitality team',
+    ],
+    spaces: [
+      'Riverside Resort Venue (up to 600 guests)',
+    ],
+    images: [
+      '/images/uttarakhand/Thedivenriver/-i3a0328_15_470296-178152180612077.webp',
+      '/images/uttarakhand/Thedivenriver/-i3a1923_15_470296-178152195321586.jpeg',
+      '/images/uttarakhand/Thedivenriver/-i3a3742_15_470296-178152202469982.webp',
+      '/images/uttarakhand/Thedivenriver/-i3a9349_15_470296-178152208432935.webp',
+      '/images/uttarakhand/Thedivenriver/-i3a9365_15_470296-178152210678903.webp',
+      '/images/uttarakhand/Thedivenriver/img-5653_15_470296-178152218512236.jpeg',
+    ],
+    meta: {
+      title: 'The Divine River Resort by DLS Hotels Rishikesh Wedding | Weddings Vibe',
+      description: 'Host a serene riverside wedding for 100 to 600 guests at The Divine River Resort by DLS Hotels in Rishikesh, designed for grand destination celebrations.',
+    },
+  },
 
   {
-    // Use a unique lowercase URL name for this venue.
-    slug: "royal-garden-wedding-resort",
-    // Copy the slug of the city where this venue is located.
-    citySlug: 'uttarakhand',
-    // Write the venue's public name.
-    name: "Royal Garden Wedding Resort",
-    // Write the neighbourhood or a short address line.
-    location: "City Center, Uttarakhand",
-    // Write the approximate guest capacity as an easy-to-read range.
-    capacity: '80 - 500 guests',
-    // Enter the starting price in lakhs, without a currency symbol.
-    startingPrice: 10,
-    // Enter the number of guests covered by the starting price.
-    startingPriceGuests: 150,
-    // List what the starting price includes; remove or change items to match the venue.
-    priceIncludes: ['Venue rental', 'Garden seating', 'Changing room'],
-    // List the kinds of event spaces available at this venue.
-    spaces: ['Garden lawn', 'Indoor ballroom', 'Poolside'],
-    // Add paths or URLs for photos of this venue.
-    images: ['/images/dummy/im3.svg', '/images/dummy/im1.svg'],
-    // Add search-result details for this venue page.
-    meta: {
-      // Write a page title of about 60 characters, including the venue and city.
-      title: "Royal Garden Wedding Resort in Uttarakhand | Weddings Vibe",
-      // Write a useful search description of about 150–160 characters.
-      description: "Discover Royal Garden Wedding Resort in Uttarakhand, a wedding setting for 80 to 500 guests. Explore its lawns, ballroom and poolside spaces, then enquire.",
-    },
+  slug: 'forest-vines-by-dls-hotels',
+  citySlug: 'jim-corbett',
+  name: 'Forest Vines by DLS Hotels',
+  location: 'Jim Corbett, Nainital, Uttarakhand',
+  capacity: '100 - 1000 guests',
+  startingPrice: 10,
+  startingPriceGuests: 100,
+  priceIncludes: [
+    'Expansive resort event spaces for 100 to 1000 guests',
+    'Scenic forest-edge hospitality in Jim Corbett, Nainital',
+    'In-house wedding catering and celebration packages',
+  ],
+  spaces: [
+    'Main Resort Venue (up to 1000 guests)',
+  ],
+  images: [],
+  meta: {
+    title: 'Forest Vines by DLS Hotels Jim Corbett Wedding Venue | Weddings Vibe',
+    description: 'Plan a nature-inspired destination wedding for 100 to 1000 guests at Forest Vines by DLS Hotels in Jim Corbett, Nainital, with customizable catering packages.',
   },
-
+},
 
   /////////// jiaisalmer venues //////////////////////////////////
 
