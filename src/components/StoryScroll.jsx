@@ -6,7 +6,7 @@ import { weddingImages } from '@/data/wedding-images';
 
 export default function StoryScroll() {
   const ref = useRef(null);
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(true);
 
   useEffect(() => {
     const el = ref.current;
@@ -14,10 +14,11 @@ export default function StoryScroll() {
 
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (reduce || !('IntersectionObserver' in window)) {
-      const frame = window.requestAnimationFrame(() => setOpen(true));
-      return () => window.cancelAnimationFrame(frame);
+      setOpen(true);
+      return;
     }
 
+    setOpen(false);
     // jab section screen ke neeche se ~30% andar aa jaye tab khule
     const io = new IntersectionObserver(
       ([entry]) => {

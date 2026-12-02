@@ -1,6 +1,6 @@
 ﻿import Link from 'next/link';
 import { cities, getVenuesByCity, venues } from '@data/venues';
-import { weddings, testimonials, faqs } from '@/data/content';
+import { weddings, faqs } from '@/data/content';
 import { ImageBox, VenueCard, BudgetPlanner } from '@/components/Site';
 import LocationThumb from '@/components/LocationThumb';
 import { weddingImages } from '@/data/wedding-images';
@@ -8,7 +8,8 @@ import HeroLocationSlider from '@/components/HeroLocationSlider';
 import About from '@/components/About';
 import ServicesScroll from '@/components/ServicesScroll';
 import VenueQuiz from "@/components/VenueQuiz";
-// import HowItWorks from '@/components/HowItWorks';
+import HowItWorks from '@/components/HowItWorks';
+import TestimonialCarousel from '@/components/TestimonialCarousel';
 import StoryScroll from '@/components/StoryScroll';
 
 export const metadata = {
@@ -32,6 +33,26 @@ const WHY = [
   ['Vendors in one place', 'Decor, photography, catering, mehendi and music, all under one roof.'],
   ['Support till the big day', 'We stay in touch so you can enjoy every ritual.'],
 ];
+
+const HOME_TESTIMONIALS = [
+  {
+    names: 'Aditi & Karan',
+    quote: 'We found a beautiful venue and a team who understood exactly what we wanted. The whole process felt calm.',
+    venue: 'Venue not shared', city: 'City not shared', month: 'Month not shared', image: weddingImages.couple,
+  },
+  {
+    names: 'Simran & Varun',
+    quote: 'Clear pricing and thoughtful recommendations made planning from another city so much easier.',
+    venue: 'Venue not shared', city: 'City not shared', month: 'Month not shared', image: weddingImages.ceremony,
+  },
+  {
+    names: 'Megha & Rishabh',
+    quote: 'Every detail came together wonderfully. We could enjoy our wedding knowing the team had it handled.',
+    venue: 'Venue not shared', city: 'City not shared', month: 'Month not shared', image: weddingImages.celebration,
+  },
+];
+
+const GOOGLE_RATING = null;
 
 export default function Home() {
   return (
@@ -82,7 +103,9 @@ export default function Home() {
           </Link>
         </div>
       </section>
-<VenueQuiz />
+      <div id="venue-quiz" className="home-venue-quiz">
+        <VenueQuiz />
+      </div>
       
 
       {/* Featured venues */}
@@ -114,40 +137,7 @@ export default function Home() {
 
       <ServicesScroll />
 
-      {/* <HowItWorks /> */}
-
-      <section className="sec">
-        <div className="wrap">
-          <div className="center">
-            <h2 className="h2">How it works</h2>
-            <p className="sub">From first idea to a venue shortlist in four simple steps.</p>
-          </div>
-          <div className="hw">
-            {[['01', 'Tell us what you need', 'Share your city, date, guest count and budget. It takes about two minutes.'], ['02', 'Explore venues', 'Review photos, capacity, spaces and starting prices.'], ['03', 'Talk to a planner', 'Get a free consultation and arrange site visits for your shortlist.'], ['04', 'Plan with confidence', 'Choose a venue with help from your wedding planning team.']].map(([n, t, d], i) => (
-              <article className="hw-step" key={n}>
-                <div className="hw-num">{n}</div>
-                <span className="hw-lbl">Step {i + 1}</span>
-                <h3>{t}</h3>
-                <p>{d}</p>
-                <ul className="hw-li">
-                  <li>{[['Pick a city and date', 'Shortlist your favourites', 'Call or WhatsApp', 'One point of contact'][i]]}</li>
-                  <li>{[['Set guests and budget', 'Clear pricing upfront', 'No obligation', 'Coordinator on the day'][i]]}</li>
-                </ul>
-              </article>
-            ))}
-          </div>
-          <div className="hw-cta">
-            <div>
-              <strong>Ready to find your venue?</strong>
-              <p>Start with your city and date. We will do the shortlisting.</p>
-            </div>
-            <div className="actions">
-              <Link className="btn" href="/contact">Start my wedding planning</Link>
-              <a className="btn btn-light" href="https://wa.me/919266730494">Chat on WhatsApp</a>
-            </div>
-          </div>
-        </div>
-      </section>
+      <HowItWorks />
 
       <StoryScroll />
 
@@ -235,37 +225,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Reviews */}
-      <section className="sec">
-        <div className="wrap">
-          <div className="center">
-            <p className="eyebrow rv-eyebrow">TESTIMONIALS</p>
-            <h2 className="h2">
-              Loved by <em className="gold-em">couples</em>
-            </h2>
-            <p className="sub">What families say after their celebration.</p>
-          </div>
-
-          <div className="rv-grid">
-            {(testimonials || []).slice(0, 3).map((t, i) => (
-              <figure className="rv-card" key={t.name || i}>
-                <span className="rv-quote" aria-hidden="true">&ldquo;</span>
-                <div className="rv-stars" aria-label="5 out of 5 stars">â˜…â˜…â˜…â˜…â˜…</div>
-                <blockquote>{t.quote || t.text || t.review}</blockquote>
-                <figcaption>
-                  <span className="rv-avatar" aria-hidden="true">
-                    {(t.name || 'W').charAt(0)}
-                  </span>
-                  <span>
-                    <strong>{t.name}</strong>
-                    {t.city ? <small>{t.city}</small> : null}
-                  </span>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </div>
-      </section>
+      <TestimonialCarousel testimonials={HOME_TESTIMONIALS} rating={GOOGLE_RATING} />
 
       {/* FAQ */}
       <section className="sec ">

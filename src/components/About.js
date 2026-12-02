@@ -11,9 +11,9 @@ const STATS = [
   { value: String(cities.length), label: 'Cities listed' },
 ];
 
-function useReveal(threshold = 0.4) {
+function useReveal(threshold = 0.1) {
   const ref = useRef(null);
-  const [shown, setShown] = useState(false);
+  const [shown, setShown] = useState(true);
 
   useEffect(() => {
     const el = ref.current;
@@ -21,10 +21,11 @@ function useReveal(threshold = 0.4) {
 
     const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (reduce || !('IntersectionObserver' in window)) {
-      const frame = window.requestAnimationFrame(() => setShown(true));
-      return () => window.cancelAnimationFrame(frame);
+      setShown(true);
+      return;
     }
 
+    setShown(false);
     const io = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
