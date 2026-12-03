@@ -15,7 +15,7 @@ export const cities = [
     // Write two or three welcoming sentences about weddings in this city.
     intro: 'Celebrate by the lakes and palaces of Jim Corbett. Find a setting for your wedding and tell our planning team what you have in mind.',
     // Add a public image path or image URL that represents this city.
-    image: 'https://images.unsplash.com/photo-1780127324047-13687fb584d2?auto=format&fit=crop&w=1800&q=85',
+    image: '/images/venues/Jim corbett.jpeg',
     // Add common city questions and short, helpful answers.
     faqs: [
       {
@@ -48,7 +48,7 @@ export const cities = [
     // Write two or three welcoming sentences about weddings in this city.
     intro: 'Celebrate by the lakes and palaces of Udaipur. Find a setting for your wedding and tell our planning team what you have in mind.',
     // Add a public image path or image URL that represents this city.
-    image: 'https://images.unsplash.com/photo-1695956353120-54ce5e91632b?auto=format&fit=crop&w=1800&q=85',
+    image: '/images/venues/udaipur.jpeg',
     // Add common city questions and short, helpful answers.
     faqs: [
       {
@@ -81,7 +81,7 @@ export const cities = [
     // Write two or three welcoming sentences about weddings in this city.
     intro: 'Celebrate by the lakes and palaces of Udaipur. Find a setting for your wedding and tell our planning team what you have in mind.',
     // Add a public image path or image URL that represents this city.
-    image: 'https://images.unsplash.com/photo-1705861143528-beeb8df36bbc?auto=format&fit=crop&w=1800&q=85',
+    image: '/images/venues/delhi ncr.jpeg',
     // Add common city questions and short, helpful answers.
     faqs: [
       {
@@ -114,7 +114,7 @@ export const cities = [
     // Write two or three welcoming sentences about weddings in this city.
     intro: 'Celebrate by the lakes and palaces of Udaipur. Find a setting for your wedding and tell our planning team what you have in mind.',
     // Add a public image path or image URL that represents this city.
-    image: 'https://images.unsplash.com/photo-1793765321137-975858f3daed?auto=format&fit=crop&w=1800&q=85',
+    image: '/images/venues/rishikesh.jpeg',
     // Add common city questions and short, helpful answers.
     faqs: [
       {
@@ -146,9 +146,9 @@ export const cities = [
     // Write the city name as people normally spell it.
     name: 'Jaipur',
     // Write two or three welcoming sentences about weddings in this city.
-    intro: 'Celebrate by the lakes and palaces of Udaipur. Find a setting for your wedding and tell our planning team what you have in mind.',
+    intro: 'Celebrate by the lakes and palaces of Jaipur. Find a setting for your wedding and tell our planning team what you have in mind.',
     // Add a public image path or image URL that represents this city.
-    image: 'https://images.unsplash.com/photo-1524230507669-5ff97982bb5e?auto=format&fit=crop&w=1800&q=85',
+    image: '/images/venues/jaipur.jpeg',
     // Add common city questions and short, helpful answers.
     faqs: [
       {
@@ -182,7 +182,7 @@ export const cities = [
     // Write two or three welcoming sentences about weddings in this city.
     intro: 'Celebrate by the lakes and palaces of Udaipur. Find a setting for your wedding and tell our planning team what you have in mind.',
     // Add a public image path or image URL that represents this city.
-    image: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=85',
+    image: '/images/venues/uttarakhand.jpeg',
     // Add common city questions and short, helpful answers.
     faqs: [
       {
@@ -215,7 +215,7 @@ export const cities = [
     // Write two or three welcoming sentences about weddings in this city.
     intro: 'Celebrate by the lakes and palaces of Udaipur. Find a setting for your wedding and tell our planning team what you have in mind.',
     // Add a public image path or image URL that represents this city.
-    image: 'https://images.unsplash.com/photo-1777816267139-f26e43bedaf7?auto=format&fit=crop&w=1800&q=85',
+    image: '/images/venues/jaisalmer.jpeg',
     // Add common city questions and short, helpful answers.
     faqs: [
       {
@@ -249,7 +249,7 @@ export const cities = [
     // Write two or three welcoming sentences about weddings in this city.
     intro: 'Celebrate by the lakes and palaces of Udaipur. Find a setting for your wedding and tell our planning team what you have in mind.',
     // Add a public image path or image URL that represents this city.
-    image: 'https://images.unsplash.com/photo-1582972236019-ea4af5ffe587?auto=format&fit=crop&w=1800&q=85',
+    image: '/images/venues/goa.jpeg',
     // Add common city questions and short, helpful answers.
     faqs: [
       {

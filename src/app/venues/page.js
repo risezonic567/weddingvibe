@@ -5,8 +5,9 @@ import VenueQuiz from '@/components/VenueQuiz';
 import { ImageBox } from '@/components/Site';
 
 export const metadata = {
-  title: 'Wedding venues',
-  description: 'Explore wedding venues by city and enquire with Weddings Vibe for help with your shortlist.',
+  title: { absolute: 'Browse Wedding Venues in India by City | Weddings Vibe' },
+  description: 'Browse wedding venues across 8 cities in India, including Udaipur, Jaipur, Goa and Delhi NCR. Compare venues and get a shortlist from our planning team.',
+  alternates: { canonical: 'https://weddingsvibe.com/venues' },
 };
 
 export default function VenuesPage() {

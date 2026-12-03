@@ -1,58 +1,58 @@
 ﻿import Link from 'next/link';
 import { cities, getVenuesByCity, venues } from '@data/venues';
-import { weddings, faqs } from '@/data/content';
 import { ImageBox, VenueCard, BudgetPlanner } from '@/components/Site';
 import LocationThumb from '@/components/LocationThumb';
 import { weddingImages } from '@/data/wedding-images';
 import HeroLocationSlider from '@/components/HeroLocationSlider';
 import About from '@/components/About';
 import ServicesScroll from '@/components/ServicesScroll';
-import VenueQuiz from "@/components/VenueQuiz";
+import VenueQuiz from '@/components/VenueQuiz';
 import HowItWorks from '@/components/HowItWorks';
-import TestimonialCarousel from '@/components/TestimonialCarousel';
-import StoryScroll from '@/components/StoryScroll';
+import { site } from '@/data/site';
 
 export const metadata = {
-  title: 'Wedding venues and services across India',
-  description:
-    'Explore wedding venues across India and connect with a planning team for a personalised shortlist.',
+  title: { absolute: 'Weddings Vibe | Wedding Planner in India for Venues & Decor' },
+  description: 'Explore wedding venues in Udaipur, Jaipur, Goa, Jim Corbett and more. Compare details and send one enquiry for a free planning call and venue shortlist.',
+  alternates: { canonical: 'https://weddingsvibe.com/' },
 };
 
 const TRUST = [
   { value: String(venues.length), label: 'Venue options' },
-  { value: '10,000+', label: 'Weddings planned' },
-  { value: 'One', label: 'Enquiry for venue help' },
+  { value: String(cities.length), label: 'Cities listed' },
   { value: 'Free', label: 'Planning call' },
 ];
 
 const WHY = [
-  ['Verified venues', 'Every venue is checked before it is listed, so you compare real options.'],
-  ['Starting prices shown', 'See a clear venue starting price before you send an enquiry.'],
-  ['One enquiry, many venues', 'Send a single enquiry instead of making endless calls.'],
-  ['A planner by your side', 'One point of contact from the first shortlist to the booking.'],
-  ['Vendors in one place', 'Decor, photography, catering, mehendi and music, all under one roof.'],
-  ['Support till the big day', 'We stay in touch so you can enjoy every ritual.'],
+  ['Starting prices on the page', 'See a venue’s starting price before you enquire. Final costs depend on your date, guest count and inclusions.'],
+  ['One enquiry, many venues', 'Send one message and our team can contact venues for you.'],
+  ['A planner by your side', 'One point of contact from the shortlist to the booking.'],
+  ['Vendors in one place', 'Decor, photography, catering, mehendi and music can be arranged through our team.'],
+  ['Support till the big day', 'We keep in touch as you plan the celebration.'],
 ];
 
-const HOME_TESTIMONIALS = [
-  {
-    names: 'Aditi & Karan',
-    quote: 'We found a beautiful venue and a team who understood exactly what we wanted. The whole process felt calm.',
-    venue: 'Venue not shared', city: 'City not shared', month: 'Month not shared', image: weddingImages.couple,
-  },
-  {
-    names: 'Simran & Varun',
-    quote: 'Clear pricing and thoughtful recommendations made planning from another city so much easier.',
-    venue: 'Venue not shared', city: 'City not shared', month: 'Month not shared', image: weddingImages.ceremony,
-  },
-  {
-    names: 'Megha & Rishabh',
-    quote: 'Every detail came together wonderfully. We could enjoy our wedding knowing the team had it handled.',
-    venue: 'Venue not shared', city: 'City not shared', month: 'Month not shared', image: weddingImages.celebration,
-  },
-];
+const CITY_DESCRIPTIONS = {
+  'jim-corbett': 'Resorts by the forest and river, suited to a smaller guest list and a weekend away.',
+  udaipur: 'Lake views and palace courtyards for a destination wedding.',
+  'delhi-ncr': 'Close to the airport and metro for guests travelling from out of town.',
+  rishikesh: 'Venues near the river and foothills, for a quieter, smaller family wedding.',
+  jaipur: 'Palaces and large resorts for a big family and a longer guest list.',
+  uttarakhand: 'Mussoorie, Dehradun, Haridwar and Nainital, with cooler weather and mountain views.',
+  jaisalmer: 'Fort hotels and desert stays for a celebration away from the city.',
+  goa: 'Beach resorts for sunset ceremonies and relaxed sangeet nights.',
+};
 
-const GOOGLE_RATING = null;
+const HOME_FAQS = [
+  ['How much does a wedding planner in India cost?', 'It depends on the city, the number of guests, the venue and which services you want. Tell us your plan and we’ll give you an estimate before you commit to anything.'],
+  ['Can you plan a destination wedding?', 'Before you book, we go through how guests will reach the venue, the weather on your dates, and whether the venue is available.'],
+  ['What do your complete wedding planning services include?', 'Venue shortlisting, decor, photography, catering, bridal makeup, mehendi, music and a coordinator on the day. You can take the full package or only the parts you need.'],
+  ['Can I ask about a venue and services in one go?', 'One enquiry covers both, and our team handles the coordination.'],
+  ['Can you take us for venue visits?', 'Tell us which venues you like and which weekends you’re free. We’ll book the visits, and someone from our team can come along if you want.'],
+  ['Is the starting price what I’ll actually pay?', 'Not always. It’s the lowest price for that venue. What you pay depends on the date, how many guests you have, and what you add.'],
+  ['How do I get started?', 'Send us your date, city and guest count. A planner will call you with a few options.'],
+  ['Is the first consultation free?', 'Yes, the first consultation and the shortlist cost nothing.'],
+  ['Can I plan my wedding from abroad?', 'We use calls, WhatsApp and shared plans, you approve each step online, and our team handles everything on the ground in India.'],
+  ['How can venues join?', 'Fill in the “List your venue” form and our partnerships team will get in touch.'],
+];
 
 export default function Home() {
   return (
@@ -60,7 +60,7 @@ export default function Home() {
       <HeroLocationSlider />
 
       {/* Trust strip */}
-      <section className="trust-strip" aria-label="Why couples trust us">
+      <section className="trust-strip" aria-label="Planning at a glance">
         <div className="wrap trust-strip-row">
           {TRUST.map((t) => (
             <div className="trust-item" key={t.label}>
@@ -75,7 +75,7 @@ export default function Home() {
       <section className="sec">
         <div className="wrap center">
           <h2 className="h2">Any location in mind?</h2>
-          <p className="sub">Choose a wedding venue in your city</p>
+          <p className="sub">Hills, lakes, palaces or a beach. Pick the city you’re dreaming about and see the venues we list there.</p>
           <div className="arches">
             {cities.map((c) => (
               <Link className="arch-item" href={`/wedding-venues/${c.slug}`} key={c.slug}>
@@ -87,6 +87,9 @@ export default function Home() {
                   {getVenuesByCity(c.slug).length}{' '}
                   {getVenuesByCity(c.slug).length === 1 ? 'venue' : 'venues'}
                 </small>
+                <span className="mt-2 max-w-44 text-xs leading-relaxed text-neutral-600">
+                  {CITY_DESCRIPTIONS[c.slug]}
+                </span>
               </Link>
             ))}
           </div>
@@ -104,7 +107,10 @@ export default function Home() {
         </div>
       </section>
       <div id="venue-quiz" className="home-venue-quiz">
-        <VenueQuiz />
+        <VenueQuiz
+          heading="Not sure about your budget?"
+          description="Answer four quick questions and we’ll suggest venues that fit your guest count and spend."
+        />
       </div>
       
 
@@ -115,7 +121,7 @@ export default function Home() {
             <div>
               <h2 className="h2">Featured venues</h2>
               <p className="sub" style={{ marginBottom: 0 }}>
-                Hand-picked places couples enquire about most.
+                A few places to start with. Check the guest capacity and starting price.
               </p>
             </div>
             <Link className="text-link" href="/venues">
@@ -135,11 +141,21 @@ export default function Home() {
 
       <About />
 
+      <section className="sec">
+        <div className="wrap">
+          <p className="eyebrow">DESTINATION WEDDING PLANNING</p>
+          <h2 className="h2">A destination wedding needs more than a nice backdrop</h2>
+          <p className="sub">
+            A beautiful lake or fort means little if your grandparents need two connecting flights and a
+            four-hour drive to reach it. We look at how guests will travel, the weather on your dates,
+            and whether the venue is available before we talk about flowers.
+          </p>
+        </div>
+      </section>
+
       <ServicesScroll />
 
       <HowItWorks />
-
-      <StoryScroll />
 
       {/* Why us */}
       <section className="sec ">
@@ -148,7 +164,7 @@ export default function Home() {
             <h2 className="h2">
               Why couples choose <em className="gold-em">Weddings Vibe</em>
             </h2>
-            <p className="sub">Less stress, clearer prices and one team that stays with you.</p>
+            <p className="sub">Fewer calls, clearer prices, one team.</p>
           </div>
           <div className="why-us">
             {WHY.map(([title, text], i) => (
@@ -186,46 +202,22 @@ export default function Home() {
               What will your <em>wedding cost?</em>
             </h2>
             <p className="budget-copy">
-              A thoughtful first estimate, shaped around your guest list, city and the celebration you have in mind.
+              Enter your guest count, budget and preferred city for a rough planning breakdown. We can work out the exact numbers on a call.
             </p>
             <div className="budget-trust">
-              <span><i aria-hidden="true">âœ¦</i>Free planning call</span>
-              <span><i aria-hidden="true">âœ¦</i>Verified venues only</span>
-              <span><i aria-hidden="true">âœ¦</i>No hidden charges</span>
+              <span><i aria-hidden="true">✦</i>The planning call is free</span>
+              <span><i aria-hidden="true">✦</i>Venues show a starting price</span>
+              <span><i aria-hidden="true">✦</i>Final quote after we talk</span>
             </div>
           </div>
           <div className="budget-card">
             <BudgetPlanner />
+            <p className="mt-4 text-sm text-neutral-500">
+              This is a starting breakdown, not a quote. Your final costs can vary with your date, venue and choices.
+            </p>
           </div>
         </div>
       </section>
-
-      <section className="sec ">
-        <div className="wrap">
-          <div className="section-head">
-            <div>
-              <h2 className="h2">Real weddings</h2>
-              <p className="sub" style={{ marginBottom: 0 }}>
-                Stories and photos from couples who booked through us.
-              </p>
-            </div>
-          </div>
-          <div className="real-mosaic" style={{ marginTop: 32 }}>
-            {weddings.slice(0, 5).map((w, i) => (
-              <ImageBox
-                key={w.slug}
-                image={w.images[i % w.images.length]}
-                alt={i === 0 ? 'Newlyweds celebrating' : 'A real wedding celebration'}
-              />
-            ))}
-          </div>
-          <Link className="btn" href="/real-weddings">
-            See all stories
-          </Link>
-        </div>
-      </section>
-
-      <TestimonialCarousel testimonials={HOME_TESTIMONIALS} rating={GOOGLE_RATING} />
 
       {/* FAQ */}
       <section className="sec ">
@@ -239,7 +231,7 @@ export default function Home() {
           </div>
 
           <div className="faq-list">
-            {(faqs || []).slice(0, 8).map(([question, answer], i) => (
+            {HOME_FAQS.map(([question, answer], i) => (
               <details className="faq-item" key={i}>
                 <summary>{question}</summary>
                 <p>{answer}</p>
@@ -256,8 +248,12 @@ export default function Home() {
       {/* Final CTA */}
       <section className="final-cta">
         <div className="wrap">
-          <h2 className="h2">Ready to start planning?</h2>
-          <p>Tell us your date and city. We&rsquo;ll help with the shortlisting.</p>
+          <h2 className="h2">Ready when you are</h2>
+          <p>
+            Send us your city and wedding date. We’ll come back with a few venues worth visiting. Decor,
+            photography and catering can wait until you’ve picked one. Call{' '}
+            <a href={`tel:${site.phoneLink}`}>{site.phone}</a>, or message us on WhatsApp, {site.hours}.
+          </p>
           <div className="actions">
             <Link className="btn" href="/contact">Start planning</Link>
             <a className="btn btn-light" href="https://wa.me/919266730494">Chat on WhatsApp</a>

@@ -8,6 +8,41 @@ import VenueQuiz from '@/components/VenueQuiz';
 
 const baseUrl = 'https://weddingsvibe.com';
 
+const venueSeo = {
+  'the-den-corbett': {
+    title: 'The Den Corbett Wedding Venue, Corbett | Weddings Vibe',
+    description: 'Planning a wedding at The Den Corbett in Jim Corbett? View details and send one enquiry to Weddings Vibe for a free planning call and venue visit help.',
+  },
+  'golden-tusk': {
+    title: 'Golden Tusk Wedding Venue, Jim Corbett | Weddings Vibe',
+    description: 'Planning a wedding at Golden Tusk in Jim Corbett? View venue details and send one enquiry to Weddings Vibe for a free planning call and venue visit help.',
+  },
+  'fateh-garh-by-fateh-collection': {
+    title: 'Fateh Garh Wedding Venue in Udaipur | Weddings Vibe',
+    description: 'Planning a wedding at Fateh Garh by Fateh Collection in Udaipur? View venue details and send one enquiry for a free planning call and venue visit help.',
+  },
+  'sarasiruham-resort': {
+    title: 'Sarasiruham Resort Weddings, Udaipur | Weddings Vibe',
+    description: 'Planning a wedding at Sarasiruham Resort in Udaipur? View details and send one enquiry to Weddings Vibe for a free planning call and venue visit help.',
+  },
+  'taj-lake-palace-udaipur': {
+    title: 'Taj Lake Palace Wedding Venue, Udaipur | Weddings Vibe',
+    description: 'Planning a wedding at Taj Lake Palace in Udaipur? View venue details and send one enquiry to Weddings Vibe for a free planning call and venue visit help.',
+  },
+  'the-leela-palace-udaipur': {
+    title: 'The Leela Palace Udaipur Wedding Venue | Weddings Vibe',
+    description: 'Planning a wedding at The Leela Palace Udaipur? View venue details and send one enquiry to Weddings Vibe for a free planning call and venue visit help.',
+  },
+  'rambagh-palace-jaipur': {
+    title: 'Rambagh Palace Wedding Venue, Jaipur | Weddings Vibe',
+    description: 'Planning a wedding at Rambagh Palace in Jaipur? View venue details and send one enquiry to Weddings Vibe for a free planning call and venue visit help.',
+  },
+  'itc-grand-goa': {
+    title: 'ITC Grand Goa Wedding Venue, South Goa | Weddings Vibe',
+    description: 'Planning a wedding at ITC Grand Goa in South Goa? View venue details and send one enquiry to Weddings Vibe for a free planning call and venue visit help.',
+  },
+};
+
 // Build one venue page for every venue in the data file.
 export function generateStaticParams() {
   return venues.map((venue) => ({ city: venue.citySlug, venue: venue.slug }));
@@ -19,15 +54,16 @@ export async function generateMetadata({ params }) {
   const venue = getVenue(citySlug, venueSlug);
   if (!venue) return {};
 
+  const seo = venueSeo[venueSlug];
   const city = getCityBySlug(citySlug);
   const cityName = city?.name || citySlug;
-  const title = venue.meta?.title || `${venue.name} - 5 Star Wedding Venue in ${cityName}`;
-  const description = venue.meta?.description || `Explore ${venue.name}, a 5-star wedding venue in ${cityName}. Enquire with Weddings Vibe for details and availability.`;
+  const title = seo?.title || venue.meta?.title || `${venue.name} - 5 Star Wedding Venue in ${cityName}`;
+  const description = seo?.description || venue.meta?.description || `Explore ${venue.name}, a 5-star wedding venue in ${cityName}. Enquire with Weddings Vibe for details and availability.`;
   const image = venue.images[0];
   const url = `${baseUrl}/wedding-venues/${citySlug}/${venueSlug}`;
 
   return {
-    title,
+    title: seo ? { absolute: title } : title,
     description,
     alternates: { canonical: url },
     openGraph: { title, description, url, images: image ? [image] : [] },

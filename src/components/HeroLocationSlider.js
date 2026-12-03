@@ -6,8 +6,6 @@ import { cities, venues } from '@data/venues';
 
 const HERO_VIDEO = '/images/video/Wedding Vibe Banner01.mp4';
 
-const HERO_PROOF = { weddings: '10,000+' };
-
 const enter = 'opacity-0 animate-fade-up motion-reduce:animate-none motion-reduce:opacity-100';
 const gold = 'bg-[linear-gradient(145deg,#d2b570,#987137)] border border-[#e1c57d] text-white';
 
@@ -48,18 +46,18 @@ export default function HeroLocationSlider() {
             <h1
               className={`${enter} [animation-delay:.18s]    font-[family-name:var(--font-head)] text-[clamp(1.8rem,5.5vw,2.25rem)] font-medium leading-[1.15] tracking-[0.01em] [text-shadow:0_2px_16px_rgba(0,0,0,.4)] md:text-[2.75rem] lg:text-[3.25rem] [&_em]:block [&_em]:font-medium [&_em]:not-italic [&_em]:text-[#dfbf70]`}
             >
-              Find the venue that feels like <em>your wedding.</em>
+              Your wedding planner in India, starting with the <em>right venue.</em>
             </h1>
             <p className={`${enter} [animation-delay:.28s] mt-4 max-w-md text-sm text-white/85 md:text-base`}>
-              Explore venue details and starting prices, then send one enquiry to our planning team.
+              Looking for a wedding venue and not sure where to begin? Pick a city, see what’s available
+              and what it costs to start, then send us one message. We’ll call you back with a shortlist.
             </p>
           </div>
 
           {/* RIGHT: Stats + Buttons */}
           <div className={`${enter} [animation-delay:.38s] lg:justify-self-end`}>
-            <div className="grid grid-cols-3 gap-6 md:gap-10">
+            <div className="grid grid-cols-2 gap-6 md:gap-10">
               {[
-                [HERO_PROOF.weddings, 'weddings planned'],
                 [String(cities.length), 'cities listed'],
                 [String(venues.length), 'venue options'],
               ].map(([num, label]) => (

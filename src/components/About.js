@@ -3,13 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { ImageBox } from '@/components/Site';
-import { cities, venues } from '@data/venues';
-
-const STATS = [
-  { value: String(venues.length), label: 'Venue options' },
-  { value: '10,000+', label: 'Weddings planned' },
-  { value: String(cities.length), label: 'Cities listed' },
-];
+import { cities } from '@data/venues';
 
 function useReveal(threshold = 0.1) {
   const ref = useRef(null);
@@ -78,7 +72,7 @@ export default function About() {
                   <div className="relative aspect-[4/5] overflow-hidden rounded-[28px] bg-[#f1ece2] shadow-2xl">
                     <ImageBox
                       image="/images/wedding/Photography%20%26%20film.jpg.jpeg"
-                      alt="Wedding photography by Weddings Vibe"
+                      alt="Wedding decor and celebration"
                       className="absolute inset-0 h-full w-full rounded-[28px] transition-transform duration-700 group-hover:scale-105"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent" />
@@ -97,38 +91,33 @@ export default function About() {
 
                 <Rise show={shown} delay={1100}>
                   <h2 className="mt-5 font-[family-name:var(--font-playfair)] text-4xl leading-tight text-neutral-900 md:text-5xl">
-                    We turn your wedding dream into a{' '}
-                    <span className="italic text-[#c9a24d]">venue you&apos;ll love</span>
+                    We help you find the venue, then{' '}
+                    <span className="italic text-[#c9a24d]">plan around it</span>
                   </h2>
                 </Rise>
 
                 <Rise show={shown} delay={1200}>
                   <p className="mt-6 max-w-xl text-base leading-relaxed text-neutral-600">
-                    Weddings Vibe helps couples explore wedding venues and share
-                    their plans with our team. Compare the details and starting
-                    prices, then send one enquiry for help with your shortlist.
+                    Most families we talk to start with the same question: where do we hold this? So
+                    that’s where we start too. Weddings Vibe lists wedding venues across {cities.length} cities.
+                    Compare what each place can hold and roughly what it costs, then send one enquiry
+                    instead of calling venues one by one.
                   </p>
                 </Rise>
 
                 <Rise show={shown} delay={1300}>
                   <p className="mt-4 max-w-xl text-base leading-relaxed text-neutral-600">
-                    Our team stays with you from the first shortlist to the final
-                    booking, so you can enjoy the celebration while we handle the
-                    details.
+                    Once you know where the wedding will be, the rest gets easier. Our team can also
+                    help with decor, photography, food, mehendi and music. Take the whole package or
+                    just the pieces you need.
                   </p>
                 </Rise>
 
                 <Rise show={shown} delay={1400}>
-                  <div className="mt-10 grid max-w-xl grid-cols-3 gap-6 border-y border-[#c9a24d]/30 py-6">
-                    {STATS.map((s) => (
-                      <div key={s.label}>
-                        <p className="font-[family-name:var(--font-playfair)] text-2xl font-semibold text-neutral-900 md:text-3xl">
-                          {s.value}
-                        </p>
-                        <p className="mt-1 text-xs text-neutral-500 md:text-sm">{s.label}</p>
-                      </div>
-                    ))}
-                  </div>
+                  <p className="mt-6 max-w-xl text-sm leading-relaxed text-neutral-600">
+                    Our office is in Palam, Delhi, and the team is available on WhatsApp Monday to
+                    Saturday, 10 am to 7 pm.
+                  </p>
                 </Rise>
 
                 <Rise show={shown} delay={1500}>
