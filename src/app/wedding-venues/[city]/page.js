@@ -76,8 +76,8 @@ export default async function CityVenuesPage({ params }) {
   return (
     <section className="sec">
       <div className="wrap">
-        <p className="crumb"><Link href="/">Home</Link> / <Link href="/venues">Venues</Link> / {city.name}</p>
-        <p><Link href="/venues" className="btn btn-outline">← Back to all venues</Link></p>
+        <p className="crumb"><Link href="/">Home</Link> / <Link href="/wedding-venues">Wedding Venues</Link> / {city.name}</p>
+        <p><Link href="/wedding-venues" className="btn btn-outline">← Back to all venues</Link></p>
         <p className="eyebrow">WEDDING VENUES IN {city.name.toUpperCase()}</p>
         <h1 className="h2">Wedding venues in {city.name}</h1>
         <p className="sub">

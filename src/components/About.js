@@ -123,7 +123,7 @@ export default function About() {
                 <Rise show={shown} delay={1500}>
                   <div className="mt-8 flex flex-wrap items-center gap-4">
                     <Link
-                      href="/venues"
+                      href="/wedding-venues"
                       className="rounded-full bg-gradient-to-r from-[#b8923f] to-[#d9b865] px-7 py-3 text-sm font-semibold text-white shadow-md transition hover:scale-[1.03] hover:shadow-lg"
                     >
                       Explore venues

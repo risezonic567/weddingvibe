@@ -101,7 +101,7 @@ export default function Home() {
             </div>
           </div>
 
-          <Link className="btn btn-outline city-cta" href="/venues">
+          <Link className="btn btn-outline city-cta" href="/wedding-venues">
             View all cities
           </Link>
         </div>
@@ -124,7 +124,7 @@ export default function Home() {
                 A few places to start with. Check the guest capacity and starting price.
               </p>
             </div>
-            <Link className="text-link" href="/venues">
+            <Link className="text-link" href="/wedding-venues">
               View all venues
             </Link>
           </div>

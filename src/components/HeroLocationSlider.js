@@ -70,7 +70,7 @@ export default function HeroLocationSlider() {
 
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <Link
-                href="/venues"
+                href="/wedding-venues"
                 className={`${gold} inline-flex min-h-12 items-center justify-center rounded-xl px-6 text-sm font-semibold shadow-[0_6px_18px_rgba(0,0,0,.3)] transition hover:scale-[1.03] hover:text-white`}
               >
                 Explore venues
