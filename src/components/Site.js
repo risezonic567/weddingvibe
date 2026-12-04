@@ -320,12 +320,12 @@ function SocialIcon({ type }) {
   );
 }
 
-function Icon({ children }) {
+function Icon({ children, className = 'mt-0.5' }) {
   return (
     <svg
       viewBox="0 0 24 24"
       aria-hidden="true"
-      className="mt-0.5 h-[18px] w-[18px] shrink-0 fill-none stroke-[#B08D57] stroke-[1.7] [stroke-linecap:round] [stroke-linejoin:round]"
+      className={`${className} h-[18px] w-[18px] shrink-0 fill-none stroke-[#B08D57] stroke-[1.5] [stroke-linecap:round] [stroke-linejoin:round]`}
     >
       {children}
     </svg>
@@ -340,12 +340,19 @@ const SOCIALS = {
       <circle cx="17.2" cy="6.8" r="1.2" fill="currentColor" stroke="none" />
     </>
   ),
+  facebook: (
+    <path
+      fill="currentColor"
+      stroke="none"
+      d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+    />
+  ),
   linkedin: (
-   <path
-    fill="currentColor"
-    stroke="none"
-    d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
-  />
+    <path
+      fill="currentColor"
+      stroke="none"
+      d="M4 9h3v11H4zM5.5 4a1.8 1.8 0 110 3.6 1.8 1.8 0 010-3.6zM10 9h3v1.6c.5-1 1.7-1.9 3.3-1.9 3 0 3.7 2 3.7 4.6V20h-3v-5.8c0-1.4-.1-2.7-1.8-2.7s-2 1.2-2 2.6V20h-3z"
+    />
   ),
   youtube: (
     <>
@@ -362,28 +369,35 @@ const SOCIALS = {
 };
 
 const rowLink =
-  'flex items-start gap-3 text-sm leading-6 text-[#4A463D] transition-colors hover:!text-[#1C1C1A]';
+  'flex items-start gap-3 text-[15px] leading-6 text-[#4A463D] transition-colors hover:!text-[#8A6A2F]';
 
-const heading = 'mb-5 text-[13px] font-bold uppercase tracking-[.12em] text-[#1C1C1A]';
+const heading =
+  'mb-6 whitespace-nowrap text-[14px] font-semibold uppercase tracking-[.18em] text-[#3A3228]';
+
+/* har column: left line + barabar padding (pehla column isse bahar hai) */
+const colDivider = 'lg:border-l lg:border-[#D9C9A3] lg:px-10';
 
 export function Footer() {
   return (
     <footer className="border-t border-[#E7E1D4] bg-[#FAF6EE] pb-6 pt-16 text-[#4A463D]">
-      <div className="wrap">
-        <div className="grid gap-12 sm:grid-cols-2 lg:grid-cols-[1.1fr_1.5fr_1fr_1.2fr]">
+      <div className="mx-auto w-full max-w-[1480px] px-6 lg:px-12">
+        <div className="grid gap-10 sm:grid-cols-2 lg:grid-cols-[1fr_1.35fr_1.25fr_1.2fr] lg:gap-0">
           {/* Brand */}
-          <div>
-            <div className="[&_img]:mix-blend-multiply">
+          <div className="flex flex-col items-center text-center lg:pr-8">
+            <div className="[&_img]:mx-auto [&_img]:mix-blend-multiply">
               <Brand footer />
             </div>
-            <p className="mt-4 max-w-[240px] text-sm leading-6">{site.tagline}</p>
+            <span className="my-5 block h-px w-16 bg-[#C9A961]" aria-hidden="true" />
+            <p className="max-w-[260px] text-[17px] leading-7 text-[#4A463D]">
+              {site.tagline}
+            </p>
           </div>
 
           {/* Contact */}
-          <div>
+          <div className={colDivider}>
             <h4 className={heading}>Contact</h4>
             <ul className="space-y-4">
-              <li className="flex items-start gap-3 text-sm leading-6">
+              <li className="flex items-start gap-3 text-[15px] leading-6">
                 <Icon>
                   <path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" />
                   <circle cx="12" cy="9.5" r="2.5" />
@@ -423,10 +437,10 @@ export function Footer() {
                   <Icon>
                     <path d="M3 11l18-8-8 18-2-8-8-2z" />
                   </Icon>
-                  <span>Get directions</span>
+                  <span>Get Directions</span>
                 </a>
               </li>
-              <li className="flex items-start gap-3 text-sm leading-6">
+              <li className="flex items-start gap-3 text-[15px] leading-6">
                 <Icon>
                   <circle cx="12" cy="12" r="9" />
                   <path d="M12 7v5l3 2" />
@@ -437,15 +451,19 @@ export function Footer() {
           </div>
 
           {/* Cities */}
-          <div>
+          <div className={colDivider}>
             <h4 className={heading}>Wedding venues by city</h4>
-            <ul className="grid grid-cols-2 gap-x-4 gap-y-2.5 text-sm">
+            <ul className="grid grid-cols-2 gap-x-6 gap-y-[22px]">
               {cities.map((city) => (
                 <li key={city.slug}>
                   <Link
                     href={`/wedding-venues/${city.slug}`}
-                    className="underline-offset-4 transition-colors hover:!text-[#1C1C1A] hover:underline"
+                    className="flex items-center gap-2.5 whitespace-nowrap text-[15px] transition-colors hover:!text-[#8A6A2F]"
                   >
+                    <Icon className="">
+                      <path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z" />
+                      <circle cx="12" cy="9.5" r="2.5" />
+                    </Icon>
                     {city.name}
                   </Link>
                 </li>
@@ -453,21 +471,21 @@ export function Footer() {
             </ul>
           </div>
 
-          {/* Social + QR */}
-          <div>
+          {/* Social + WhatsApp + QR */}
+          <div className={colDivider}>
             <h4 className={heading}>Follow us</h4>
-            <div className="flex flex-wrap gap-3">
+            <div className="flex flex-wrap gap-2.5 xl:gap-3">
               {Object.entries(site.socials).map(([name, url]) => (
                 <a
                   key={name}
                   href={url}
                   aria-label={name}
-                  className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#E7E1D4] bg-white text-[#1C1C1A] transition hover:-translate-y-0.5 hover:border-[#B08D57] hover:!text-[#B08D57]"
+                  className="flex h-11 w-11 items-center justify-center rounded-lg border-[1.5px] border-[#B08D57] text-[#B08D57] transition hover:-translate-y-0.5 hover:bg-[#B08D57] hover:!text-white xl:h-12 xl:w-12"
                 >
                   <svg
                     viewBox="0 0 24 24"
                     aria-hidden="true"
-                    className="h-[22px] w-[22px] fill-none stroke-current stroke-[1.8] [stroke-linecap:round] [stroke-linejoin:round]"
+                    className="h-[22px] w-[22px] fill-none stroke-current stroke-[1.7] [stroke-linecap:round] [stroke-linejoin:round]"
                   >
                     {SOCIALS[name] || SOCIALS.pinterest}
                   </svg>
@@ -475,11 +493,22 @@ export function Footer() {
               ))}
             </div>
 
-            <a className="btn mt-5" href={`https://wa.me/${site.whatsapp}`}>
+            <a
+              href={`https://wa.me/${site.whatsapp}`}
+              className="mt-6 inline-flex min-h-12 items-center justify-center gap-2.5 whitespace-nowrap rounded-full bg-gradient-to-b from-[#C09A4A] to-[#9A7430] px-7 text-[15px] font-semibold !text-white shadow-sm transition hover:brightness-110"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                aria-hidden="true"
+                className="h-5 w-5 fill-none stroke-white stroke-[1.7] [stroke-linecap:round] [stroke-linejoin:round]"
+              >
+                <path d="M20 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.5-4.4A8.5 8.5 0 1 1 20 11.5z" />
+                <path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.5-2-1-1 .8c-1-.4-2-1.4-2.4-2.4l.8-1-1-2z" />
+              </svg>
               Chat on WhatsApp
             </a>
 
-            <div className="mt-6 flex items-center gap-4 rounded-2xl border border-[#E7E1D4] bg-white p-3">
+            <div className="mt-6 flex items-center gap-4">
               <a
                 href={site.socials.instagram}
                 target="_blank"
@@ -489,22 +518,32 @@ export function Footer() {
               >
                 <QRCodeSVG
                   value={site.socials.instagram}
-                  size={84}
-                  bgColor="#ffffff"
+                  size={96}
+                  bgColor="transparent"
                   fgColor="#000000"
                   level="M"
                 />
               </a>
-              <div className="text-xs leading-5">
+              <div className="text-[14px] leading-6">
                 <p>Scan to follow us on Instagram</p>
-                <strong className="text-[13px] text-[#1C1C1A]">{site.instagram}</strong>
+                <strong className="text-[#1C1C1A]">{site.instagram}</strong>
               </div>
             </div>
           </div>
         </div>
 
+        {/* Gold divider with rings */}
+        <div className="mt-14 flex items-center gap-4" aria-hidden="true">
+          <span className="h-px flex-1 bg-gradient-to-r from-transparent via-[#C9A961] to-[#C9A961]" />
+          <svg viewBox="0 0 48 30" className="h-8 w-12 fill-none stroke-[#B08D57] stroke-[1.6]">
+            <circle cx="18" cy="15" r="11" />
+            <circle cx="30" cy="15" r="11" />
+          </svg>
+          <span className="h-px flex-1 bg-gradient-to-l from-transparent via-[#C9A961] to-[#C9A961]" />
+        </div>
+
         {/* Bottom bar */}
-        <div className="mt-12 flex flex-wrap items-center justify-between gap-4 border-t border-[#E7E1D4] pt-6 text-[13px]">
+        <div className="mt-6 flex flex-wrap items-center justify-between gap-4 text-[13px]">
           <span>
             © 2026 Weddings Vibe. All rights reserved. ·{' '}
             <Link href="/privacy-policy" className="hover:underline">Privacy</Link> ·{' '}
@@ -513,7 +552,7 @@ export function Footer() {
           <Link
             href="/"
             aria-label="Back to home"
-            className="flex h-11 w-11 items-center justify-center rounded-xl border border-[#E7E1D4] bg-white text-[#1C1C1A] transition hover:bg-[#F1ECE2]"
+            className="flex h-11 w-11 items-center justify-center rounded-lg border-[1.5px] border-[#B08D57] text-[#B08D57] transition hover:bg-[#B08D57] hover:!text-white"
           >
             ↑
           </Link>

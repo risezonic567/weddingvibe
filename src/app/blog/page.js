@@ -1,2 +1,15 @@
-import Link from 'next/link'; import { posts } from '@/data/content'; import { ImageBox } from '@/components/Site'; export const metadata = { title: { absolute: 'Wedding Planning Blog: Tips & Guides | Weddings Vibe' }, description: 'Read wedding planning tips, venue guides, budget ideas and checklists for Indian weddings from the Weddings Vibe team. Start planning your big day with us.', alternates: { canonical: 'https://weddingsvibe.com/blog' } }; export default function Blog() { return <section className="sec"><div className="wrap"><p className="eyebrow">THE WEDDING JOURNAL</p><h1 className="h2">Ideas for your next little step.</h1><p className="sub">Thoughtful guides to help you plan with a little more ease.</p><div className="grid venue-grid">{posts.map(p => <Link className="card" href={`/blog/${p.slug}`} key={p.slug}><ImageBox image={p.image} alt={p.title} /><div className="cardbody"><h2>{p.title}</h2><p>{p.excerpt}</p><strong>Read the guide â†’</strong></div></Link>)}</div></div></section> }
+export const metadata = {
+  title: { absolute: 'Wedding Planning Blog | Coming Soon | Weddings Vibe' },
+  description: 'The Weddings Vibe wedding planning blog is coming soon.',
+  alternates: { canonical: 'https://weddingsvibe.com/blog' },
+};
 
+export default function Blog() {
+  return (
+    <section className="sec">
+      <div className="wrap center">
+        <h1 className="h2">Coming Soon</h1>
+      </div>
+    </section>
+  );
+}
