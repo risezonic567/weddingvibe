@@ -1225,15 +1225,103 @@ textarea:focus-visible {
 }
 
 .seo-copy {
-  max-width: 850px;
+  max-width: 900px;
   margin: 80px auto 0;
+  padding-top: 48px;
+  border-top: 1px solid var(--border);
   color: #4A463D;
-  line-height: 1.75
+  font-size: 16px;
+  line-height: 1.8
 }
 
 .seo-copy h2 {
-  font: 600 28px var(--font-head), serif;
-  color: var(--ink)
+  margin: 42px 0 14px;
+  font: 600 clamp(24px, 3vw, 30px)/1.25 var(--font-head), serif;
+  color: var(--ink);
+}
+
+.seo-copy h2:first-child {
+  margin-top: 0;
+}
+
+.seo-copy p {
+  max-width: 75ch;
+  margin: 0 0 16px;
+}
+
+.seo-copy ul {
+  margin: 10px 0 24px;
+  padding-left: 24px;
+  list-style: disc;
+}
+
+.seo-copy ol {
+  margin: 10px 0 24px;
+  padding-left: 24px;
+}
+
+.seo-copy li {
+  padding-left: 4px;
+}
+
+.seo-copy li + li {
+  margin-top: 8px;
+}
+
+.seo-copy .venue-table-wrap {
+  margin: 12px 0 28px;
+  overflow-x: auto;
+}
+
+.seo-copy .venue-table {
+  width: 100%;
+  min-width: 560px;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+.seo-copy .venue-table th,
+.seo-copy .venue-table td {
+  padding: 12px 14px;
+  border: 1px solid var(--border);
+  text-align: left;
+}
+
+.seo-copy .venue-table th {
+  background: #f8f6f1;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.seo-copy .faq-item {
+  margin-top: 12px;
+}
+
+.seo-copy a:not(.btn) {
+  color: #8A672A;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.seo-copy a:not(.btn):hover {
+  color: var(--ink);
+}
+
+.seo-copy .btn {
+  display: inline-flex;
+  margin-top: 4px;
+}
+
+@media (max-width: 700px) {
+  .seo-copy {
+    margin-top: 56px;
+    padding-top: 32px;
+    font-size: 15px;
+  }
+
+  .seo-copy h2 {
+    margin-top: 32px;
+  }
 }
 
 .chips {
