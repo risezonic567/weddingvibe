@@ -104,6 +104,33 @@ const delhiNcrFaqs = [
   },
 ];
 
+const rishikeshFaqs = [
+  {
+    question: 'How do I choose among Rishikesh wedding venues?',
+    answer: 'Fix your guest count, rooms, meals and budget first. Then compare written quotes with the same inclusions, because the lowest starting price may not give the lowest final bill.',
+  },
+  {
+    question: 'What is the cost of a destination wedding in Rishikesh?',
+    answer: 'It varies with the venue, guest count, dates, rooms, food and décor. Ask for a complete quote with taxes before comparing options.',
+  },
+  {
+    question: 'Which venues suit 100 guests?',
+    answer: 'JuSTa Rasa Retreat & Spa, Taj Rishikesh Resort & Spa and Hotel Indira Nikunj have listed capacities that include 100 guests. Prices differ widely, so check each quote.',
+  },
+  {
+    question: 'Can we serve non-vegetarian food or alcohol?',
+    answer: 'Do not assume so. Many places in Rishikesh restrict both. Confirm the venue’s policy in writing before booking.',
+  },
+  {
+    question: 'How early should we book?',
+    answer: 'Try to start 6 to 10 months ahead, especially for popular muhurats and weekends.',
+  },
+  {
+    question: 'Can you help arrange a venue visit?',
+    answer: 'Yes. Share your dates and guest count in an enquiry, and our planning team can help coordinate a visit.',
+  },
+];
+
 const citySeo = {
   'jim-corbett': {
     title: 'Jim Corbett Wedding Resorts | 10 Venues & Capacity',
@@ -118,8 +145,8 @@ const citySeo = {
     description: 'Compare 5 star hotel wedding venues in Delhi, from Aerocity to Vasant Kunj, plus South Delhi garden options. Send one enquiry for a shortlist.',
   },
   rishikesh: {
-    title: 'Wedding Venues in Rishikesh | Resorts | Weddings Vibe',
-    description: 'Discover wedding venues and resorts in Rishikesh, Uttarakhand. Compare details and send one enquiry to get a free planning call and a venue shortlist.',
+    title: 'Rishikesh Wedding Venues | Weddings Vibe',
+    description: 'Explore Rishikesh wedding venues, understand destination wedding costs and find options for 100 guests. Send one enquiry for a shortlist.',
   },
   jaipur: {
     title: 'Wedding Venues in Jaipur | Palaces | Weddings Vibe',
@@ -173,9 +200,11 @@ export default async function CityVenuesPage({ params }) {
   const isJimCorbett = citySlug === 'jim-corbett';
   const isUdaipur = citySlug === 'udaipur';
   const isDelhiNcr = citySlug === 'delhi-ncr';
+  const isRishikesh = citySlug === 'rishikesh';
   const jimCorbettSeo = citySeo['jim-corbett'];
   const udaipurSeo = citySeo['udaipur'];
   const delhiNcrSeo = citySeo['delhi-ncr'];
+  const rishikeshSeo = citySeo['rishikesh'];
   const structuredData = isJimCorbett
     ? {
         '@context': 'https://schema.org',
@@ -383,6 +412,84 @@ export default async function CityVenuesPage({ params }) {
               },
             ],
           }
+      : isRishikesh
+        ? {
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'Organization',
+                '@id': `${baseUrl}/#organization`,
+                name: 'Weddings Vibe',
+                url: `${baseUrl}/`,
+                logo: `${baseUrl}/images/logo.png`,
+                email: 'celebrate@weddingsvibe.com',
+                telephone: '+91-92667-30494',
+                sameAs: [
+                  'https://instagram.com/weddingsvibe',
+                  'https://www.facebook.com/weddingsvibee',
+                  'https://www.youtube.com/channel/UCHwLUq22LVu0MTHlFNZ0NTg',
+                  'https://in.pinterest.com/weddingsvibe01',
+                ],
+              },
+              {
+                '@type': 'CollectionPage',
+                '@id': `${baseUrl}/wedding-venues/rishikesh#webpage`,
+                url: `${baseUrl}/wedding-venues/rishikesh`,
+                name: rishikeshSeo.title,
+                description: rishikeshSeo.description,
+                inLanguage: 'en-IN',
+                publisher: { '@id': `${baseUrl}/#organization` },
+                breadcrumb: { '@id': `${baseUrl}/wedding-venues/rishikesh#breadcrumb` },
+                mainEntity: { '@id': `${baseUrl}/wedding-venues/rishikesh#venues` },
+              },
+              {
+                '@type': 'BreadcrumbList',
+                '@id': `${baseUrl}/wedding-venues/rishikesh#breadcrumb`,
+                itemListElement: [
+                  { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
+                  { '@type': 'ListItem', position: 2, name: 'Wedding Venues', item: `${baseUrl}/wedding-venues` },
+                  { '@type': 'ListItem', position: 3, name: 'Rishikesh', item: `${baseUrl}/wedding-venues/rishikesh` },
+                ],
+              },
+              {
+                '@type': 'ItemList',
+                '@id': `${baseUrl}/wedding-venues/rishikesh#venues`,
+                name: 'Wedding venues in Rishikesh',
+                numberOfItems: 5,
+                itemListElement: [
+                  ['justa-rasa-retreat-and-spa-rishikesh', 'JuSTa Rasa Retreat & Spa, Rishikesh', 'Mohan Chatti'],
+                  ['taj-rishikesh-resort-and-spa-uttarakhand', 'Taj Rishikesh Resort & Spa, Uttarakhand', 'Singthali, near Pebble Beach, Byasi'],
+                  ['hotel-indira-nikunj', 'Hotel Indira Nikunj', 'Unit No. 46, Sivananda Ashram Road, Shisham Jhari, Muni Ki Reti'],
+                  ['the-grand-shiva-resort-and-spa', 'The Grand Shiva Resort and Spa', 'Shivpuri-Rishikesh Highway near GREEF Camp, Bawani, Badrinath Highway'],
+                  ['the-westin-resort-and-spa-himalayas', 'The Westin Resort & Spa, Himalayas', 'Khasra No. 605, Narendra Nagar, Sakalana'],
+                ].map(([slug, name, streetAddress], index) => ({
+                  '@type': 'ListItem',
+                  position: index + 1,
+                  item: {
+                    '@type': 'EventVenue',
+                    name,
+                    url: `${baseUrl}/wedding-venues/rishikesh/${slug}`,
+                    address: {
+                      '@type': 'PostalAddress',
+                      streetAddress,
+                      addressLocality: 'Rishikesh',
+                      addressRegion: 'Uttarakhand',
+                      addressCountry: 'IN',
+                    },
+                  },
+                })),
+              },
+              {
+                '@type': 'FAQPage',
+                '@id': `${baseUrl}/wedding-venues/rishikesh#faq`,
+                mainEntity: rishikeshFaqs.map(({ question, answer }) => ({
+                  '@type': 'Question',
+                  name: question,
+                  acceptedAnswer: { '@type': 'Answer', text: answer },
+                })),
+              },
+            ],
+          }
         : null;
 
   return (
@@ -402,7 +509,9 @@ export default async function CityVenuesPage({ params }) {
             ? 'Find Your Royal Udaipur Wedding Venue'
             : isDelhiNcr
               ? '5 Star Hotel Wedding Venues in Delhi'
-              : `Wedding venues in ${city.name}`}
+              : isRishikesh
+                ? 'Rishikesh Wedding Venues in India'
+                : `Wedding venues in ${city.name}`}
         </h1>
         <p className="sub">
           {cityVenues.length} wedding {cityVenues.length === 1 ? 'venue' : 'venues'} in {city.name}
@@ -414,6 +523,8 @@ export default async function CityVenuesPage({ params }) {
             ? 'Picture your baraat arriving while the evening light turns the Aravalli hills soft gold. Find a royal setting that looks beautiful and works for your guest list.'
             : isDelhiNcr
             ? 'A Delhi wedding has its own clock. Find a venue that keeps rooms, food and function spaces together, so the celebration stays your focus.'
+            : isRishikesh
+            ? 'Explore riverside and resort settings in Rishikesh, compare listed capacities and tell our planning team what you have in mind.'
             : city.intro}
         </p>
 
@@ -825,6 +936,158 @@ export default async function CityVenuesPage({ params }) {
 
             <h2>FAQs</h2>
             {delhiNcrFaqs.map((faq) => (
+              <details className="faq-item" key={faq.question}>
+                <summary>{faq.question}</summary>
+                <p>{faq.answer}</p>
+              </details>
+            ))}
+          </article>
+        ) : isRishikesh ? (
+          <article className="seo-copy rishikesh-seo">
+            <p>
+              Rishikesh is one of India&apos;s most magical wedding destinations, situated along the
+              banks of the Ganges and cradled in the Himalayan foothills. It is a place of great
+              beauty with a very spiritual feel and a number of luxury riverside resorts to choose
+              from. It can be a dream destination for a wedding.
+            </p>
+            <p>
+              Whether you are planning an intimate ceremony by the river, a luxury resort wedding
+              or a multi-day destination wedding, Rishikesh has venues with different settings and
+              capacities. It offers a mix of natural beauty and comfortable accommodation.
+            </p>
+
+            <h2>How to Choose Rishikesh Wedding Venues</h2>
+            <p>
+              The cheapest quote is not always the best one. A low room rate loses its charm if every
+              guest needs a taxi, or if the rain backup costs extra. Judge each venue by the final
+              bill, not the first number you hear.
+            </p>
+            <p>
+              Before you call anyone, write down three things: how many people will stay overnight,
+              how many meals you will serve and the one thing you will not compromise on. It may be
+              the river, the food or simply keeping everyone together.
+            </p>
+
+            <h3>Ganga View Wedding Resort Rishikesh: Look Before You Book</h3>
+            <p>
+              Searching for a Ganga view wedding resort Rishikesh families will love? Remember that
+              “near the Ganga” and “facing the Ganga” are two different promises.
+            </p>
+            <p>On your visit, stand exactly where the mandap will go and check:</p>
+            <ul>
+              <li>Can you see the river from this spot, sitting down?</li>
+              <li>Which rooms face the water, and do they cost more?</li>
+              <li>How many steps or slopes lie between the rooms and the lawn?</li>
+              <li>What time does the light fade in your wedding month?</li>
+              <li>Where do the pheras move if it rains or turns windy?</li>
+            </ul>
+
+            <h2>Wedding Venues in Rishikesh for 100 Guests</h2>
+            <p>
+              A hundred guests is a lovely number: big enough for a lively sangeet, small enough to
+              greet everyone by name. These listed venues are good places to start:
+            </p>
+            <div className="venue-table-wrap" role="region" aria-label="Rishikesh wedding venues for 100 guests" tabIndex={0}>
+              <table className="venue-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Venue</th>
+                    <th scope="col">Area</th>
+                    <th scope="col">Listed capacity</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><Link href="/wedding-venues/rishikesh/justa-rasa-retreat-and-spa-rishikesh">JuSTa Rasa Retreat &amp; Spa</Link></td>
+                    <td>Mohan Chatti</td>
+                    <td>80 to 200 guests</td>
+                  </tr>
+                  <tr>
+                    <td><Link href="/wedding-venues/rishikesh/taj-rishikesh-resort-and-spa-uttarakhand">Taj Rishikesh Resort &amp; Spa</Link></td>
+                    <td>Singthali, Byasi</td>
+                    <td>100 to 250 guests</td>
+                  </tr>
+                  <tr>
+                    <td><Link href="/wedding-venues/rishikesh/hotel-indira-nikunj">Hotel Indira Nikunj</Link></td>
+                    <td>Muni Ki Reti</td>
+                    <td>100 to 500 guests</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>
+              Planning a slightly bigger list? <Link href="/wedding-venues/rishikesh/the-grand-shiva-resort-and-spa">The Grand Shiva Resort and Spa</Link>,
+              near Shivpuri, is listed for 150 to 250 guests. For a very large celebration,{' '}
+              <Link href="/wedding-venues/rishikesh/the-westin-resort-and-spa-himalayas">The Westin Resort &amp; Spa, Himalayas</Link>,
+              is listed for 750 to 1,000 guests.
+            </p>
+            <p>Capacity is not the same as a comfortable stay. Ask how many rooms are actually available for your dates.</p>
+
+            <h2>Destination Wedding in Rishikesh Cost</h2>
+            <p>
+              The cost of a destination wedding in Rishikesh depends mostly on rooms, meals, the
+              property you choose and your dates. Here is a simple way to estimate food alone.
+            </p>
+            <p>
+              Guests × meals × price per plate. For 100 guests, five meals and an example rate of
+              ₹1,000 a plate, food comes to ₹5 lakh. This is only an illustration, not a venue
+              quote, and taxes may be extra. Luxury resorts may charge several times this rate.
+            </p>
+            <p>Then add:</p>
+            <ul>
+              <li>Rooms for each night</li>
+              <li>Décor, mandap, sound and lights</li>
+              <li>Photography, makeup and entertainment</li>
+              <li>Travel from Delhi, Dehradun or Haridwar</li>
+              <li>Power backup, permissions and taxes</li>
+              <li>A small cushion for last-minute needs</li>
+            </ul>
+
+            <h2>Smart Ways to Save Without Looking Like You Saved</h2>
+            <ul>
+              <li>Choose a weekday if your muhurat allows it.</li>
+              <li>Hold two functions in one space with a quick change of décor.</li>
+              <li>Let the hills and river be the backdrop, and spend less on tall sets.</li>
+              <li>Serve a shorter menu that is cooked really well.</li>
+              <li>Keep the guest list to people who truly know you both.</li>
+            </ul>
+
+            <h2>Know the Local Rules Early</h2>
+            <p>
+              Rishikesh is a holy town. Many venues serve only vegetarian food, and alcohol is
+              restricted in many places. Policies can differ from property to property, so get the
+              food, bar, music timing and fire rules in writing before paying an advance.
+            </p>
+
+            <h2>Getting Your Guests There</h2>
+            <p>
+              The nearest airport is Dehradun&apos;s Jolly Grant. Many families from Delhi NCR travel
+              by road, and Haridwar is a handy railway stop. Resorts further up the hills take longer
+              to reach, so try to bring guests in before dark.
+            </p>
+
+            <h2>A Two-Day Plan That Breathes</h2>
+            <p>
+              Day one: check in, a slow lunch, mehendi in the afternoon and a cosy sangeet after
+              sunset.
+            </p>
+            <p>
+              Day two: morning haldi, time to rest, then baraat, pheras and dinner around your
+              muhurat.
+            </p>
+            <p>
+              October to April is generally the more comfortable season, though winter nights are
+              cold. During the monsoon, hill roads and outdoor plans can be disrupted.
+            </p>
+
+            <h2>Tell Us What Matters to You</h2>
+            <p>
+              Share your dates, guest count and budget with Weddings Vibe. Our planning team will
+              help you shortlist venues and arrange visits. Start with one enquiry.
+            </p>
+
+            <h2>FAQs</h2>
+            {rishikeshFaqs.map((faq) => (
               <details className="faq-item" key={faq.question}>
                 <summary>{faq.question}</summary>
                 <p>{faq.answer}</p>

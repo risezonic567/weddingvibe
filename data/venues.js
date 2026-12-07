@@ -1304,7 +1304,7 @@ export const venues = [
   name: 'Anantara Jewel Bagh Jaipur',
   location: 'Tonk Road, Sitapura, Jaipur',
   capacity: '30 - 1200 guests',
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 1000,
   priceIncludes: [
     'Many lawns, courtyards and indoor halls',
@@ -1820,58 +1820,58 @@ export const venues = [
       description: 'Celebrate your wedding festivities for 50 to 400 guests at DLS Park Grace in Haridwar City, combining modern amenities with traditional hospitality.',
     },
   },
-  {
-    slug: 'the-divine-river-resort-by-dls-hotels',
-    citySlug: 'uttarakhand',
-    name: 'The Divine River Resort by DLS Hotels',
-    location: 'Rishikesh, Dehradun, Uttarakhand',
-    capacity: '100 - 600 guests',
-    startingPrice: 10,
-    startingPriceGuests: 100,
-    priceIncludes: [
-      'Expansive riverside wedding and reception venues',
-      'Scenic resort accommodation in Rishikesh',
-      'Full-service banquet and hospitality team',
-    ],
-    spaces: [
-      'Riverside Resort Venue (up to 600 guests)',
-    ],
-    images: [
-      '/images/uttarakhand/Thedivenriver/-i3a0328_15_470296-178152180612077.webp',
-      '/images/uttarakhand/Thedivenriver/-i3a1923_15_470296-178152195321586.jpeg',
-      '/images/uttarakhand/Thedivenriver/-i3a3742_15_470296-178152202469982.webp',
-      '/images/uttarakhand/Thedivenriver/-i3a9349_15_470296-178152208432935.webp',
-      '/images/uttarakhand/Thedivenriver/-i3a9365_15_470296-178152210678903.webp',
-      '/images/uttarakhand/Thedivenriver/img-5653_15_470296-178152218512236.jpeg',
-    ],
-    meta: {
-      title: 'The Divine River Resort by DLS Hotels Rishikesh Wedding | Weddings Vibe',
-      description: 'Host a serene riverside wedding for 100 to 600 guests at The Divine River Resort by DLS Hotels in Rishikesh, designed for grand destination celebrations.',
-    },
-  },
+//   {
+//     slug: 'the-divine-river-resort-by-dls-hotels',
+//     citySlug: 'uttarakhand',
+//     name: 'The Divine River Resort by DLS Hotels',
+//     location: 'Rishikesh, Dehradun, Uttarakhand',
+//     capacity: '100 - 600 guests',
+//     startingPrice: 10,
+//     startingPriceGuests: 100,
+//     priceIncludes: [
+//       'Expansive riverside wedding and reception venues',
+//       'Scenic resort accommodation in Rishikesh',
+//       'Full-service banquet and hospitality team',
+//     ],
+//     spaces: [
+//       'Riverside Resort Venue (up to 600 guests)',
+//     ],
+//     images: [
+//       '/images/uttarakhand/Thedivenriver/-i3a0328_15_470296-178152180612077.webp',
+//       '/images/uttarakhand/Thedivenriver/-i3a1923_15_470296-178152195321586.jpeg',
+//       '/images/uttarakhand/Thedivenriver/-i3a3742_15_470296-178152202469982.webp',
+//       '/images/uttarakhand/Thedivenriver/-i3a9349_15_470296-178152208432935.webp',
+//       '/images/uttarakhand/Thedivenriver/-i3a9365_15_470296-178152210678903.webp',
+//       '/images/uttarakhand/Thedivenriver/img-5653_15_470296-178152218512236.jpeg',
+//     ],
+//     meta: {
+//       title: 'The Divine River Resort by DLS Hotels Rishikesh Wedding | Weddings Vibe',
+//       description: 'Host a serene riverside wedding for 100 to 600 guests at The Divine River Resort by DLS Hotels in Rishikesh, designed for grand destination celebrations.',
+//     },
+//   },
 
-  {
-  slug: 'forest-vines-by-dls-hotels',
-  citySlug: 'jim-corbett',
-  name: 'Forest Vines by DLS Hotels',
-  location: 'Jim Corbett, Nainital, Uttarakhand',
-  capacity: '100 - 1000 guests',
-  startingPrice: 10,
-  startingPriceGuests: 100,
-  priceIncludes: [
-    'Expansive resort event spaces for 100 to 1000 guests',
-    'Scenic forest-edge hospitality in Jim Corbett, Nainital',
-    'In-house wedding catering and celebration packages',
-  ],
-  spaces: [
-    'Main Resort Venue (up to 1000 guests)',
-  ],
-  images: [],
-  meta: {
-    title: 'Forest Vines by DLS Hotels Jim Corbett Wedding Venue | Weddings Vibe',
-    description: 'Plan a nature-inspired destination wedding for 100 to 1000 guests at Forest Vines by DLS Hotels in Jim Corbett, Nainital, with customizable catering packages.',
-  },
-},
+//   {
+//   slug: 'forest-vines-by-dls-hotels',
+//   citySlug: 'jim-corbett',
+//   name: 'Forest Vines by DLS Hotels',
+//   location: 'Jim Corbett, Nainital, Uttarakhand',
+//   capacity: '100 - 1000 guests',
+//   startingPrice: 10,
+//   startingPriceGuests: 100,
+//   priceIncludes: [
+//     'Expansive resort event spaces for 100 to 1000 guests',
+//     'Scenic forest-edge hospitality in Jim Corbett, Nainital',
+//     'In-house wedding catering and celebration packages',
+//   ],
+//   spaces: [
+//     'Main Resort Venue (up to 1000 guests)',
+//   ],
+//   images: [],
+//   meta: {
+//     title: 'Forest Vines by DLS Hotels Jim Corbett Wedding Venue | Weddings Vibe',
+//     description: 'Plan a nature-inspired destination wedding for 100 to 1000 guests at Forest Vines by DLS Hotels in Jim Corbett, Nainital, with customizable catering packages.',
+//   },
+// },
 
   /////////// jiaisalmer venues //////////////////////////////////
 
