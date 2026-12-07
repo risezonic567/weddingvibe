@@ -131,6 +131,29 @@ const rishikeshFaqs = [
   },
 ];
 
+const jaipurFaqs = [
+  {
+    question: 'What are the best palace wedding venues in Jaipur?',
+    answer: 'There is no single best one, because it really comes down to how many guests you are inviting and how much you want to spend. Rambagh Palace, The JaiBagh Palace, The Raj Palace, Bhanwar Singh Palace and Mundota Palace are the palaces we work with. If you tell us your dates and guest count, we can tell you which of them will actually be available and comfortable for your wedding.',
+  },
+  {
+    question: 'How much does a destination wedding in Jaipur cost?',
+    answer: 'For the venues listed on our site, planning starts at around Rs 10 lakh. Where you end up depends on how many rooms your guests need, how many days you are celebrating and how much décor you want. A three-day palace wedding with outstation guests will cost far more than a two-day wedding at a resort. Ask for a quote that spells out what is included before you compare anything.',
+  },
+  {
+    question: 'Are heritage hotels in Jaipur a good choice for a wedding?',
+    answer: 'Yes, if you want the royal look without the scale of a big palace. They suit small and medium guest lists really well, and the building itself saves you a lot on décor. One thing to check is how many people fit in each space, since the mandap lawn is often smaller than the hotel’s overall capacity.',
+  },
+  {
+    question: 'Is Tonk road a good area for a wedding?',
+    answer: 'Yes, it’s close to the airport so people arriving at different times can get there. Also the Anantara Jewel Bagh and Novotel Jaipur are on this stretch and both have enough space for big functions.',
+  },
+  {
+    question: 'Can you arrange for us to visit a venue in Jaipur?',
+    answer: 'Yes, that is a big part of what we do. Send us the dates you are considering and roughly how many guests are coming, and we will line up visits to two or three venues in a single trip so you are not running around the city for days.',
+  },
+];
+
 const citySeo = {
   'jim-corbett': {
     title: 'Jim Corbett Wedding Resorts | 10 Venues & Capacity',
@@ -149,8 +172,8 @@ const citySeo = {
     description: 'Explore Rishikesh wedding venues, understand destination wedding costs and find options for 100 guests. Send one enquiry for a shortlist.',
   },
   jaipur: {
-    title: 'Wedding Venues in Jaipur | Palaces | Weddings Vibe',
-    description: 'Find wedding venues in Jaipur, from heritage palaces to luxury hotels. Compare details and send one enquiry for a free planning call and venue shortlist.',
+    title: 'Palace Wedding Venues in Jaipur | Weddings Vibe',
+    description: 'Compare palace wedding venues in Jaipur, heritage hotels, Tonk Road resorts and Amer venues. Costs start from Rs 10 lakh. Get a free shortlist.',
   },
   uttarakhand: {
     title: 'Wedding Venues in Uttarakhand | Resorts | Weddings Vibe',
@@ -201,6 +224,7 @@ export default async function CityVenuesPage({ params }) {
   const isUdaipur = citySlug === 'udaipur';
   const isDelhiNcr = citySlug === 'delhi-ncr';
   const isRishikesh = citySlug === 'rishikesh';
+  const isJaipur = citySlug === 'jaipur';
   const jimCorbettSeo = citySeo['jim-corbett'];
   const udaipurSeo = citySeo['udaipur'];
   const delhiNcrSeo = citySeo['delhi-ncr'];
@@ -511,6 +535,8 @@ export default async function CityVenuesPage({ params }) {
               ? '5 Star Hotel Wedding Venues in Delhi'
               : isRishikesh
                 ? 'Rishikesh Wedding Venues in India'
+                : isJaipur
+                  ? 'Palace Wedding Venues in Jaipur'
                 : `Wedding venues in ${city.name}`}
         </h1>
         <p className="sub">
@@ -525,6 +551,8 @@ export default async function CityVenuesPage({ params }) {
             ? 'A Delhi wedding has its own clock. Find a venue that keeps rooms, food and function spaces together, so the celebration stays your focus.'
             : isRishikesh
             ? 'Explore riverside and resort settings in Rishikesh, compare listed capacities and tell our planning team what you have in mind.'
+            : isJaipur
+            ? 'Compare palace wedding venues, heritage hotels, Tonk Road resorts and Amer venues by guest capacity, budget and style.'
             : city.intro}
         </p>
 
@@ -968,7 +996,7 @@ export default async function CityVenuesPage({ params }) {
               the river, the food or simply keeping everyone together.
             </p>
 
-            <h3>Ganga View Wedding Resort Rishikesh: Look Before You Book</h3>
+            <h2>Ganga View Wedding Resort Rishikesh: Look Before You Book</h2>
             <p>
               Searching for a Ganga view wedding resort Rishikesh families will love? Remember that
               “near the Ganga” and “facing the Ganga” are two different promises.
@@ -1088,6 +1116,155 @@ export default async function CityVenuesPage({ params }) {
 
             <h2>FAQs</h2>
             {rishikeshFaqs.map((faq) => (
+              <details className="faq-item" key={faq.question}>
+                <summary>{faq.question}</summary>
+                <p>{faq.answer}</p>
+              </details>
+            ))}
+          </article>
+        ) : isJaipur ? (
+          <article className="seo-copy jaipur-seo">
+            <h2>Palace Wedding Venues in Jaipur</h2>
+            <p>
+              Jaipur is one of the few cities where the wedding venue itself becomes part of the
+              story. Pink sandstone walls, carved courtyards, hilltop forts and a winter sky that
+              stays clear for weeks. If you are looking at palace wedding venues in Jaipur, you are
+              choosing from properties that were once royal residences and now host weddings of
+              every size.
+            </p>
+            <p>
+              Weddings Vibe works with {cityVenues.length} venues across the city, from full palaces
+              to airport-side resorts. We help you compare them on guest capacity, budget and style,
+              so you do not have to chase each hotel separately.
+            </p>
+
+            <h2>Palace Venues for a Royal Wedding</h2>
+            <p>
+              Rambagh Palace on Bhawani Singh Road is the one most couples dream about first.
+              Beyond it, you have <Link href="/wedding-venues/jaipur/the-jaibagh-palace">The JaiBagh Palace</Link> and{' '}
+              <Link href="/wedding-venues/jaipur/the-raj-palace-jaipur">The Raj Palace</Link> in the
+              Amer belt, <Link href="/wedding-venues/jaipur/bhanwar-singh-palace-jaipur">Bhanwar Singh Palace</Link> in Bagru
+              and <Link href="/wedding-venues/jaipur/mundota-palace">Mundota Palace</Link>, a short
+              drive from the city.
+            </p>
+            <p>
+              Each suits a different wedding. The JaiBagh Palace is listed for 150 to 1,800 guests,
+              so it can host a very big celebration. Some of the others work better for a close
+              family wedding where everyone stays on the property.
+            </p>
+            <p>
+              What you get at a palace is more than scenery. It is a baraat entry, a courtyard for
+              the pheras, lawns for the evening functions and rooms for the family, all in one place.
+              What you should ask about is the fine print: fixed caterers, décor restrictions and
+              music timings.
+            </p>
+
+            <h2>Why Couples Choose Jaipur</h2>
+            <p>
+              It is easy to reach. The city has a well-connected airport, and Delhi is a long but
+              manageable drive. There is a deep supply of hotels, so a large wedding can usually
+              stay together instead of being scattered across town.
+            </p>
+            <p>
+              The weather helps too. October to March is mild and ideal for outdoor functions.
+              Summers are very hot, and monsoon dates need an indoor backup, so most couples plan
+              around winter.
+            </p>
+
+            <h2>Jaipur Destination Wedding Cost</h2>
+            <p>
+              Most couples ask about the Jaipur destination wedding cost before anything else. For
+              the Jaipur venues we list, planning starts from around Rs 10 lakh, and the final figure
+              depends on how big and how long the wedding is.
+            </p>
+            <p>Here is what moves the number:</p>
+            <ul>
+              <li>Guest count and room blocks. Stay is usually the biggest cost for multi-day weddings.</li>
+              <li>Catering. Many palaces require their own caterer.</li>
+              <li>Décor. A palace needs less styling than a plain banquet hall.</li>
+              <li>Dates. Peak winter dates cost more than February or March.</li>
+            </ul>
+            <p>
+              Always ask each venue what its quote includes. Two quotes that look alike can differ
+              by lakhs once rooms, taxes and extras are added. We compare them line by line for you.
+            </p>
+
+            <h2>Heritage Hotels in Jaipur for Wedding Events</h2>
+            <p>
+              If you want the royal feel in a smaller package, heritage hotels in Jaipur for
+              wedding celebrations are a good fit. Think jharokhas, courtyards and Rajasthani
+              detailing, with a warmer, more personal atmosphere.
+            </p>
+            <p>
+              <Link href="/wedding-venues/jaipur/mundota-palace">Mundota Palace</Link> and{' '}
+              <Link href="/wedding-venues/jaipur/bhanwar-singh-palace-jaipur">Bhanwar Singh Palace</Link> suit weddings
+              where the family wants to stay together for two or three days. One thing to check is
+              capacity by function area. A property may host a large total number, but the mandap
+              lawn or dining hall can be smaller, so ask for figures per space.
+            </p>
+
+            <h2>Wedding Resorts on Tonk Road Jaipur</h2>
+            <p>
+              For space and convenience, look at the wedding resorts on Tonk Road Jaipur, around
+              Sitapura. The area is close to the airport, which helps when guests land on different
+              flights through the day.
+            </p>
+            <p>
+              <Link href="/wedding-venues/jaipur/anantara-jewel-bagh-jaipur">Anantara Jewel Bagh Jaipur</Link> takes
+              30 to 1,200 guests and offers a modern luxury setting with Rajasthani touches.{' '}
+              <Link href="/wedding-venues/jaipur/novotel-jaipur">Novotel Jaipur</Link> on NH 12 lists
+              1,000 to 2,000 guests, which makes it one of the best options for very large weddings.
+              Expect wide lawns, big banquet halls and easy parking, with more freedom on décor and
+              vendors than at most palaces.
+            </p>
+
+            <h2>Wedding Venues in Amer Jaipur</h2>
+            <p>
+              Wedding venues in Amer Jaipur give you a setting at the foot of the hills, near Amer
+              Fort. Sunset ceremonies here photograph beautifully.
+            </p>
+            <p>
+              <Link href="/wedding-venues/jaipur/taj-amer">Taj Amer</Link> in Kunda hosts 150 to 700
+              guests, and The JaiBagh Palace and The Raj Palace sit in the same area. It is quieter
+              than the city centre, which is great for haldi, mehendi and open-air ceremonies. Plan
+              guest transport carefully, as the drive from the airport takes time, and keep heaters
+              or covered seating ready for cold winter nights.
+            </p>
+
+            <h2>City Hotels for Larger Weddings</h2>
+            <p>
+              When you need dependable service and big banquet spaces, Jaipur&apos;s city hotels do
+              the job well. <Link href="/wedding-venues/jaipur/jaipur-marriott-hotel">Jaipur Marriott</Link> takes
+              10 to 750 guests, <Link href="/wedding-venues/jaipur/holiday-inn-jaipur">Holiday Inn Jaipur</Link> and{' '}
+              <Link href="/wedding-venues/jaipur/le-meridien-jaipur">Le Meridien Jaipur</Link> go up
+              to 1,500, <Link href="/wedding-venues/jaipur/fairmont-jaipur">Fairmont Jaipur</Link>{' '}
+              suits 500 to 700, and <Link href="/wedding-venues/jaipur/itc-rajputana">ITC Rajputana</Link>{' '}
+              works for 250 to 500 guests.
+            </p>
+
+            <h2>Picking the Right Space for Each Function</h2>
+            <p>
+              Haldi and mehendi feel best in daylight gardens or courtyards. A sangeet needs a large
+              stage and good sound. The pheras deserve your most beautiful space, and the reception
+              can happen in any well-lit banquet hall.
+            </p>
+            <p>
+              Many couples use two venues, a palace for the ceremony and a larger hotel for the
+              reception. It adds a short drive but gives you the best of both.
+            </p>
+
+            <h2>Compare Venues with Weddings Vibe</h2>
+            <p>
+              We shortlist Jaipur venues by guest count, dates, budget and the look you want. We
+              compare what each package includes, point out restrictions and help arrange visits.
+              Share your details and we will send you a few right options instead of a long list.
+            </p>
+            <p>
+              <Link className="btn btn-outline" href="/contact">Get a free venue shortlist</Link>
+            </p>
+
+            <h2>Frequently Asked Questions</h2>
+            {jaipurFaqs.map((faq) => (
               <details className="faq-item" key={faq.question}>
                 <summary>{faq.question}</summary>
                 <p>{faq.answer}</p>
