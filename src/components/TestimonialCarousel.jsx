@@ -3,15 +3,17 @@
 import { useRef, useState } from 'react';
 import Image from 'next/image';
 import { ArrowLeft, ArrowRight } from 'lucide-react';
+import { testimonials as testimonialData } from '@/data/content';
 
-export default function TestimonialCarousel({ testimonials, rating = null }) {
+export default function TestimonialCarousel() {
   const [active, setActive] = useState(0);
   const touchStart = useRef(null);
-  const count = testimonials.length;
+  const count = testimonialData.length;
 
   if (!count) return null;
 
-  const current = testimonials[active];
+  const current = testimonialData[active];
+  const testimonialMeta = [current.venue, current.city, current.month].filter(Boolean).join(' · ');
   const show = (index) => setActive((index + count) % count);
   const previous = () => show(active - 1);
   const next = () => show(active + 1);
@@ -37,7 +39,6 @@ export default function TestimonialCarousel({ testimonials, rating = null }) {
     <section className="sec testimonial-section" aria-labelledby="testimonial-title">
       <div className="wrap">
         <header className="testimonial-heading center">
-          {rating ? <p className="testimonial-rating">Rated {rating} on Google</p> : null}
           <p className="eyebrow">TESTIMONIALS</p>
           <h2 id="testimonial-title" className="h2">Loved by <em>couples</em></h2>
           <span className="testimonial-divider" aria-hidden="true" />
@@ -59,21 +60,20 @@ export default function TestimonialCarousel({ testimonials, rating = null }) {
               {current.image ? (
                 <Image
                   src={current.image}
-                  alt={`Wedding celebration representing ${current.names}`}
+                  alt={`Wedding celebration representing ${current.name}`}
                   fill
                   sizes="(max-width: 700px) 100vw, 40vw"
                   priority={active === 0}
                 />
               ) : (
-                <div className="testimonial-placeholder" role="img" aria-label={`Wedding photo placeholder for ${current.names}`} />
+                <div className="testimonial-placeholder" role="img" aria-label={`Wedding photo placeholder for ${current.name}`} />
               )}
             </div>
             <div className="testimonial-copy">
               <span className="testimonial-quote-mark" aria-hidden="true">“</span>
               <blockquote>{current.quote}</blockquote>
-              <div className="testimonial-stars" aria-label="5 out of 5 stars">★★★★★</div>
-              <p className="testimonial-names">{current.names}</p>
-              <p className="testimonial-meta">{current.venue} · {current.city} · {current.month}</p>
+              <p className="testimonial-names">{current.name}</p>
+              {testimonialMeta && <p className="testimonial-meta">{testimonialMeta}</p>}
             </div>
           </article>
 
@@ -82,12 +82,12 @@ export default function TestimonialCarousel({ testimonials, rating = null }) {
               <ArrowLeft size={19} aria-hidden="true" />
             </button>
             <div className="testimonial-dots" aria-label="Choose a testimonial">
-              {testimonials.map((testimonial, index) => (
+              {testimonialData.map((testimonial, index) => (
                 <button
-                  key={testimonial.names}
+                  key={testimonial.name}
                   type="button"
                   className={index === active ? 'is-active' : ''}
-                  aria-label={`Show testimonial from ${testimonial.names}`}
+                  aria-label={`Show testimonial from ${testimonial.name}`}
                   aria-current={index === active ? 'true' : undefined}
                   onClick={() => show(index)}
                 />

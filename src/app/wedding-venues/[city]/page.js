@@ -154,6 +154,56 @@ const jaipurFaqs = [
   },
 ];
 
+const uttarakhandFaqs = [
+  {
+    question: 'Why is Uttarakhand popular for destination weddings?',
+    answer: 'It’s within driving distance of Delhi NCR, the weather is cooler than the plains for much of the year, and the settings are very different from a city venue. You also get a mix of hill, river and forest locations in one state.',
+  },
+  {
+    question: 'Which are the best Uttarakhand destination wedding venues?',
+    answer: 'It depends on your guest count and the feel you want. Mussoorie suits hill views, Dehradun suits easy access, Rishikesh and Haridwar suit a riverside setting, and Jim Corbett suits a resort stay by the forest. Tell us your dates and we’ll narrow it down.',
+  },
+  {
+    question: 'Are hill station wedding venues in Uttarakhand good for big weddings?',
+    answer: 'They work best for small and mid-size guest lists. Road width and parking in places like Mussoorie limit how many vehicles can reach the venue. For a very large wedding, Dehradun or a Corbett resort with big lawns is usually easier.',
+  },
+  {
+    question: 'Are wedding resorts in Uttarakhand suitable for multi-day functions?',
+    answer: 'Yes. Most have rooms and event spaces on one property, so mehendi, sangeet and the wedding can happen in the same place. Check the room count against your guest list first.',
+  },
+  {
+    question: 'What do Uttarakhand wedding packages include?',
+    answer: 'It varies by resort. Packages usually cover the venue and rooms, and some add food, decor or event support. Always ask for the inclusions in writing before you compare prices.',
+  },
+];
+
+const jaisalmerFaqs = [
+  {
+    question: 'How do I choose a wedding venue in Jaisalmer?',
+    answer: "Fix your guest count and dates first, because that alone cuts the list down fast. After that it comes down to feel: a palace in the old city, a resort with everything under one roof, or a property out on the Sam road. Send us the basics and we'll narrow it to a few venues worth visiting.",
+  },
+  {
+    question: 'Which Jaisalmer venues suit a desert-style wedding?',
+    answer: 'Properties along the Jaisalmer–Sam–Dhanana Road, such as Suryagarh, Jaisalkot and Taj Gorbandh Palace, are popular for desert-style celebrations. They are a drive from the city centre, so think about guest transfers before you fall for the view.',
+  },
+  {
+    question: 'Which resorts can handle a big guest list?',
+    answer: 'SKK The Fern lists up to 3,000 guests, Jaisalmer Marriott Resort & Spa up to 2,000, and Chokhi Dhani The Palace Hotel up to 1,500. Ask about capacity for each function separately, since a seated dinner holds fewer people than a standing reception.',
+  },
+  {
+    question: 'How much does a wedding in Jaisalmer cost?',
+    answer: 'Venues here start from around Rs 10 lakh, but that is only the starting point. Room nights, decor, food and getting guests to Jaisalmer can change the total a lot, so ask for an itemised quote before you compare.',
+  },
+  {
+    question: 'When should we plan the wedding?',
+    answer: 'Between October and March. The weather is pleasant then, while summer heat makes outdoor events hard. Winter dates fill up early, so talk to venues a few months ahead.',
+  },
+  {
+    question: 'Can you help us visit venues before booking?',
+    answer: "We can. Share your dates and guest count, and we'll line up visits at the venues on your shortlist.",
+  },
+];
+
 const citySeo = {
   'jim-corbett': {
     title: 'Jim Corbett Wedding Resorts | 10 Venues & Capacity',
@@ -176,12 +226,12 @@ const citySeo = {
     description: 'Compare palace wedding venues in Jaipur, heritage hotels, Tonk Road resorts and Amer venues. Costs start from Rs 10 lakh. Get a free shortlist.',
   },
   uttarakhand: {
-    title: 'Wedding Venues in Uttarakhand | Resorts | Weddings Vibe',
-    description: 'Explore wedding venues in Uttarakhand, including Mussoorie, Haridwar and Dehradun. Compare details and send one enquiry for a free planning call today.',
+    title: 'Uttarakhand Destination Wedding Venues | Weddings Vibe',
+    description: 'Compare Uttarakhand destination wedding venues in Mussoorie, Rishikesh, Dehradun, Haridwar and Corbett. Send one enquiry for a free shortlist.',
   },
   jaisalmer: {
-    title: 'Wedding Venues in Jaisalmer | Heritage | Weddings Vibe',
-    description: 'Discover wedding venues in Jaisalmer, from fort hotels to desert resorts. Compare details and send one enquiry for a free planning call and shortlist.',
+    title: 'Jaisalmer Destination Wedding Venues | Weddings Vibe',
+    description: 'Compare 15 Jaisalmer destination wedding venues, from palaces to desert resorts. Check guest capacity and send one enquiry for a free planning call.',
   },
   goa: {
     title: 'Wedding Venues in Goa | Beach Resorts | Weddings Vibe',
@@ -225,10 +275,15 @@ export default async function CityVenuesPage({ params }) {
   const isDelhiNcr = citySlug === 'delhi-ncr';
   const isRishikesh = citySlug === 'rishikesh';
   const isJaipur = citySlug === 'jaipur';
+  const isUttarakhand = citySlug === 'uttarakhand';
+  const isJaisalmer = citySlug === 'jaisalmer';
   const jimCorbettSeo = citySeo['jim-corbett'];
   const udaipurSeo = citySeo['udaipur'];
   const delhiNcrSeo = citySeo['delhi-ncr'];
   const rishikeshSeo = citySeo['rishikesh'];
+  const jaipurSeo = citySeo.jaipur;
+  const uttarakhandSeo = citySeo.uttarakhand;
+  const jaisalmerSeo = citySeo.jaisalmer;
   const structuredData = isJimCorbett
     ? {
         '@context': 'https://schema.org',
@@ -514,6 +569,198 @@ export default async function CityVenuesPage({ params }) {
               },
             ],
           }
+      : isJaipur
+        ? {
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'CollectionPage',
+                '@id': `${baseUrl}/wedding-venues/jaipur#webpage`,
+                url: `${baseUrl}/wedding-venues/jaipur`,
+                name: jaipurSeo.title,
+                description: jaipurSeo.description,
+                inLanguage: 'en-IN',
+                isPartOf: { '@id': `${baseUrl}/#website` },
+                about: { '@id': `${baseUrl}/#business` },
+                breadcrumb: { '@id': `${baseUrl}/wedding-venues/jaipur#breadcrumb` },
+                mainEntity: { '@id': `${baseUrl}/wedding-venues/jaipur#venues` },
+              },
+              {
+                '@type': 'BreadcrumbList',
+                '@id': `${baseUrl}/wedding-venues/jaipur#breadcrumb`,
+                itemListElement: [
+                  { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
+                  { '@type': 'ListItem', position: 2, name: 'Wedding Venues', item: `${baseUrl}/wedding-venues` },
+                  { '@type': 'ListItem', position: 3, name: 'Jaipur', item: `${baseUrl}/wedding-venues/jaipur` },
+                ],
+              },
+              {
+                '@type': 'ItemList',
+                '@id': `${baseUrl}/wedding-venues/jaipur#venues`,
+                name: 'Wedding venues in Jaipur',
+                numberOfItems: cityVenues.length,
+                itemListElement: cityVenues.map((venue, index) => ({
+                  '@type': 'ListItem',
+                  position: index + 1,
+                  name: venue.name,
+                  url: `${baseUrl}/wedding-venues/jaipur/${venue.slug}`,
+                })),
+              },
+              {
+                '@type': 'FAQPage',
+                '@id': `${baseUrl}/wedding-venues/jaipur#faq`,
+                mainEntity: jaipurFaqs.map(({ question, answer }) => ({
+                  '@type': 'Question',
+                  name: question,
+                  acceptedAnswer: { '@type': 'Answer', text: answer },
+                })),
+              },
+            ],
+          }
+      : isUttarakhand
+        ? {
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'CollectionPage',
+                '@id': `${baseUrl}/wedding-venues/uttarakhand#webpage`,
+                url: `${baseUrl}/wedding-venues/uttarakhand`,
+                name: uttarakhandSeo.title,
+                description: uttarakhandSeo.description,
+                inLanguage: 'en-IN',
+                isPartOf: { '@id': `${baseUrl}/#website` },
+                about: { '@id': `${baseUrl}/#business` },
+                breadcrumb: { '@id': `${baseUrl}/wedding-venues/uttarakhand#breadcrumb` },
+                mainEntity: { '@id': `${baseUrl}/wedding-venues/uttarakhand#venues` },
+              },
+              {
+                '@type': 'BreadcrumbList',
+                '@id': `${baseUrl}/wedding-venues/uttarakhand#breadcrumb`,
+                itemListElement: [
+                  { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
+                  { '@type': 'ListItem', position: 2, name: 'Wedding Venues', item: `${baseUrl}/wedding-venues` },
+                  { '@type': 'ListItem', position: 3, name: 'Uttarakhand', item: `${baseUrl}/wedding-venues/uttarakhand` },
+                ],
+              },
+              {
+                '@type': 'ItemList',
+                '@id': `${baseUrl}/wedding-venues/uttarakhand#venues`,
+                name: 'Uttarakhand destination wedding venues',
+                numberOfItems: cityVenues.length,
+                itemListElement: cityVenues.map((venue, index) => ({
+                  '@type': 'ListItem',
+                  position: index + 1,
+                  name: venue.name,
+                  url: `${baseUrl}/wedding-venues/uttarakhand/${venue.slug}`,
+                })),
+              },
+              {
+                '@type': 'FAQPage',
+                '@id': `${baseUrl}/wedding-venues/uttarakhand#faq`,
+                mainEntity: uttarakhandFaqs.map(({ question, answer }) => ({
+                  '@type': 'Question',
+                  name: question,
+                  acceptedAnswer: { '@type': 'Answer', text: answer },
+                })),
+              },
+            ],
+          }
+      : isJaisalmer
+        ? {
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'Organization',
+                '@id': `${baseUrl}/#organization`,
+                name: 'Weddings Vibe',
+                url: `${baseUrl}/`,
+                logo: { '@type': 'ImageObject', url: `${baseUrl}/images/logo.png` },
+                email: 'celebrate@weddingsvibe.com',
+                telephone: '+91-9266730494',
+                address: {
+                  '@type': 'PostalAddress',
+                  streetAddress: 'RZ11/D, Upper Ground Floor, Opp. Palam Metro Station Gate No 3, Palam Dwarka Road',
+                  addressLocality: 'Delhi',
+                  postalCode: '110045',
+                  addressCountry: 'IN',
+                },
+                contactPoint: [
+                  {
+                    '@type': 'ContactPoint',
+                    telephone: '+91-9266730494',
+                    contactType: 'customer service',
+                    areaServed: 'IN',
+                    availableLanguage: ['English', 'Hindi'],
+                  },
+                  {
+                    '@type': 'ContactPoint',
+                    telephone: '+91-9310540905',
+                    contactType: 'customer service',
+                    areaServed: 'IN',
+                    availableLanguage: ['English', 'Hindi'],
+                  },
+                ],
+                sameAs: [
+                  'https://instagram.com/weddingsvibe',
+                  'https://www.facebook.com/weddingsvibee',
+                  'https://www.youtube.com/channel/UCHwLUq22LVu0MTHlFNZ0NTg',
+                  'https://in.pinterest.com/weddingsvibe01',
+                ],
+              },
+              {
+                '@type': 'WebSite',
+                '@id': `${baseUrl}/#website`,
+                url: `${baseUrl}/`,
+                name: 'Weddings Vibe',
+                publisher: { '@id': `${baseUrl}/#organization` },
+              },
+              {
+                '@type': 'CollectionPage',
+                '@id': `${baseUrl}/wedding-venues/jaisalmer#webpage`,
+                url: `${baseUrl}/wedding-venues/jaisalmer`,
+                name: jaisalmerSeo.title,
+                description: jaisalmerSeo.description,
+                inLanguage: 'en-IN',
+                isPartOf: { '@id': `${baseUrl}/#website` },
+                about: { '@id': `${baseUrl}/#organization` },
+                primaryImageOfPage: { '@type': 'ImageObject', url: `${baseUrl}/images/venues/jaisalmer.jpeg` },
+                breadcrumb: { '@id': `${baseUrl}/wedding-venues/jaisalmer#breadcrumb` },
+                mainEntity: { '@id': `${baseUrl}/wedding-venues/jaisalmer#venuelist` },
+              },
+              {
+                '@type': 'BreadcrumbList',
+                '@id': `${baseUrl}/wedding-venues/jaisalmer#breadcrumb`,
+                itemListElement: [
+                  { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
+                  { '@type': 'ListItem', position: 2, name: 'Wedding Venues', item: `${baseUrl}/wedding-venues` },
+                  { '@type': 'ListItem', position: 3, name: 'Jaisalmer', item: `${baseUrl}/wedding-venues/jaisalmer` },
+                ],
+              },
+              {
+                '@type': 'ItemList',
+                '@id': `${baseUrl}/wedding-venues/jaisalmer#venuelist`,
+                name: 'Jaisalmer destination wedding venues',
+                numberOfItems: cityVenues.length,
+                itemListOrder: 'https://schema.org/ItemListUnordered',
+                itemListElement: cityVenues.map((venue, index) => ({
+                  '@type': 'ListItem',
+                  position: index + 1,
+                  name: venue.name,
+                  url: `${baseUrl}/wedding-venues/jaisalmer/${venue.slug}`,
+                })),
+              },
+              {
+                '@type': 'FAQPage',
+                '@id': `${baseUrl}/wedding-venues/jaisalmer#faq`,
+                isPartOf: { '@id': `${baseUrl}/wedding-venues/jaisalmer#webpage` },
+                mainEntity: jaisalmerFaqs.map(({ question, answer }) => ({
+                  '@type': 'Question',
+                  name: question,
+                  acceptedAnswer: { '@type': 'Answer', text: answer },
+                })),
+              },
+            ],
+          }
         : null;
 
   return (
@@ -537,7 +784,11 @@ export default async function CityVenuesPage({ params }) {
                 ? 'Rishikesh Wedding Venues in India'
                 : isJaipur
                   ? 'Palace Wedding Venues in Jaipur'
-                : `Wedding venues in ${city.name}`}
+                    : isUttarakhand
+                      ? 'Uttarakhand Destination Wedding Venues'
+                      : isJaisalmer
+                        ? 'Jaisalmer Destination Wedding Venues'
+                        : `Wedding venues in ${city.name}`}
         </h1>
         <p className="sub">
           {cityVenues.length} wedding {cityVenues.length === 1 ? 'venue' : 'venues'} in {city.name}
@@ -553,6 +804,10 @@ export default async function CityVenuesPage({ params }) {
             ? 'Explore riverside and resort settings in Rishikesh, compare listed capacities and tell our planning team what you have in mind.'
             : isJaipur
             ? 'Compare palace wedding venues, heritage hotels, Tonk Road resorts and Amer venues by guest capacity, budget and style.'
+            : isUttarakhand
+            ? 'Compare destination wedding venues across Mussoorie, Rishikesh, Dehradun, Haridwar and Jim Corbett.'
+            : isJaisalmer
+            ? 'Compare 15 Jaisalmer venues, from heritage palaces to desert resorts, by guest capacity and setting.'
             : city.intro}
         </p>
 
@@ -1265,6 +1520,234 @@ export default async function CityVenuesPage({ params }) {
 
             <h2>Frequently Asked Questions</h2>
             {jaipurFaqs.map((faq) => (
+              <details className="faq-item" key={faq.question}>
+                <summary>{faq.question}</summary>
+                <p>{faq.answer}</p>
+              </details>
+            ))}
+          </article>
+        ) : isUttarakhand ? (
+          <article className="seo-copy uttarakhand-seo">
+            <h2>Uttarakhand Destination Wedding Venues</h2>
+            <p>
+              A lot of Delhi families land in Uttarakhand when they want a destination wedding
+              without booking flights. Dehradun, Haridwar and Rishikesh are a few hours&apos; drive
+              from Delhi NCR, and Mussoorie and Jim Corbett aren&apos;t much further. Once you get
+              there, you have mountains, a river or forest around you instead of a city banquet hall.
+            </p>
+            <p>
+              This page lists the Uttarakhand destination wedding venues we work with in Mussoorie,
+              Rishikesh, Dehradun, Haridwar and Jim Corbett. Open any venue to see its guest capacity
+              and starting price. Then send us one enquiry and we&apos;ll come back with a shortlist
+              that fits your dates and guest count.
+            </p>
+
+            <h2>Which Part of Uttarakhand Suits Your Wedding?</h2>
+            <h3>Mussoorie and the hills</h3>
+            <p>
+              If you want proper hill station wedding venues in Uttarakhand, this is where most
+              people start. Evenings are cool and the valley views do half the decor work for you.
+              The trade-off is narrow roads and limited parking, so it suits small and mid-size guest
+              lists better than a 600-person baraat.{' '}
+              <Link href="/wedding-venues/uttarakhand/hotel-highland-resort-by-dls-hotels">
+                Hotel Highland Resort by DLS Hotels
+              </Link>{' '}
+              is one of the venues we list here.
+            </p>
+
+            <h3>Dehradun</h3>
+            <p>
+              This is the easiest to reach, since Jolly Grant airport is close and the train and
+              road links are good. It also has the most hotels to choose from.{' '}
+              <Link href="/wedding-venues/uttarakhand/hotel-elara">Hotel Elara</Link> in Rajpur and{' '}
+              <Link href="/wedding-venues/uttarakhand/pebbles-resort">Pebbles Resort</Link> are two
+              options on our list.
+            </p>
+
+            <h3>Rishikesh</h3>
+            <p>
+              This is best for a quieter wedding by the Ganga, with close family and fewer
+              functions. Check the rules before you plan the menu and the music. Parts of Rishikesh
+              have restrictions on liquor and non-veg food, and venues differ.
+            </p>
+
+            <h3>Haridwar</h3>
+            <p>
+              Choose it if the religious setting matters to your family. Haridwar is a vegetarian,
+              no-liquor town in practice, so confirm what the venue allows before you plan your
+              sangeet and cocktail evening.{' '}
+              <Link href="/wedding-venues/uttarakhand/dls-park-grace-haridwar">DLS Park Grace</Link>{' '}
+              is our Haridwar listing.
+            </p>
+
+            <h3>Jim Corbett</h3>
+            <p>
+              This is the resort-by-the-forest option, and it works well as a weekend-away wedding.{' '}
+              <Link href="/wedding-venues/uttarakhand/forest-vines-by-dls-hotels">
+                Forest Vines by DLS Hotels
+              </Link>{' '}
+              and{' '}
+              <Link href="/wedding-venues/uttarakhand/trideus-the-wild-fraser-corbett">
+                Trideus The Wild Fraser Corbett
+              </Link>{' '}
+              are listed with us. Ask about night music and sound limits, because rules near the
+              national park are stricter than in a city.
+            </p>
+
+            <h2>Wedding Resorts in Uttarakhand: Why Most Couples Pick One</h2>
+            <p>
+              Most families end up choosing from the wedding resorts in Uttarakhand, and the reason
+              is simple. Rooms, lawns, banquet hall and food are on one property. Nobody has to be
+              shuttled between a hotel and a venue on a hill road at midnight, which matters a lot
+              when your guests include grandparents.
+            </p>
+            <p>Before you shortlist a resort, ask these:</p>
+            <ul>
+              <li>How many rooms does it have, and how many guests can stay on site?</li>
+              <li>Can you bring your own decorator and caterer, or is it in-house only?</li>
+              <li>What is the indoor backup if it rains or turns cold?</li>
+              <li>What are the music and baraat timing limits?</li>
+            </ul>
+
+            <h2>Uttarakhand Wedding Packages</h2>
+            <p>
+              Packages vary a lot from one resort to another. Some include only the venue and rooms,
+              while others add food and basic decor. So compare what&apos;s inside each package, not
+              just the headline price. If a package leaves out decor, photography, mehendi or music,
+              we can arrange those through our team, so you don&apos;t have to hunt for vendors in a
+              city you don&apos;t know.
+            </p>
+
+            <h2>When to Plan Your Wedding</h2>
+            <p>
+              October, November, March and April are the safest months, with pleasant weather and
+              open roads. December and January are cold, so evening functions need heaters and a
+              covered backup. Avoid July to September if you can, because monsoon landslides can
+              block roads and delay guests. May and June are comfortable in the hills, but
+              they&apos;re peak tourist months, so expect traffic.
+            </p>
+
+            <h2>What to Sort Out Before You Book</h2>
+            <ul>
+              <li>Guest travel: Check the road time for elderly guests, and whether buses can reach the venue.</li>
+              <li>Room count: Confirm how many rooms you actually get at the quoted price.</li>
+              <li>Weather backup: Ask where the ceremony moves if it rains.</li>
+              <li>Local permissions: Check the rules on music, fireworks and open flames.</li>
+            </ul>
+
+            <h2>How Weddings Vibe Helps</h2>
+            <p>
+              You tell us your city, dates, guest count and budget. We contact venues for you, share
+              the details and can set up site visits for your shortlist. The first call is free, and
+              you have one point of contact from shortlist to booking. Tell us what you have in mind
+              and we&apos;ll take it from there.
+            </p>
+            <p>
+              <Link className="btn btn-outline" href="/contact">Get a free venue shortlist</Link>
+            </p>
+
+            <h2>Frequently Asked Questions</h2>
+            {uttarakhandFaqs.map((faq) => (
+              <details className="faq-item" key={faq.question}>
+                <summary>{faq.question}</summary>
+                <p>{faq.answer}</p>
+              </details>
+            ))}
+          </article>
+        ) : isJaisalmer ? (
+          <article className="seo-copy jaisalmer-seo">
+            <h2>Jaisalmer Destination Wedding Venues</h2>
+            <p>
+              Planning a Jaisalmer destination wedding? Here are 15 venues across the old city and
+              the Sam road, from heritage palaces to large resorts, with guest capacities ranging
+              from 35 to 3,000. Compare them below, then send one enquiry and our team will set up
+              a free planning call and a shortlist.
+            </p>
+
+            <h2>How to Shortlist Jaisalmer Destination Wedding Venues</h2>
+            <p>
+              Start with your guest count, because it removes half the list immediately. For an
+              intimate wedding, <Link href="/wedding-venues/jaisalmer/hotel-heritage-inn-jaisalmer">Hotel Heritage Inn</Link> (50 to 150 guests)
+              is the most compact option here, while <Link href="/wedding-venues/jaisalmer/taj-gorbandh-palace">Taj Gorbandh Palace</Link> (35 to 1,500)
+              and <Link href="/wedding-venues/jaisalmer/himmatgarh-palace-heritage-boutique-hotel">Himmatgarh Palace Heritage Boutique Hotel</Link> (70 to 1,000)
+              work well for smaller or mid-sized gatherings. If your list crosses a thousand, look at{' '}
+              <Link href="/wedding-venues/jaisalmer/jaisalmer-marriott-resort-and-spa">Jaisalmer Marriott Resort &amp; Spa</Link> (180 to 2,000)
+              or <Link href="/wedding-venues/jaisalmer/skk-the-fern-jaisalmer">SKK The Fern</Link> (150 to 3,000).
+            </p>
+            <p>
+              Then decide what you want the setting to feel like. Palace and fort properties such
+              as <Link href="/wedding-venues/jaisalmer/welcomheritage-mandir-palace">WelcomHeritage Mandir Palace</Link> and{' '}
+              <Link href="/wedding-venues/jaisalmer/hotel-lal-garh-fort-and-palace">Hotel Lal Garh Fort and Palace</Link>{' '}
+              suit couples who want the old-city atmosphere. Resorts along the highway suit families
+              who want everything on one campus.
+            </p>
+
+            <h2>Desert Wedding Venues in Jaisalmer</h2>
+            <p>
+              Several venues sit along the Jaisalmer–Sam–Dhanana Road, where the landscape opens
+              up into the Thar. <Link href="/wedding-venues/jaisalmer/suryagarh-jaisalmer">Suryagarh</Link> (Kahala Phata),{' '}
+              <Link href="/wedding-venues/jaisalmer/jaisalkot">Jaisalkot</Link> (Kuldhara turn) and{' '}
+              <Link href="/wedding-venues/jaisalmer/taj-gorbandh-palace">Taj Gorbandh Palace</Link> (near Ram Kund)
+              are among the options on that stretch. If a sunset ceremony with open sky behind you
+              is the picture in your head, this is the area to focus on.
+            </p>
+            <p>
+              A few practical points. These venues are outside the main town, so plan guest
+              transfers and keep the gap between events realistic. Winter nights get cold, so
+              arrange warm layers or heaters for the evening functions. And ask each venue about a
+              covered backup for the ceremony, since desert wind can be unpredictable.
+            </p>
+
+            <h2>Jaisalmer Wedding Resorts for Multi-Day Weddings</h2>
+            <p>
+              If your wedding runs over two or three days, a resort keeps everything in one place:
+              rooms, banquet space, lawns and catering.{' '}
+              <Link href="/wedding-venues/jaisalmer/chokhi-dhani-the-palace-hotel-jaisalmer">Chokhi Dhani The Palace Hotel</Link> (100 to 1,500 guests),{' '}
+              Jaisalmer Marriott Resort &amp; Spa, <Link href="/wedding-venues/jaisalmer/storii-by-itc-hotels-jaisalmer">Storii by ITC Hotels</Link> and{' '}
+              <Link href="/wedding-venues/jaisalmer/club-mahindra-jaisalmer">Club Mahindra</Link> are worth comparing here.
+            </p>
+            <p>
+              Before you shortlist, ask how many rooms are actually available for your dates,
+              whether outside decor teams and caterers are allowed, and what the music timings are
+              for outdoor events. Those answers decide more than the brochure does.
+            </p>
+
+            <h2>Jaisalmer Wedding Cost</h2>
+            <p>
+              Venues on this page start from around Rs 10 lakh, but the final figure depends on what
+              you add to it. The biggest drivers are guest count, number of room nights, season,
+              decor, catering and the cost of getting guests to Jaisalmer. A heritage palace and a
+              large resort will price very differently even for the same guest list.
+            </p>
+            <p>
+              When you compare quotes, ask for them itemised. A package that looks cheaper often
+              leaves out rooms, decor or power backup. Our team can ask venues for like-for-like
+              quotes so the comparison is fair. You can also look at our{' '}
+              <Link href="/services/decor">decor</Link>,{' '}
+              <Link href="/services/catering">catering</Link> and{' '}
+              <Link href="/services/photography-film">photography and film</Link> services to plan
+              the rest of the budget.
+            </p>
+
+            <h2>When to Plan Your Jaisalmer Wedding</h2>
+            <p>
+              October to March is the comfortable season, with pleasant days and cool evenings.
+              Summers are very hot, so most couples avoid them. Good dates in winter go early, so
+              start talking to venues several months ahead. Jaisalmer is also far from most big
+              cities, so check current flight and train options for your guests while you fix dates.
+            </p>
+
+            <h2>Not Sure Which Venue Fits?</h2>
+            <p>
+              Tell us your dates, guest count and budget through one enquiry. We will suggest the
+              venues that actually fit, arrange visits and help you compare them side by side.
+            </p>
+            <p>
+              <Link className="btn btn-outline" href="/contact">Plan my wedding</Link>
+            </p>
+
+            <h2>FAQs</h2>
+            {jaisalmerFaqs.map((faq) => (
               <details className="faq-item" key={faq.question}>
                 <summary>{faq.question}</summary>
                 <p>{faq.answer}</p>

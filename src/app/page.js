@@ -9,6 +9,8 @@ import ServicesScroll from '@/components/ServicesScroll';
 import VenueQuiz from '@/components/VenueQuiz';
 import HowItWorks from '@/components/HowItWorks';
 import { site } from '@/data/site';
+import TestimonialCarousel from '@/components/TestimonialCarousel';
+
 
 export const metadata = {
   title: { absolute: 'Weddings Vibe | Wedding Planner in India for Venues & Decor' },
@@ -218,7 +220,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-
+                <TestimonialCarousel/>
       {/* FAQ */}
       <section className="sec ">
         <div className="wrap">

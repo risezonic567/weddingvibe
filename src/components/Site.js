@@ -294,12 +294,12 @@ function SocialIcon({ type }) {
   if (type === 'LinkedIn') {
     return (
       <svg viewBox="0 0 24 24">
-        <path
-          fill="currentColor"
-          stroke="none"
-          d="M4 9h3v11H4zM5.5 4a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6zM10 9h3v1.6c.5-1 1.7-1.9 3.3-1.9 3 0 3.7 2 3.7 4.6V20h-3v-5.8c0-1.4-.1-2.7-1.8-2.7s-2 1.2-2 2.6V20h-3z"
-        />
-      </svg>
+  <path
+    fill="currentColor"
+    stroke="none"
+    d="M14 8.5V6.8c0-.8.2-1.2 1.3-1.2H17V3h-2.3C11.9 3 11 4.4 11 6.5v2H9v3h2V21h3v-9.5h2.4l.4-3z"
+  />
+</svg>
     );
   }
 
@@ -349,10 +349,10 @@ const SOCIALS = {
   ),
   linkedin: (
     <path
-      fill="currentColor"
-      stroke="none"
-      d="M4 9h3v11H4zM5.5 4a1.8 1.8 0 110 3.6 1.8 1.8 0 010-3.6zM10 9h3v1.6c.5-1 1.7-1.9 3.3-1.9 3 0 3.7 2 3.7 4.6V20h-3v-5.8c0-1.4-.1-2.7-1.8-2.7s-2 1.2-2 2.6V20h-3z"
-    />
+  fill="currentColor"
+  stroke="none"
+  d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.2-1.5 1.5-1.5H17V4c-.3 0-1.4-.1-2.6-.1-2.6 0-4.4 1.6-4.4 4.5V10H7.5v3H10v8h3.5z"
+/>
   ),
   youtube: (
     <>

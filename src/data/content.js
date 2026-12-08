@@ -67,9 +67,10 @@ export const posts = blogTitles.map((title, index) => ({
 }));
 
 export const testimonials = [
-  { name: 'Aditi & Karan', quote: 'We found a beautiful venue and a team who understood exactly what we wanted. The whole process felt calm.' },
-  { name: 'Simran & Varun', quote: 'Clear pricing and thoughtful recommendations made planning from another city so much easier.' },
-  { name: 'Megha & Rishabh', quote: 'Every detail came together wonderfully. We could enjoy our wedding knowing the team had it handled.' },
+  { name: 'Aarav & Meera Sharma', quote: 'From our first call to the last dance, Weddingsvibe made planning feel easy. They understood exactly what we wanted for our engagement and handled the details so we could enjoy the day. Everything came together just the way we imagined, and the rose-petal shower as we walked beneath the flower-adorned entrance arch gave us goosebumps' },
+  { name: 'Rohan & Aditi Malhotra',quote: 'What we loved most was how responsive and patient the team was. Every question got a clear answer, and when we changed the stage arrangement and seating layout at the last minute, they sorted it without any stress. Our families were impressed too.' },
+  { name: 'Kabir & Nisha Kapoor', quote: 'The setup at our outdoor garden venue in Jaipur looked even better than wedding pictured. The floral stage backdrop with cascading white roses and warm golden lighting was beautiful, and our guests kept asking who did it. We will be looking at the photos and videos for years.' },
+  { name: 'Vivaan & Priya Singh', quote: 'We had a budget in mind, and the team worked within it without cutting corners on the things that mattered to us. Our 180-guest wedding ran smoothly from morning to night. If you\'re planning a wedding in Jaipur, we\'d happily recommend them to friends and family.' },
 ];
 
 export const faqs = [
