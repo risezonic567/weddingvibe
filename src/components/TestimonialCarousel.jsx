@@ -36,7 +36,7 @@ export default function TestimonialCarousel() {
   }
 
   return (
-    <section className="sec testimonial-section" aria-labelledby="testimonial-title">
+    <section className="sec testimonial-section" aria-labelle dby="testimonial-title">
       <div className="wrap">
         <header className="testimonial-heading center">
           <p className="eyebrow">TESTIMONIALS</p>

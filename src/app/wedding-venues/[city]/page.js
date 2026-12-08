@@ -204,6 +204,33 @@ const jaisalmerFaqs = [
   },
 ];
 
+const goaFaqs = [
+  {
+    question: 'How do I choose a wedding venue in Goa?',
+    answer: "Start with your dates and guest count, then decide between North and South Goa. South is quieter and has most of the large resorts here, while North keeps you near the action. Share your plan with us and we'll shortlist a few venues worth visiting.",
+  },
+  {
+    question: 'Which are the best beach wedding venues in Goa?',
+    answer: "On this page, Novotel Goa Dona Sylvia Resort, Caravela Beach Resort, Royal Orchid Beach Resort & Spa and ITC Grand Goa have beach addresses in South Goa, and Resort Rio is near Baga Beach in the north. Always confirm whether the ceremony can happen on the sand or only on the venue's lawn.",
+  },
+  {
+    question: 'Are North Goa wedding resorts good for big weddings?',
+    answer: 'Some are. Resort Rio lists up to 1,600 guests and La Calypso up to 900, while Grand Hyatt Goa tops out at 600. For very large guest lists, check capacity for each function separately.',
+  },
+  {
+    question: 'Why choose South Goa beach wedding venues?',
+    answer: 'It is generally calmer than the north, and the resorts here have more room. Caravela Beach Resort goes up to 2,000 guests, and ITC Grand Goa and Taj Exotica suit smaller, more private weddings.',
+  },
+  {
+    question: 'What do Goa destination wedding packages include?',
+    answer: 'It depends on the resort. Some cover only venue and catering, others add rooms, decor and coordination. Ask for an itemised list so you can compare packages fairly.',
+  },
+  {
+    question: 'When is the best time for a wedding in Goa?',
+    answer: 'November to February. It is pleasant but busy, so book early. Monsoon, from June to September, is a poor time for outdoor events.',
+  },
+];
+
 const citySeo = {
   'jim-corbett': {
     title: 'Jim Corbett Wedding Resorts | 10 Venues & Capacity',
@@ -234,8 +261,8 @@ const citySeo = {
     description: 'Compare 15 Jaisalmer destination wedding venues, from palaces to desert resorts. Check guest capacity and send one enquiry for a free planning call.',
   },
   goa: {
-    title: 'Wedding Venues in Goa | Beach Resorts | Weddings Vibe',
-    description: 'Explore beach wedding venues and resorts in North and South Goa. Compare details and send one enquiry for a free planning call and a venue shortlist today.',
+    title: 'Beach Wedding Venues in Goa | Weddings Vibe',
+    description: 'Compare 10 beach wedding venues in Goa across North and South Goa. Check guest capacity and send one enquiry for a free planning call and shortlist.',
   },
 };
 
@@ -277,6 +304,7 @@ export default async function CityVenuesPage({ params }) {
   const isJaipur = citySlug === 'jaipur';
   const isUttarakhand = citySlug === 'uttarakhand';
   const isJaisalmer = citySlug === 'jaisalmer';
+  const isGoa = citySlug === 'goa';
   const jimCorbettSeo = citySeo['jim-corbett'];
   const udaipurSeo = citySeo['udaipur'];
   const delhiNcrSeo = citySeo['delhi-ncr'];
@@ -284,6 +312,7 @@ export default async function CityVenuesPage({ params }) {
   const jaipurSeo = citySeo.jaipur;
   const uttarakhandSeo = citySeo.uttarakhand;
   const jaisalmerSeo = citySeo.jaisalmer;
+  const goaSeo = citySeo.goa;
   const structuredData = isJimCorbett
     ? {
         '@context': 'https://schema.org',
@@ -761,6 +790,102 @@ export default async function CityVenuesPage({ params }) {
               },
             ],
           }
+      : isGoa
+        ? {
+            '@context': 'https://schema.org',
+            '@graph': [
+              {
+                '@type': 'Organization',
+                '@id': `${baseUrl}/#organization`,
+                name: 'Weddings Vibe',
+                url: `${baseUrl}/`,
+                logo: { '@type': 'ImageObject', url: `${baseUrl}/images/logo.png` },
+                email: 'celebrate@weddingsvibe.com',
+                telephone: '+91-9266730494',
+                address: {
+                  '@type': 'PostalAddress',
+                  streetAddress: 'RZ11/D, Upper Ground Floor, Opp. Palam Metro Station Gate No 3, Palam Dwarka Road',
+                  addressLocality: 'Delhi',
+                  postalCode: '110045',
+                  addressCountry: 'IN',
+                },
+                contactPoint: [
+                  {
+                    '@type': 'ContactPoint',
+                    telephone: '+91-9266730494',
+                    contactType: 'customer service',
+                    areaServed: 'IN',
+                    availableLanguage: ['English', 'Hindi'],
+                  },
+                  {
+                    '@type': 'ContactPoint',
+                    telephone: '+91-9310540905',
+                    contactType: 'customer service',
+                    areaServed: 'IN',
+                    availableLanguage: ['English', 'Hindi'],
+                  },
+                ],
+                sameAs: [
+                  'https://instagram.com/weddingsvibe',
+                  'https://www.facebook.com/weddingsvibee',
+                  'https://www.youtube.com/channel/UCHwLUq22LVu0MTHlFNZ0NTg',
+                  'https://in.pinterest.com/weddingsvibe01',
+                ],
+              },
+              {
+                '@type': 'WebSite',
+                '@id': `${baseUrl}/#website`,
+                url: `${baseUrl}/`,
+                name: 'Weddings Vibe',
+                publisher: { '@id': `${baseUrl}/#organization` },
+              },
+              {
+                '@type': 'CollectionPage',
+                '@id': `${baseUrl}/wedding-venues/goa#webpage`,
+                url: `${baseUrl}/wedding-venues/goa`,
+                name: goaSeo.title,
+                description: goaSeo.description,
+                inLanguage: 'en-IN',
+                isPartOf: { '@id': `${baseUrl}/#website` },
+                about: { '@id': `${baseUrl}/#organization` },
+                primaryImageOfPage: { '@type': 'ImageObject', url: `${baseUrl}/images/venues/goa.jpeg` },
+                breadcrumb: { '@id': `${baseUrl}/wedding-venues/goa#breadcrumb` },
+                mainEntity: { '@id': `${baseUrl}/wedding-venues/goa#venuelist` },
+              },
+              {
+                '@type': 'BreadcrumbList',
+                '@id': `${baseUrl}/wedding-venues/goa#breadcrumb`,
+                itemListElement: [
+                  { '@type': 'ListItem', position: 1, name: 'Home', item: `${baseUrl}/` },
+                  { '@type': 'ListItem', position: 2, name: 'Wedding Venues', item: `${baseUrl}/wedding-venues` },
+                  { '@type': 'ListItem', position: 3, name: 'Goa', item: `${baseUrl}/wedding-venues/goa` },
+                ],
+              },
+              {
+                '@type': 'ItemList',
+                '@id': `${baseUrl}/wedding-venues/goa#venuelist`,
+                name: 'Beach wedding venues in Goa',
+                numberOfItems: cityVenues.length,
+                itemListOrder: 'https://schema.org/ItemListUnordered',
+                itemListElement: cityVenues.map((venue, index) => ({
+                  '@type': 'ListItem',
+                  position: index + 1,
+                  name: venue.name,
+                  url: `${baseUrl}/wedding-venues/goa/${venue.slug}`,
+                })),
+              },
+              {
+                '@type': 'FAQPage',
+                '@id': `${baseUrl}/wedding-venues/goa#faq`,
+                isPartOf: { '@id': `${baseUrl}/wedding-venues/goa#webpage` },
+                mainEntity: goaFaqs.map(({ question, answer }) => ({
+                  '@type': 'Question',
+                  name: question,
+                  acceptedAnswer: { '@type': 'Answer', text: answer },
+                })),
+              },
+            ],
+          }
         : null;
 
   return (
@@ -788,6 +913,8 @@ export default async function CityVenuesPage({ params }) {
                       ? 'Uttarakhand Destination Wedding Venues'
                       : isJaisalmer
                         ? 'Jaisalmer Destination Wedding Venues'
+                        : isGoa
+                          ? 'Beach Wedding Venues in Goa'
                         : `Wedding venues in ${city.name}`}
         </h1>
         <p className="sub">
@@ -808,6 +935,8 @@ export default async function CityVenuesPage({ params }) {
             ? 'Compare destination wedding venues across Mussoorie, Rishikesh, Dehradun, Haridwar and Jim Corbett.'
             : isJaisalmer
             ? 'Compare 15 Jaisalmer venues, from heritage palaces to desert resorts, by guest capacity and setting.'
+            : isGoa
+            ? `Planning a beach wedding in Goa? Here are ${cityVenues.length} Goa wedding venues across North and South Goa, with guest capacities from 14 to 2,000. Compare them below, then send one enquiry and our team will arrange a free planning call and a shortlist.`
             : city.intro}
         </p>
 
@@ -1748,6 +1877,103 @@ export default async function CityVenuesPage({ params }) {
 
             <h2>FAQs</h2>
             {jaisalmerFaqs.map((faq) => (
+              <details className="faq-item" key={faq.question}>
+                <summary>{faq.question}</summary>
+                <p>{faq.answer}</p>
+              </details>
+            ))}
+          </article>
+        ) : isGoa ? (
+          <article className="seo-copy goa-seo">
+            <h2>North Goa or South Goa: Which Side Suits Your Wedding?</h2>
+            <p>
+              Most of the venues on this page sit in South Goa.{' '}
+              <Link href="/wedding-venues/goa/novotel-goa-dona-sylvia-resort">Novotel Goa Dona Sylvia Resort</Link> (Cavelossim),{' '}
+              <Link href="/wedding-venues/goa/caravela-beach-resort">Caravela Beach Resort</Link> (Varca),{' '}
+              <Link href="/wedding-venues/goa/kenilworth-resort-and-spa">Kenilworth Resort &amp; Spa</Link> and{' '}
+              <Link href="/wedding-venues/goa/royal-orchid-beach-resort-and-spa">Royal Orchid Beach Resort &amp; Spa</Link> (both Utorda),{' '}
+              <Link href="/wedding-venues/goa/itc-grand-goa">ITC Grand Goa</Link> (Arossim),{' '}
+              <Link href="/wedding-venues/goa/taj-exotica-resort-and-spa">Taj Exotica Resort &amp; Spa</Link> (Benaulim) and{' '}
+              <Link href="/wedding-venues/goa/alila-diwa-goa">Alila Diwa Goa</Link> (Majorda) cover a quieter stretch of coast.
+              That doesn&apos;t mean small weddings only. Caravela lists up to 2,000 guests, and
+              Novotel and Kenilworth go up to 1,500. If you want South Goa beach wedding venues
+              with room to spread out, this is where to look.
+            </p>
+            <p>
+              North Goa is the livelier side. <Link href="/wedding-venues/goa/resort-rio">Resort Rio</Link> near Baga Beach
+              (30 to 1,600 guests) and <Link href="/wedding-venues/goa/la-calypso">La Calypso</Link> on Baga Road in Calangute
+              (50 to 900) put you close to the nightlife, which suits a sangeet or cocktail night
+              that people will want to continue afterwards. <Link href="/wedding-venues/goa/grand-hyatt-goa">Grand Hyatt Goa</Link> at
+              Bambolim (30 to 600) is not a beach address, so it fits couples who care more about
+              the resort setting than sand underfoot. These North Goa wedding resorts are busier,
+              and traffic around Baga and Calangute can slow guest movement.
+            </p>
+            <p>
+              One practical point: moving a wedding party between North and South Goa can easily
+              take more than an hour each way. Pick a side and stay on it.
+            </p>
+
+            <h2>Beach Wedding Venues in Goa: What to Check Before You Book</h2>
+            <p>
+              Several addresses here are on or beside the beach, including Cavelossim, Varca,
+              Utorda, Arossim and Baga. But &quot;beachfront&quot; can mean three different things: a
+              lawn overlooking the sand, a deck at the water&apos;s edge, or a ceremony on the sand
+              itself. Ask which one your venue offers, and whether a sand ceremony needs extra
+              permission or has timing limits.
+            </p>
+            <p>
+              Goa&apos;s coast faces west, so a late-afternoon ceremony catches the light over the
+              Arabian Sea. Check the sunset time for your month and plan the vows around it. Keep a
+              covered or indoor backup ready, because wind and a sudden shower can happen outside
+              peak winter. And ask about music cut-off times early, since they decide how your
+              sangeet and reception are planned.
+            </p>
+
+            <h2>Goa Destination Wedding Packages: Read What&apos;s Inside</h2>
+            <p>
+              Many resorts offer wedding packages, but the contents differ a lot. One may cover
+              only the venue and food, another may add rooms, decor and coordination. When you
+              compare Goa destination wedding packages, go line by line: number of room nights,
+              minimum guest guarantee, whether outside decorators, caterers and photographers are
+              allowed, and what happens to the price if the guest count changes.
+            </p>
+            <p>
+              We can request like-for-like quotes from the venues on your shortlist. If you want one
+              team handling the rest, our <Link href="/services/decor">decor</Link>,{' '}
+              <Link href="/services/catering">catering</Link>,{' '}
+              <Link href="/services/photography-film">photography and film</Link> and{' '}
+              <Link href="/services/dj-music">DJ and music</Link> services can be added.
+            </p>
+
+            <h2>What a Wedding in Goa Costs</h2>
+            <p>
+              Venues on this page start from around Rs 10 lakh, and that is a starting point, not a
+              final figure. Guest count, room nights, season, decor and catering move the total. The
+              weeks around Christmas and New Year are the most expensive and the hardest to book.
+              If your budget is tighter, tell us. Different dates or a smaller guest list can open
+              up more options.
+            </p>
+
+            <h2>When to Plan a Goa Wedding</h2>
+            <p>
+              November to February is the most comfortable stretch and also the busiest. From March
+              it turns hot and humid, and the monsoon between June and September brings heavy rain
+              that makes beach events impractical. Goa has two airports, Dabolim in the south and
+              Mopa in the north, so check which one is closer to your venue and book guest flights
+              early for peak dates.
+            </p>
+
+            <h2>Not Sure Where to Start?</h2>
+            <p>
+              Tell us your dates, guest count and budget in one enquiry. We will suggest the venues
+              that fit, arrange visits and compare them with you.
+            </p>
+            <p>
+              <Link className="btn btn-outline" href="/contact">Plan my wedding</Link>
+            </p>
+
+            <h2>FAQs</h2>
+            {goaFaqs.map((faq) => (
               <details className="faq-item" key={faq.question}>
                 <summary>{faq.question}</summary>
                 <p>{faq.answer}</p>
