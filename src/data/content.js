@@ -67,10 +67,10 @@ export const posts = blogTitles.map((title, index) => ({
 }));
 
 export const testimonials = [
-  { name: 'Aarav & Meera Sharma', quote: 'From our first call to the last dance, Weddingsvibe made planning feel easy. They understood exactly what we wanted for our engagement and handled the details so we could enjoy the day. Everything came together just the way we imagined, and the rose-petal shower as we walked beneath the flower-adorned entrance arch gave us goosebumps' },
-  { name: 'Rohan & Aditi Malhotra',quote: 'What we loved most was how responsive and patient the team was. Every question got a clear answer, and when we changed the stage arrangement and seating layout at the last minute, they sorted it without any stress. Our families were impressed too.' },
-  { name: 'Kabir & Nisha Kapoor', quote: 'The setup at our outdoor garden venue in Jaipur looked even better than wedding pictured. The floral stage backdrop with cascading white roses and warm golden lighting was beautiful, and our guests kept asking who did it. We will be looking at the photos and videos for years.' },
-  { name: 'Vivaan & Priya Singh', quote: 'We had a budget in mind, and the team worked within it without cutting corners on the things that mattered to us. Our 180-guest wedding ran smoothly from morning to night. If you\'re planning a wedding in Jaipur, we\'d happily recommend them to friends and family.' },
+  { name: 'Aarav & Meera Sharma', quote: 'From our first call to the last dance, Weddingsvibe made planning feel easy. They understood exactly what we wanted for our engagement and handled the details so we could enjoy the day. Everything came together just the way we imagined, and the rose-petal shower as we walked beneath the flower-adorned entrance arch gave us goosebumps',image:'/images/testimonials/wedd1.png' },
+  { name: 'Rohan & Aditi Malhotra',quote: 'What we loved most was how responsive and patient the team was. Every question got a clear answer, and when we changed the stage arrangement and seating layout at the last minute, they sorted it without any stress. Our families were impressed too.',image:'/images/testimonials/wedd2.png' },
+  { name: 'Kabir & Nisha Kapoor', quote: 'The setup at our outdoor garden venue in Jaipur looked even better than wedding pictured. The floral stage backdrop with cascading white roses and warm golden lighting was beautiful, and our guests kept asking who did it. We will be looking at the photos and videos for years.',image:'/images/testimonials/wedd3.png' },
+  { name: 'Vivaan & Priya Singh', quote: 'We had a budget in mind, and the team worked within it without cutting corners on the things that mattered to us. Our 180-guest wedding ran smoothly from morning to night. If you\'re planning a wedding in Jaipur, we\'d happily recommend them to friends and family.',image:'/images/testimonials/wedd4.png' },
 ];
 
 export const faqs = [
