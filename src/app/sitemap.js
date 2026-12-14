@@ -3,7 +3,7 @@ import { posts, services, weddings } from '@/data/content';
 
 export default function sitemap() {
   const baseUrl = 'https://weddingsvibe.com';
-  const fixedPages = ['', 'venues', 'services', 'real-weddings', 'blog', 'about', 'contact', 'list-your-venue', 'privacy-policy', 'terms'];
+  const fixedPages = ['', 'wedding-venues', 'services', 'real-weddings', 'blog', 'about', 'contact', 'list-your-venue', 'privacy-policy', 'terms'];
 
   return [
     ...fixedPages.map((path) => ({ url: `${baseUrl}/${path}`, lastModified: new Date() })),

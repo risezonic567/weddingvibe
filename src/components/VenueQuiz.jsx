@@ -10,7 +10,7 @@ const STEPS = [
 const LISTED = ["Delhi NCR", "Jaipur", "Udaipur", "Goa", "Jim Corbett"];
 const WHATSAPP = "91XXXXXXXXXX"; // apna number daalo (country code ke saath, + ke bina)
 
-export default function VenueQuiz({ source = "quiz", defaultCity }) {
+export default function VenueQuiz({ source = "quiz", defaultCity, heading, description }) {
   const [open, setOpen] = useState(false);
   const [step, setStep] = useState(0);
   const [answers, setAnswers] = useState(() => defaultCity ? { city: defaultCity } : {});
@@ -75,9 +75,11 @@ export default function VenueQuiz({ source = "quiz", defaultCity }) {
       <section className="mx-auto my-10 max-w-5xl px-4">
         <div className="flex flex-col items-center gap-4 rounded-2xl bg-[#0C2E16] px-6 py-10 text-center md:flex-row md:justify-between md:text-left">
           <div>
-            <h3 className="text-2xl font-semibold text-white">Find the perfect venue for your budget</h3>
+            <h3 className="text-2xl font-semibold text-white">
+              {heading || "Find the perfect venue for your budget"}
+            </h3>
             <p className="mt-1 text-sm text-white/70">
-              Not finding what you need? Answer 4 quick questions and we will suggest the best options.
+              {description || "Not finding what you need? Answer 4 quick questions and we will suggest the best options."}
             </p>
           </div>
           <button

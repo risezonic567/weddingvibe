@@ -5,6 +5,7 @@ import VenueInfiniteGrid from '@/components/VenueInfiniteGrid';
 import VenueEnquiryForm from '@/components/VenueEnquiryForm';
 import VenueGallery from '@/components/VenueGallery';
 import VenueQuiz from '@/components/VenueQuiz';
+import { venueSeoByRoute } from '@data/venueSeo';
 
 const baseUrl = 'https://weddingsvibe.com';
 
@@ -19,18 +20,20 @@ export async function generateMetadata({ params }) {
   const venue = getVenue(citySlug, venueSlug);
   if (!venue) return {};
 
+  const seo = venueSeoByRoute[`${citySlug}/${venueSlug}`];
   const city = getCityBySlug(citySlug);
   const cityName = city?.name || citySlug;
-  const title = venue.meta?.title || `${venue.name} - 5 Star Wedding Venue in ${cityName}`;
-  const description = venue.meta?.description || `Explore ${venue.name}, a 5-star wedding venue in ${cityName}. Enquire with Weddings Vibe for details and availability.`;
+  const title = seo?.title || venue.meta?.title || `${venue.name} - 5 Star Wedding Venue in ${cityName}`;
+  const description = seo?.description || venue.meta?.description || `Explore ${venue.name}, a 5-star wedding venue in ${cityName}. Enquire with Weddings Vibe for details and availability.`;
   const image = venue.images[0];
   const url = `${baseUrl}/wedding-venues/${citySlug}/${venueSlug}`;
+  const canonical = seo?.canonical || url;
 
   return {
-    title,
+    title: seo ? { absolute: title } : title,
     description,
-    alternates: { canonical: url },
-    openGraph: { title, description, url, images: image ? [image] : [] },
+    alternates: { canonical },
+    openGraph: { title, description, url: canonical, images: image ? [image] : [] },
   };
 }
 
@@ -46,15 +49,15 @@ export default async function VenueDetailsPage({ params }) {
     <section className="sec">
       <div className="wrap">
         <p className="crumb">
-          <Link href="/">Home</Link> / <Link href="/venues">Venues</Link> / <Link href={`/venues/${city.slug}`}>{city.name}</Link> / {venue.name}
+          <Link href="/">Home</Link> / <Link href="/wedding-venues">Wedding Venues</Link> / <Link href={`/wedding-venues/${city.slug}`}>{city.name}</Link> / {venue.name}
         </p>
-        <p><Link className="btn btn-outline" href={`/venues/${city.slug}`}>← Back to {city.name}</Link></p>
+        <p><Link className="btn btn-outline" href={`/wedding-venues/${city.slug}`}>← Back to {city.name}</Link></p>
         <VenueGallery images={venue.images} venueName={venue.name} />
 
         <div className="detail-layout">
           <article>
             <p className="eyebrow">{venue.location}</p>
-            <h1 className="h2">{venue.name}</h1>
+            <h1 className="h2">{venueSeoByRoute[`${citySlug}/${venueSlug}`]?.h1 || venue.name}</h1>
             <Link className="btn" href="#venue-quiz">Get a quote</Link>
             <p>{venue.capacity}</p>
             <h2>Available spaces</h2>

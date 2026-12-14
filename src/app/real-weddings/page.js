@@ -5,8 +5,9 @@ import { VenueCardImage } from '@/components/Site';
 const venueListings = cities.flatMap((city) => getVenuesByCity(city.slug).slice(0, 3));
 
 export const metadata = {
-  title: 'Wedding venues | Weddings Vibe',
-  description: 'Explore wedding venues from the Weddings Vibe venue collection, with locations, guest capacity and starting prices.',
+  title: { absolute: 'Real Weddings: Couple Stories & Photos | Weddings Vibe' },
+  description: 'Read real wedding stories and see photos from couples who planned with Weddings Vibe. Get ideas for your venue, decor and celebration, then start planning.',
+  alternates: { canonical: 'https://weddingsvibe.com/real-weddings' },
 };
 
 export default function RealWeddings() {

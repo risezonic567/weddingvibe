@@ -14,6 +14,15 @@ const serviceImages = {
 
 };
 
+const homeServiceCopy = {
+  decor: 'Stage, mandap, entrance and tables, styled to suit your venue and your colours. We show you the plan before anything is ordered.',
+  'photography-film': 'Candid photos, a wedding film, and pre-wedding shoots if you’d like them. We plan decor and photography together, so your mandap looks good on camera too.',
+  'bridal-makeup': 'A trial before the wedding, so nothing surprises you on the day. Touch-ups between functions can be arranged too.',
+  catering: 'Tell us the menu you have in mind and how many guests are coming. We can arrange a tasting and live counters if you want them.',
+  'mehendi-artists': 'One artist for the bride and a few more for guests. Choose traditional patterns or something lighter.',
+  'dj-music': 'A DJ for the baraat and dance floor, a dhol, or a live band. We can also find a choreographer for your sangeet.',
+};
+
 export default function ServicesScroll() {
   const wrapRef = useRef(null);
   const stageRef = useRef(null);
@@ -69,7 +78,7 @@ export default function ServicesScroll() {
       <div className="wrap">
         <div className="svs-head">
           <h2>Everything for your wedding</h2>
-          <p>Book the venue, then build the rest around it. Scroll to explore.</p>
+          <p>Book the venue, then build the rest around it. Pick what you need and skip what you don’t.</p>
         </div>
 
         <div
@@ -103,7 +112,7 @@ export default function ServicesScroll() {
                 <div className="svs-text">
                   <span className="svs-num">{String(i + 1).padStart(2, '0')}</span>
                   <h3>{s.name}</h3>
-                  <p>{s.short || s.description}</p>
+                  <p>{homeServiceCopy[s.slug] || s.short || s.description}</p>
                   <Link
                     href={`/services/${s.slug}`}
                     className="svs-link"

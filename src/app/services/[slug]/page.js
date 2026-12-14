@@ -2,6 +2,33 @@ import { notFound } from 'next/navigation';
 import { services } from '@/data/content';
 import ServicesCatalog from '@/components/ServicesCatalog';
 
+const serviceSeo = {
+  decor: {
+    title: 'Wedding Decor Services | Mandap & Stage | Weddings Vibe',
+    description: 'Explore wedding decor services for mandap, stage, entry and table styling. Share your theme and city with Weddings Vibe and get a free planning call today.',
+  },
+  'photography-film': {
+    title: 'Wedding Photography & Film Services | Weddings Vibe',
+    description: 'Find wedding photographers and filmmakers for candid photos, cinematic films and pre-wedding shoots. Send one enquiry and get a free planning call today.',
+  },
+  'bridal-makeup': {
+    title: 'Bridal Makeup Artists for Weddings | Weddings Vibe',
+    description: 'Book bridal makeup with trial session, bridal look and on-day touch-ups. Share your date and city with Weddings Vibe and get a free planning call today.',
+  },
+  catering: {
+    title: 'Wedding Catering Services and Menus | Weddings Vibe',
+    description: 'Explore wedding catering with menus, live counters and tasting before you book. Send one enquiry to Weddings Vibe for a free planning call and shortlist.',
+  },
+  'mehendi-artists': {
+    title: 'Bridal Mehendi Artists for Weddings | Weddings Vibe',
+    description: 'Book mehendi artists for bridal and guest mehendi in traditional and modern designs. Share your date and city with Weddings Vibe for a free planning call.',
+  },
+  'dj-music': {
+    title: 'Wedding DJ, Dhol & Live Music Services | Weddings Vibe',
+    description: 'Book a wedding DJ, dhol, live band and sangeet choreography. Send one enquiry to Weddings Vibe and get a free planning call and a shortlist for your event.',
+  },
+};
+
 export function generateStaticParams() {
   return services.map((service) => ({ slug: service.slug }));
 }
@@ -10,7 +37,12 @@ export async function generateMetadata({ params }) {
   const { slug } = await params;
   const service = services.find((item) => item.slug === slug);
   if (!service) return { title: 'Wedding services' };
-  return { title: `${service.name} services`, description: service.description };
+  const seo = serviceSeo[slug];
+  return {
+    title: seo ? { absolute: seo.title } : `${service.name} services`,
+    description: seo?.description || service.description,
+    alternates: { canonical: `https://weddingsvibe.com/services/${slug}` },
+  };
 }
 
 export default async function ServiceCategoryPage({ params }) {

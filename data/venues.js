@@ -15,7 +15,7 @@ export const cities = [
     // Write two or three welcoming sentences about weddings in this city.
     intro: 'Celebrate by the lakes and palaces of Jim Corbett. Find a setting for your wedding and tell our planning team what you have in mind.',
     // Add a public image path or image URL that represents this city.
-    image: 'https://images.unsplash.com/photo-1780127324047-13687fb584d2?auto=format&fit=crop&w=1800&q=85',
+    image: '/images/venues/Jim corbett.jpeg',
     // Add common city questions and short, helpful answers.
     faqs: [
       {
@@ -48,7 +48,7 @@ export const cities = [
     // Write two or three welcoming sentences about weddings in this city.
     intro: 'Celebrate by the lakes and palaces of Udaipur. Find a setting for your wedding and tell our planning team what you have in mind.',
     // Add a public image path or image URL that represents this city.
-    image: 'https://images.unsplash.com/photo-1695956353120-54ce5e91632b?auto=format&fit=crop&w=1800&q=85',
+    image: '/images/venues/udaipur.jpeg',
     // Add common city questions and short, helpful answers.
     faqs: [
       {
@@ -81,7 +81,7 @@ export const cities = [
     // Write two or three welcoming sentences about weddings in this city.
     intro: 'Celebrate by the lakes and palaces of Udaipur. Find a setting for your wedding and tell our planning team what you have in mind.',
     // Add a public image path or image URL that represents this city.
-    image: 'https://images.unsplash.com/photo-1705861143528-beeb8df36bbc?auto=format&fit=crop&w=1800&q=85',
+    image: '/images/venues/delhi ncr.jpeg',
     // Add common city questions and short, helpful answers.
     faqs: [
       {
@@ -114,7 +114,7 @@ export const cities = [
     // Write two or three welcoming sentences about weddings in this city.
     intro: 'Celebrate by the lakes and palaces of Udaipur. Find a setting for your wedding and tell our planning team what you have in mind.',
     // Add a public image path or image URL that represents this city.
-    image: 'https://images.unsplash.com/photo-1793765321137-975858f3daed?auto=format&fit=crop&w=1800&q=85',
+    image: '/images/venues/rishikesh.jpeg',
     // Add common city questions and short, helpful answers.
     faqs: [
       {
@@ -146,9 +146,9 @@ export const cities = [
     // Write the city name as people normally spell it.
     name: 'Jaipur',
     // Write two or three welcoming sentences about weddings in this city.
-    intro: 'Celebrate by the lakes and palaces of Udaipur. Find a setting for your wedding and tell our planning team what you have in mind.',
+    intro: 'Celebrate by the lakes and palaces of Jaipur. Find a setting for your wedding and tell our planning team what you have in mind.',
     // Add a public image path or image URL that represents this city.
-    image: 'https://images.unsplash.com/photo-1524230507669-5ff97982bb5e?auto=format&fit=crop&w=1800&q=85',
+    image: '/images/venues/jaipur.jpeg',
     // Add common city questions and short, helpful answers.
     faqs: [
       {
@@ -182,7 +182,7 @@ export const cities = [
     // Write two or three welcoming sentences about weddings in this city.
     intro: 'Celebrate by the lakes and palaces of Udaipur. Find a setting for your wedding and tell our planning team what you have in mind.',
     // Add a public image path or image URL that represents this city.
-    image: 'https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?auto=format&fit=crop&w=1800&q=85',
+    image: '/images/venues/uttarakhand.jpeg',
     // Add common city questions and short, helpful answers.
     faqs: [
       {
@@ -215,7 +215,7 @@ export const cities = [
     // Write two or three welcoming sentences about weddings in this city.
     intro: 'Celebrate by the lakes and palaces of Udaipur. Find a setting for your wedding and tell our planning team what you have in mind.',
     // Add a public image path or image URL that represents this city.
-    image: 'https://images.unsplash.com/photo-1777816267139-f26e43bedaf7?auto=format&fit=crop&w=1800&q=85',
+    image: '/images/venues/jaisalmer.jpeg',
     // Add common city questions and short, helpful answers.
     faqs: [
       {
@@ -249,7 +249,7 @@ export const cities = [
     // Write two or three welcoming sentences about weddings in this city.
     intro: 'Celebrate by the lakes and palaces of Udaipur. Find a setting for your wedding and tell our planning team what you have in mind.',
     // Add a public image path or image URL that represents this city.
-    image: 'https://images.unsplash.com/photo-1582972236019-ea4af5ffe587?auto=format&fit=crop&w=1800&q=85',
+    image: '/images/venues/goa.jpeg',
     // Add common city questions and short, helpful answers.
     faqs: [
       {
@@ -1304,7 +1304,7 @@ export const venues = [
   name: 'Anantara Jewel Bagh Jaipur',
   location: 'Tonk Road, Sitapura, Jaipur',
   capacity: '30 - 1200 guests',
-  startingPrice: 0,
+  startingPrice: 10,
   startingPriceGuests: 1000,
   priceIncludes: [
     'Many lawns, courtyards and indoor halls',
@@ -1820,58 +1820,58 @@ export const venues = [
       description: 'Celebrate your wedding festivities for 50 to 400 guests at DLS Park Grace in Haridwar City, combining modern amenities with traditional hospitality.',
     },
   },
-  {
-    slug: 'the-divine-river-resort-by-dls-hotels',
-    citySlug: 'uttarakhand',
-    name: 'The Divine River Resort by DLS Hotels',
-    location: 'Rishikesh, Dehradun, Uttarakhand',
-    capacity: '100 - 600 guests',
-    startingPrice: 10,
-    startingPriceGuests: 100,
-    priceIncludes: [
-      'Expansive riverside wedding and reception venues',
-      'Scenic resort accommodation in Rishikesh',
-      'Full-service banquet and hospitality team',
-    ],
-    spaces: [
-      'Riverside Resort Venue (up to 600 guests)',
-    ],
-    images: [
-      '/images/uttarakhand/Thedivenriver/-i3a0328_15_470296-178152180612077.webp',
-      '/images/uttarakhand/Thedivenriver/-i3a1923_15_470296-178152195321586.jpeg',
-      '/images/uttarakhand/Thedivenriver/-i3a3742_15_470296-178152202469982.webp',
-      '/images/uttarakhand/Thedivenriver/-i3a9349_15_470296-178152208432935.webp',
-      '/images/uttarakhand/Thedivenriver/-i3a9365_15_470296-178152210678903.webp',
-      '/images/uttarakhand/Thedivenriver/img-5653_15_470296-178152218512236.jpeg',
-    ],
-    meta: {
-      title: 'The Divine River Resort by DLS Hotels Rishikesh Wedding | Weddings Vibe',
-      description: 'Host a serene riverside wedding for 100 to 600 guests at The Divine River Resort by DLS Hotels in Rishikesh, designed for grand destination celebrations.',
-    },
-  },
+//   {
+//     slug: 'the-divine-river-resort-by-dls-hotels',
+//     citySlug: 'uttarakhand',
+//     name: 'The Divine River Resort by DLS Hotels',
+//     location: 'Rishikesh, Dehradun, Uttarakhand',
+//     capacity: '100 - 600 guests',
+//     startingPrice: 10,
+//     startingPriceGuests: 100,
+//     priceIncludes: [
+//       'Expansive riverside wedding and reception venues',
+//       'Scenic resort accommodation in Rishikesh',
+//       'Full-service banquet and hospitality team',
+//     ],
+//     spaces: [
+//       'Riverside Resort Venue (up to 600 guests)',
+//     ],
+//     images: [
+//       '/images/uttarakhand/Thedivenriver/-i3a0328_15_470296-178152180612077.webp',
+//       '/images/uttarakhand/Thedivenriver/-i3a1923_15_470296-178152195321586.jpeg',
+//       '/images/uttarakhand/Thedivenriver/-i3a3742_15_470296-178152202469982.webp',
+//       '/images/uttarakhand/Thedivenriver/-i3a9349_15_470296-178152208432935.webp',
+//       '/images/uttarakhand/Thedivenriver/-i3a9365_15_470296-178152210678903.webp',
+//       '/images/uttarakhand/Thedivenriver/img-5653_15_470296-178152218512236.jpeg',
+//     ],
+//     meta: {
+//       title: 'The Divine River Resort by DLS Hotels Rishikesh Wedding | Weddings Vibe',
+//       description: 'Host a serene riverside wedding for 100 to 600 guests at The Divine River Resort by DLS Hotels in Rishikesh, designed for grand destination celebrations.',
+//     },
+//   },
 
-  {
-  slug: 'forest-vines-by-dls-hotels',
-  citySlug: 'jim-corbett',
-  name: 'Forest Vines by DLS Hotels',
-  location: 'Jim Corbett, Nainital, Uttarakhand',
-  capacity: '100 - 1000 guests',
-  startingPrice: 10,
-  startingPriceGuests: 100,
-  priceIncludes: [
-    'Expansive resort event spaces for 100 to 1000 guests',
-    'Scenic forest-edge hospitality in Jim Corbett, Nainital',
-    'In-house wedding catering and celebration packages',
-  ],
-  spaces: [
-    'Main Resort Venue (up to 1000 guests)',
-  ],
-  images: [],
-  meta: {
-    title: 'Forest Vines by DLS Hotels Jim Corbett Wedding Venue | Weddings Vibe',
-    description: 'Plan a nature-inspired destination wedding for 100 to 1000 guests at Forest Vines by DLS Hotels in Jim Corbett, Nainital, with customizable catering packages.',
-  },
-},
+//   {
+//   slug: 'forest-vines-by-dls-hotels',
+//   citySlug: 'jim-corbett',
+//   name: 'Forest Vines by DLS Hotels',
+//   location: 'Jim Corbett, Nainital, Uttarakhand',
+//   capacity: '100 - 1000 guests',
+//   startingPrice: 10,
+//   startingPriceGuests: 100,
+//   priceIncludes: [
+//     'Expansive resort event spaces for 100 to 1000 guests',
+//     'Scenic forest-edge hospitality in Jim Corbett, Nainital',
+//     'In-house wedding catering and celebration packages',
+//   ],
+//   spaces: [
+//     'Main Resort Venue (up to 1000 guests)',
+//   ],
+//   images: [],
+//   meta: {
+//     title: 'Forest Vines by DLS Hotels Jim Corbett Wedding Venue | Weddings Vibe',
+//     description: 'Plan a nature-inspired destination wedding for 100 to 1000 guests at Forest Vines by DLS Hotels in Jim Corbett, Nainital, with customizable catering packages.',
+//   },
+// },
 
   /////////// jiaisalmer venues //////////////////////////////////
 
