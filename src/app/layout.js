@@ -7,7 +7,7 @@ import { Shell } from '@/components/Site';
 import { site } from '@/data/site';
 
 const playfair = DM_Serif_Display({
-  variable: '--font-playfair', // naam wahi rakha, taaki CSS na badalna pade
+  variable: '--font-playfair', 
   subsets: ['latin'],
   weight: '400',
   style: ['normal', 'italic'],
