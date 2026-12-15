@@ -1654,6 +1654,192 @@ textarea:focus-visible {
   padding-top: 20px
 }
 
+.decor-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px
+}
+
+.decor-hero-actions .btn {
+  margin: 0
+}
+
+.decor-hero-actions .btn + .btn {
+  background: transparent;
+  border: 1px solid #DCE8E2
+}
+
+.decor-ideas-section h2,
+.decor-destination-section h2,
+.decor-functions-section h2,
+.decor-process-section h2 {
+  margin-top: 36px
+}
+
+.decor-ideas-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px
+}
+
+.decor-idea-card .ph {
+  height: 118px;
+  border-radius: 0
+}
+
+.decor-idea-card .cardbody {
+  padding: 14px
+}
+
+.decor-idea-card h3 {
+  margin: 0 0 6px
+}
+
+.decor-idea-card p {
+  margin: 0;
+  color: #52615F;
+  font-size: 14px;
+  line-height: 1.5
+}
+
+.decor-idea-cta {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 8px;
+  min-height: 100%;
+  padding: 20px;
+  border-radius: 16px;
+  background: #0F3D3E;
+  color: #FBF7F2
+}
+
+.decor-pick-tip {
+  max-width: 900px;
+  margin: 22px 0 0;
+  color: #52615F;
+  line-height: 1.65
+}
+
+.decor-cost-section {
+  background: #DCE8E2
+}
+
+.decor-cost-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px
+}
+
+.decor-cost-card {
+  padding: 24px
+}
+
+.decor-cost-card h2 {
+  margin: 0 0 10px;
+  font-size: 22px
+}
+
+.decor-cost-card p,
+.decor-cost-card li {
+  color: #52615F;
+  line-height: 1.6
+}
+
+.decor-cost-card ul {
+  margin: 12px 0;
+  padding-left: 20px
+}
+
+.decor-cost-card li {
+  margin-bottom: 8px
+}
+
+.decor-city-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 18px 0
+}
+
+.decor-destination-notes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 24px;
+  margin-top: 18px;
+  padding-left: 20px;
+  color: #52615F;
+  line-height: 1.6
+}
+
+.decor-destination-notes li {
+  padding-left: 2px
+}
+
+.decor-functions-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 14px
+}
+
+.decor-functions-grid .card {
+  padding: 18px
+}
+
+.decor-functions-grid h3 {
+  margin: 0 0 8px
+}
+
+.decor-functions-grid p {
+  margin: 0;
+  color: #52615F;
+  line-height: 1.5
+}
+
+.decor-process-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+  margin: 0;
+  padding: 0;
+  list-style: none
+}
+
+.decor-process-grid .card {
+  padding: 18px
+}
+
+.decor-process-grid span {
+  color: #C2452D;
+  font-weight: 700
+}
+
+.decor-process-grid p {
+  margin: 8px 0 0;
+  line-height: 1.5
+}
+
+@media(max-width:900px) {
+  .decor-ideas-grid,
+  .decor-process-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr))
+  }
+
+  .decor-functions-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr))
+  }
+}
+
+@media(max-width:600px) {
+  .decor-ideas-grid,
+  .decor-cost-grid,
+  .decor-functions-grid,
+  .decor-process-grid,
+  .decor-destination-notes {
+    grid-template-columns: 1fr
+  }
+}
+
 @media(max-width:900px) {
   .nav {
     gap: 15px

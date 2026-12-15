@@ -1,11 +1,12 @@
 import { notFound } from 'next/navigation';
 import { services } from '@/data/content';
 import ServicesCatalog from '@/components/ServicesCatalog';
+import DecorServicePage from '@/components/DecorServicePage';
 
 const serviceSeo = {
   decor: {
-    title: 'Wedding Decor Services | Mandap & Stage | Weddings Vibe',
-    description: 'Explore wedding decor services for mandap, stage, entry and table styling. Share your theme and city with Weddings Vibe and get a free planning call today.',
+    title: 'Wedding Mandap Decoration Ideas & Decor in India | Weddings Vibe',
+    description: 'Explore wedding mandap decoration ideas, floral decor and stage design across India. Weddings Vibe plans decor around your venue and quotes in writing.',
   },
   'photography-film': {
     title: 'Wedding Photography & Film Services | Weddings Vibe',
@@ -48,5 +49,6 @@ export async function generateMetadata({ params }) {
 export default async function ServiceCategoryPage({ params }) {
   const { slug } = await params;
   if (!services.some((service) => service.slug === slug)) notFound();
+  if (slug === 'decor') return <DecorServicePage />;
   return <ServicesCatalog activeSlug={slug} />;
 }
