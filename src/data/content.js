@@ -1,39 +1,5 @@
 import { weddingImages } from './wedding-images';
-
-// Keep service, story, blog, testimonial, and general FAQ content here.
-const serviceInfo = [
-  ['Decor', 'Stage, mandap, entry and table styling to match your theme.', 35000, weddingImages.decor, 'Thoughtful mandap, stage and tablescape styling.'],
-  ['Photography & film', 'Candid photos, cinematic films and pre-wedding shoots.', 45000, weddingImages.couple, 'Candid photography and films that hold every moment.'],
-  ['Bridal makeup', 'Trial session, bridal look and touch-ups on the day.', 18000, weddingImages.makeup, 'Bridal looks, trials and on-day touch-ups.'],
-  ['Catering', 'Menus, live counters and tasting before you book.', 950, weddingImages.buffet, 'Menus and live counters your guests will remember.'],
-  ['Mehendi artists', 'Bridal and guest mehendi, traditional and modern designs.', 12000, weddingImages.mehendi, 'Beautiful bridal and guest mehendi designs.'],
-  ['DJ & music', 'DJ, dhol, live band and sangeet choreography.', 22000, weddingImages.music, 'DJs, dhol and live music for every celebration.'],
-];
-
-export const services = serviceInfo.map(([name, description, from, image, shortDescription], index) => ({
-  name,
-  slug: ['decor', 'photography-film', 'bridal-makeup', 'catering', 'mehendi-artists', 'dj-music'][index],
-  description,
-  shortDescription,
-  from,
-  image,
-  packages: ['Essential', 'Signature', 'Luxe'].map((tier, tierIndex) => ({
-    name: tier,
-    price: from * (tierIndex + 1),
-    inclusions: [
-      ['Planning consultation', 'Core service coverage', 'Dedicated coordinator', 'Setup and teardown'][tierIndex % 4],
-      ['Personalised design or schedule', 'Professional team', 'Edited delivery'][tierIndex % 3],
-      ['Premium materials and upgrades', 'Priority support', 'On-day coordination'][tierIndex % 3],
-    ],
-  })),
-  faqs: [
-    ['Can I book this service without a venue?', 'Absolutely. Our team can help with a standalone service or coordinate it with your venue booking.'],
-    ['Can I customise a package?', 'Yes. Share your plans and we will tailor the inclusions and quote.'],
-    ['How early should I book?', 'Six to twelve months is ideal for popular dates; ask us about your date.'],
-    ['Which cities do you cover?', 'We help couples in the cities listed on our wedding venue pages. Send us your city and we will confirm.'],
-    ['Is a consultation included?', 'Yes, your first consultation and estimate are complimentary.'],
-  ],
-}));
+export { services } from './services';
 
 // These sample stories are for the real weddings section, not venue listings.
 export const weddings = [
