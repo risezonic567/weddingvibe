@@ -70,7 +70,7 @@ function Block({ block, service }) {
   );
 
   if (block.arches) return (
-    <div className={`my-6 grid grid-cols-2 gap-[14px] ${block.arches.length === 5 ? 'md:grid-cols-5' : 'md:grid-cols-4'}`}>
+    <div className={`my-6 grid grid-cols-2 gap-[14px] ${block.cols === 3 ? 'md:grid-cols-3' : block.arches.length === 5 ? 'md:grid-cols-5' : 'md:grid-cols-4'}`}>
       {block.arches.map(([label, desc, image]) => (
         <figure className="m-0 text-center" key={label}>
           <Arch label={label} image={image} />
@@ -84,7 +84,7 @@ function Block({ block, service }) {
   );
 
   if (block.packages) return (
-    <Block service={service} block={{ cards: service.packages.map((p, i) => [`${p.name} · From ${rupee(p.price)}`, block.packages[i]]) }} />
+    <Block service={service} block={{ cards: service.packages.map((p, i) => [`${p.name} · ${p.price ? `From ${rupee(p.price)}` : 'Custom quote'}`, block.packages[i]]) }} />
   );
 
   if (block.table) return (
@@ -161,7 +161,7 @@ export default function ServiceDetailPage({ service }) {
         <div className={shell}>
           <Heading title={cta.title} light />
           <p className="mb-6">{cta.copy}</p>
-          <Link href="/contact" className={`${button} ${cta.maroon ? 'bg-[#8f2a47] !text-white' : 'bg-[#edc968] !text-[#531326]'}`}>Ask about {name.toLowerCase().replace('dj', 'DJ')}</Link>
+          <Link href="/contact" className={`${button} ${cta.maroon ? 'bg-[#8f2a47] !text-white' : 'bg-[#edc968] !text-[#531326]'}`}>{cta.button ?? `Ask about ${name.toLowerCase().replace('dj', 'DJ')}`}</Link>
           {cta.phone && <p className="mt-4">Call <a className="underline" href={`tel:${site.phoneLink}`}>{site.phone}</a></p>}
         </div>
       </section>
