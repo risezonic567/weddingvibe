@@ -45,12 +45,12 @@ Object.assign(serviceDetails, {
         'Then check the clock. A morning muhurat gets its colour from daylight, so fabric and fresh flowers do the work. After dark, the same mandap needs warm light from the front and sides, or faces fall into shadow.',
       ]),
       sec('Mandap styles couples ask us for', [{ cols: 3, arches: [
-        ['Fresh floral', 'Marigold, rose, tuberose and jasmine in layers. Warm in photos and lovely for traditional day ceremonies.'],
-        ['Palace-inspired', 'Carved pillars, deep drapes and brass accents. At home in the heritage venues of Udaipur and Jaipur.'],
-        ['Pastel and minimal', 'Ivory, blush and sage with clean lines. Good for intimate morning weddings.'],
-        ['Garden and greenery', 'Foliage, hanging greens and lanterns for lawns around Jim Corbett and Uttarakhand.'],
-        ['Beachfront', 'Light fabric, a firmly anchored frame and hardy flowers that can take a Goa breeze.'],
-        ['Chandelier and temple style', 'Crystal for indoor evenings, or carved frames for families who want a ritual-led look.'],
+        ['Fresh floral', 'Marigold, rose, tuberose and jasmine in layers. Warm in photos and lovely for traditional day ceremonies.', weddingImages.floral],
+        ['Palace-inspired', 'Carved pillars, deep drapes and brass accents. At home in the heritage venues of Udaipur and Jaipur.',weddingImages.Palaceinspired],
+        ['Pastel and minimal', 'Ivory, blush and sage with clean lines. Good for intimate morning weddings.',weddingImages.Pastelandminimalphoto],
+        ['Garden and greenery', 'Foliage, hanging greens and lanterns for lawns around Jim Corbett and Uttarakhand.',weddingImages.Gardenandgreeneryphoto],
+        ['Beachfront', 'Light fabric, a firmly anchored frame and hardy flowers that can take a Goa breeze.',weddingImages.Beachfrontphoto],
+        ['Chandelier and temple style', 'Crystal for indoor evenings, or carved frames for families who want a ritual-led look.',weddingImages.Chandelierandtemplestylephoto],
       ] }], tint),
       sec('Small details that make a mandap work', [{ list: [
         '**Room for the rituals.** Count the couple, pandit and both sets of parents, with space to walk around the fire.',
@@ -98,7 +98,7 @@ Object.assign(serviceDetails, {
 
   'photography-film': detail('photography-film', {
     seo: { title: 'Candid Wedding Photographer for Destination Weddings | Weddings Vibe', description: 'Book a candid wedding photographer for your destination wedding in India. Films, pre-wedding shoots and written quotes, all planned by Weddings Vibe.' },
-    hero: { eyebrow: 'Yaadein', title: 'Candid Wedding Photography and Films for Destination Weddings', photoLabel: 'Couple', price: 'From ₹45,000', image: '/images/wedding/Photography%20%26%20film.jpg.jpeg', copy: 'Your mother fixing your dupatta. Your father pretending he is not crying. Weddings Vibe helps you book a team that catches these, with a written quote before you commit.' },
+    hero: { eyebrow: 'Yaadein', title: 'Candid Wedding Photography and Films for Destination Weddings', photoLabel: 'Couple', price: 'From ₹45,000', image: weddingImages.photography, copy: 'Your mother fixing your dupatta. Your father pretending he is not crying. Weddings Vibe helps you book a team that catches these, with a written quote before you commit.' },
     packages: [{ name: 'Essential', price: 45000 }, { name: 'Signature' }, { name: 'Luxe' }],
     sections: [
       sec('A candid wedding photographer for your destination wedding', [
@@ -107,7 +107,7 @@ Object.assign(serviceDetails, {
         'Then give your team a short list: grandparents, the gift from your late aunt, the friend flying in from abroad. A photographer cannot guess who matters most.',
       ]),
       sec('Wedding cinematography packages India: what to compare', [
-        { arches: [['Highlight film', 'The short edit you will replay. Ask its length.'], ['Teaser', 'A quick clip to share. Ask when it arrives.'], ['Ceremony film', 'Pheras and rituals in full. Ask how many cameras.'], ['Drone shots', 'Check venue rules and the Digital Sky airspace map.']] },
+        { arches: [['Highlight film', 'The short edit you will replay. Ask its length.',weddingImages.highlightedfilm], ['Teaser', 'A quick clip to share. Ask when it arrives.',weddingImages.teaser], ['Ceremony film', 'Pheras and rituals in full. Ask how many cameras.',weddingImages.ceremonyfilm], ['Drone shots', 'Check venue rules and the Digital Sky airspace map.',weddingImages.droneshot]] },
         'Ask about sound too. A lapel or recorder near the mandap saves the mantras and vows, which a camera microphone often loses under music.',
       ], tint),
       sec('Questions to settle before you pay', [{ list: [
@@ -142,14 +142,14 @@ Object.assign(serviceDetails, {
   }),
   'bridal-makeup': detail('bridal-makeup', {
     seo: { title: 'Bridal Makeup Artist in India | Weddings Vibe', description: 'Find a bridal makeup artist in India with Weddings Vibe. Get trial sessions, HD bridal makeup packages and destination wedding makeup support.' },
-    hero: { eyebrow: 'Shubh Vivah', title: 'Bridal Makeup Artist in India for Your Wedding Day', photoLabel: 'Real bride', copy: 'You will see these photos for the rest of your life, and you will wear this face for ten hours or more. Weddings Vibe helps you find a bridal makeup artist who can manage both, with a trial, a written quote and touch-ups on the day.' },
+    hero: { eyebrow: 'Shubh Vivah', title: 'Bridal Makeup Artist in India for Your Wedding Day', photoLabel: 'Real bride', image: weddingImages.Realbride, copy: 'You will see these photos for the rest of your life, and you will wear this face for ten hours or more. Weddings Vibe helps you find a bridal makeup artist who can manage both, with a trial, a written quote and touch-ups on the day.' },
     sections: [
       sec('Makeup that still looks like you', [
         'A good bridal look does not start with a shade card. It starts with questions. What colour is your lehenga? Is the ceremony at noon under open sky or at night under warm lights? Does your skin turn oily by afternoon, or feel tight in winter? Do you usually wear kajal and little else?',
         'The answers change the base, the lip colour, the eye work and even the hairstyle. So before we suggest anyone, we build a short brief with you: your functions, city, outfits, skin concerns, budget and a few reference photos. You then see work from artists who suit that brief.',
         { cards: [['Wedding day bridal look', 'Traditional or contemporary, with hair, lashes, dupatta setting and saree or lehenga draping.'], ['Engagement and reception', 'Softer for a daytime ring ceremony, more definition and shine for an evening reception.'], ['Haldi, mehendi and sangeet', 'Light, sweat-friendly looks that survive turmeric, long sitting hours and dancing.'], ['Family, bridesmaids and groom', 'Party makeup, hairstyling and groom grooming, scheduled so nobody delays the bride.']] },
       ]),
-      sec('Bridal looks for every function', [{ arches: [['Haldi'], ['Mehendi'], ['Wedding'], ['Reception']] }], { eyebrow: 'Har rasam, ek naya roop' }),
+      sec('Bridal looks for every function', [{ arches: [['Haldi',null, weddingImages.haldi], ['Mehendi', null, weddingImages.mehendi], ['Wedding', null, weddingImages.wedding], ['Reception', null, weddingImages.reception]] }], { eyebrow: 'Har rasam, ek naya roop' }),
       sec('HD bridal makeup packages', [
         'HD makeup uses finely milled products applied in thin layers, so skin still looks like skin in close-up photos and video. Airbrush is a different method: foundation is sprayed on as a fine mist. It often suits long, humid functions, though very dry or flaky skin may need extra preparation. Your trial is the place to decide.',
         { packages: [['Consultation and trial session', 'HD bridal look with lashes and hair', 'Dupatta setting and draping', 'Touch-ups on the day'], ['Everything in Essential', 'Choice of HD or airbrush', 'Premium products', 'A second function look'], ['Everything in Signature', 'Engagement or reception look', 'Artist on site for outfit change', 'Day-of coordination']] },
@@ -195,7 +195,7 @@ Object.assign(serviceDetails, {
       ], tint),
       sec('Live counters wedding catering', [
         'Food made in front of guests tastes better because it arrives hot. It also gives people something to gather around between rituals.',
-        { arches: [['Chaat and golgappa', 'Always busy, so give it room.'], ['Tandoor', 'Fresh rotis, tikkas and kebabs.'], ['Dosa and appam', 'A light, filling choice for all ages.'], ['Jalebi and rabri', 'Best near the end of dinner.']] },
+        { arches: [['Chaat and golgappa', 'Always busy, so give it room.',weddingImages.chaat], ['Tandoor', 'Fresh rotis, tikkas and kebabs.',weddingImages.tandoor], ['Dosa and appam', 'A light, filling choice for all ages.',weddingImages.dosa], ['Jalebi and rabri', 'Best near the end of dinner.',weddingImages.jalebi]] },
         'Five well-run counters beat twelve rushed ones. Keep them away from the entrance and stage, leave space for a queue, and check that the venue allows open flame, charcoal or extra power load.',
       ]),
       sec('Wedding catering cost per plate', [
@@ -255,7 +255,7 @@ Object.assign(serviceDetails, {
 
   'dj-music': detail('dj-music', {
     seo: { title: 'Wedding DJ in India | Dhol & Live Band – Weddings Vibe', description: 'Book a wedding DJ in India with dhol players, a live band and sangeet choreography. Plan your music with Weddings Vibe and get a free quote.' },
-    hero: { eyebrow: 'Shaadi ki dhun', title: 'Wedding DJ in India for Every Function, from Haldi to the Last Dance', photoLabel: 'Real dance floor', copy: "Ask your guests a year later what they remember. Someone will bring up the song that finally got Nani dancing. If you are looking for a wedding DJ in India, [Weddings Vibe](https://weddingsvibe.com/) can also line up the dhol, the singers and the sangeet choreographer, so you explain your wedding once and not four times." },
+    hero: { eyebrow: 'Shaadi ki dhun', title: 'Wedding DJ in India for Every Function, from Haldi to the Last Dance', photoLabel: 'Real dance floor' ,image:weddingImages.real , copy: "Ask your guests a year later what they remember. Someone will bring up the song that finally got Nani dancing. If you are looking for a wedding DJ in India, [Weddings Vibe](https://weddingsvibe.com/) can also line up the dhol, the singers and the sangeet choreographer, so you explain your wedding once and not four times." },
     sections: [
       sec('Music that reads the room', [
         "You already have a playlist. What it cannot do is notice that the floor has just emptied, or that your mama is walking up with a request and a very hopeful face. That part is the DJ's job.",

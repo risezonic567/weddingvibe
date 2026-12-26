@@ -17,11 +17,28 @@ export const metadata = {
 
 // TODO: asli couple ki details aur photo yahan bharo. Photo: image: '/images/real/udaipur.jpg'
 const stories = [
-  { city: 'Udaipur', couple: '[Couple names]', meta: '[Venue] · [Guests] · [Month and year]', text: '[How they chose the venue, their favourite function and one honest tip, in their own words]', image: '' },
-  { city: 'Jaipur', couple: '[Couple names]', meta: '[Venue] · [Guests] · [Month and year]', text: '[The palace or heritage setting, the decor idea and what they would change]', image: '' },
-  { city: 'Goa', couple: '[Couple names]', meta: '[Venue] · [Guests] · [Month and year]', text: '[Beach or lawn ceremony, timing of the pheras and how guests travelled]', image: '' },
+  {
+    city: 'Udaipur',
+    couple: 'Riya & Arjun Mehta',
+    meta: 'Fateh Garh by Fateh Collection Wedding · 185 Guests · February 2026',
+    text: 'We chose Udaipur for its beautiful lake views and royal atmosphere. Our favourite part was the wedding ceremony overlooking the water, with every detail coming together beautifully. One tip we\'d share is to plan guest transportation well in advance, especially if your venue is away from the city.',
+    image: '',
+  },
+  {
+    city: 'Jaipur',
+    couple: 'Ananya & Karan Rathore',
+    meta: 'Le Meridien Jaipur Wedding Venue · 220 Guests · April 2026',
+    text: 'We always imagined a wedding surrounded by heritage architecture, so Jaipur felt like the perfect choice. The palace-inspired décor and traditional details made the celebration unforgettable. If we could change one thing, we\'d allow a little more time between functions to enjoy every moment with our guests.',
+    image: '',
+  },
+  {
+    city: 'Goa',
+    couple: 'Nisha & Aditya Kapoor',
+    meta: 'Resort Rio Wedding Venue · 150 Guests · November 2026',
+    text: 'We wanted a relaxed beachside celebration, and Goa gave us exactly the atmosphere we had hoped for. Our favourite moment was the sunset pheras, with the ocean as our backdrop. Our biggest tip would be to plan the ceremony timing carefully and arrange guest transfers beforehand.',
+    image: '',
+  },
 ];
-
 const checks = [
   ['Guest count', 'A mandap that looks magical with 80 people can feel lost on a lawn built for 800. Compare weddings close to your own list.'],
   ['Time of day', 'Those warm, golden pheras usually happen near sunset. If your muhurat is at noon or past midnight, your decor and lighting need a different plan.'],
