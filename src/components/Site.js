@@ -32,7 +32,7 @@ function Brand({ footer = false }) {
 }
 
 const serviceMenuImages = {
-  decor: '/images/wedding/Decor.jpg.jpeg',
+  decor: '/images/wedding/Decor.webp',
   'photography-film': '/images/wedding/Photography%20%26%20film.jpg.jpeg',
   'bridal-makeup': '/images/wedding/Bridal%20makeup.jpg.jpeg',
   catering: '/images/wedding/Catering.jpg.jpeg',

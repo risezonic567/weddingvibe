@@ -182,7 +182,7 @@ Object.assign(serviceDetails, {
 
   catering: detail('catering', {
     seo: { title: 'Wedding Catering Services in India | Weddings Vibe', description: 'Wedding catering services in India with menu ideas, live counters and tasting before you book. Share your date and guest count for a free quote.' },
-    hero: { eyebrow: 'Atithi Devo Bhava', title: 'Wedding Catering Services in India', photoLabel: 'Wedding feast', price: 'From ₹950 per plate', copy: 'Guests may forget the colour of the drapes. They will not forget cold paneer or a twenty-minute wait for a roti. Weddings Vibe helps you plan the menu, taste it before you book and get it served on time.' },
+    hero: { eyebrow: 'Atithi Devo Bhava', title: 'Wedding Catering Services in India', photoLabel: 'Wedding feast',image: weddingImages.cateringbanner, price: 'From ₹950 per plate', copy: 'Guests may forget the colour of the drapes. They will not forget cold paneer or a twenty-minute wait for a roti. Weddings Vibe helps you plan the menu, taste it before you book and get it served on time.' },
     sections: [
       sec('Food planned around your guests', [
         'A good caterer starts by asking who is coming. How many elders eat early and light? Are there Jain guests? Will the baraat arrive hungry at 9 pm or at midnight? Is the pheras muhurat late enough that close family needs a second round of chai and snacks?',
@@ -226,7 +226,7 @@ Object.assign(serviceDetails, {
         'Then talk about yourself. Your lehenga, your jewellery, how long you can sit, whether you want your partner’s name, a baraat scene or your pet tucked into the palm. A good artist plans coverage around these, not around a fixed catalogue. For the paste, ask what goes into it. Natural henna stains orange first and deepens to reddish brown over a day or two. Avoid “black mehendi”: it may contain a hair-dye chemical called PPD, which can burn or scar skin.',
       ]),
       sec('Arabic bridal mehendi designs and other styles', [
-        { arches: [['Arabic', 'Bold vines running diagonally, with open skin between. Quicker to apply.'], ['Traditional', 'Dense paisleys, peacocks and jaal up to the elbows. Needs the most time.'], ['Indo-Arabic', 'Flowing outlines with detailed filling. A good middle path.'], ['Minimal', 'A mandala or fine finger work, for light outfits and day weddings.']] },
+        { arches: [['Arabic', 'Bold vines running diagonally, with open skin between. Quicker to apply.',weddingImages.Arabic], ['Traditional', 'Dense paisleys, peacocks and jaal up to the elbows. Needs the most time.',weddingImages.Traditional], ['Indo-Arabic', 'Flowing outlines with detailed filling. A good middle path.',weddingImages.Indo], ['Minimal', 'A mandala or fine finger work, for light outfits and day weddings.',weddingImages.Minimal]] },
         'Saved a design online? Bring it, but let the artist adjust it. A pattern drawn on a long palm can look crowded on a small one.',
       ], tint),
       sec('Mehendi artist for wedding booking: plan it right', [
