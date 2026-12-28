@@ -219,7 +219,7 @@ Object.assign(serviceDetails, {
 
   'mehendi-artists': detail('mehendi-artists', {
     seo: { title: 'Bridal Mehendi Artist in India | Weddings Vibe', description: 'Find a bridal mehendi artist in India with Weddings Vibe. Arabic and traditional designs, wedding booking and guest artists for sangeet.' },
-    hero: { eyebrow: 'Mehendi ki Raat', title: 'Bridal Mehendi Artist in India for Your Wedding', photoLabel: 'Bridal hands', price: 'From ₹12,000', copy: 'You will sit still for hours, then look at your hands for days. Weddings Vibe helps you find a bridal mehendi artist whose lines you love, with a written quote and timings agreed before the first cone opens.' },
+    hero: { eyebrow: 'Mehendi ki Raat', title: 'Bridal Mehendi Artist in India for Your Wedding', photoLabel: 'Bridal hands', image:weddingImages.mehendibanner, price: 'From ₹12,000', copy: 'You will sit still for hours, then look at your hands for days. Weddings Vibe helps you find a bridal mehendi artist whose lines you love, with a written quote and timings agreed before the first cone opens.' },
     sections: [
       sec('Choosing your bridal mehendi artist', [
         'Look past the first photo in a portfolio. Zoom in. Are the fine lines separate, or have they bled into each other? Are both hands equally neat? Ask for a picture of the stain two days later, because that is the colour your guests will actually see.',
@@ -263,7 +263,7 @@ Object.assign(serviceDetails, {
         { cards: [['Wedding DJ', 'Sound, mixing and crowd reading for sangeet, cocktail, reception and after-party.'], ['Dhol players', 'Baraat, groom and bride entries, mehendi and that unplanned bhangra circle.'], ['Live band or singers', 'Sufi, retro Bollywood, acoustic or instrumental sets for slower hours.'], ['Sangeet choreography', 'Routines for the couple, parents, cousins and friends, including people who say they cannot dance.']] },
       ]),
       sec('A sound for every function', [
-        { arches: [['Haldi'], ['Mehendi'], ['Sangeet'], ['Reception']] },
+        { arches: [['Haldi',null,weddingImages.Haldi], ['Mehendi',null,weddingImages.Mehendi], ['Sangeet',null,weddingImages.sangeet], ['Reception',null,weddingImages.Reception]] },
         // 'Still looking for [mehendi artists](https://weddingsvibe.com/services/mehendi-artists)? We can help.',
         { cards: [['Haldi: light and playful', 'Folk songs, a dholki and upbeat old numbers. Keep speakers away from the turmeric and water.'], ['Mehendi: relaxed', 'Hands are busy for hours, so choose acoustic sets, folk singers or a mellow playlist. Still looking for [mehendi artists](https://weddingsvibe.com/services/mehendi-artists)? We can help.'], ['Sangeet: the big night', 'Family performances first, open floor after. Your DJ needs every track in final, cut form.'], ['Reception: warm, then loud', 'Instrumental while guests greet you, then dance music once the stage photos are done.']] },
       ], { eyebrow: 'Har rasam ka apna sur', tint: true }),

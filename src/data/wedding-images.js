@@ -33,7 +33,13 @@ export const weddingImages = {
   Chandelierandtemplestylephoto: "/images/service/decor/Chandelierandtemplestylephoto.jpeg",
   // catering page images
   cateringbanner :"/images/service/Catering/banner.jpeg",
+  chaat:"/images/service/Catering/chaat.jpeg",
+  jalebi:"/images/service/Catering/jalebi.jpeg",
+  dosa:"/images/service/Catering/dosa.jpeg",
+  tandoor:"/images/service/Catering/tandoor.jpeg",
+
   // mehendi-artists page images
+  mehendibanner:"/images/service/mehendi/mehendibanner.jpeg",
   Traditional:"/images/service/mehendi/Traditional.jpeg",
   Arabic:"/images/service/mehendi/Arabic.jpeg",
   Minimal:"/images/service/mehendi/Minimal.jpeg",
@@ -41,12 +47,13 @@ export const weddingImages = {
 
 
 
-
+  // dj-music page images
   real: "/images/service/Djmusic/Real dance floor.jpeg",
-  chaat:"/images/service/Catering/chaat.jpeg",
-  jalebi:"/images/service/Catering/jalebi.jpeg",
-  dosa:"/images/service/Catering/dosa.jpeg",
-  tandoor:"/images/service/Catering/tandoor.jpeg",
+  Reception:"/images/service/Djmusic/Reception.jpeg",
+  sangeet:"/images/service/Djmusic/sangeet.jpeg",
+  Haldi:"/images/service/mehendi/Haldi.jpeg",
+  Mehendi:"/images/service/Djmusic/Mehendi.jpeg",
+  
   buffet: unsplash('photo-1649140041688-0f75446e707e'),
   music: unsplash('photo-1768054182948-9c05cecb8ef2'),
   celebration: unsplash('photo-1759719440818-98681ed4c6b8'),
