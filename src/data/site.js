@@ -25,4 +25,5 @@ export const site = {
     { label: 'Blog', href: '/blog' },
     { label: 'Contact', href: '/contact' },
   ],
+  
 };
