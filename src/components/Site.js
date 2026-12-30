@@ -32,12 +32,12 @@ function Brand({ footer = false }) {
 }
 
 const serviceMenuImages = {
-  decor: '/images/wedding/Decor.webp',
-  'photography-film': '/images/wedding/Photography%20%26%20film.jpg.jpeg',
-  'bridal-makeup': '/images/wedding/Bridal%20makeup.jpg.jpeg',
-  catering: '/images/wedding/Catering.jpg.jpeg',
-  'mehendi-artists': '/images/wedding/Mehendi%20artists.jpg.jpeg',
-  'dj-music': '/images/wedding/DJ%20%26%20music.jpg.jpeg',
+  decor: weddingImages.decor,
+  photographyfilm: weddingImages.photography,
+  bridalmakeup: weddingImages.Realbride,
+  catering: weddingImages.cateringbanner,
+  'mehendi-artists': weddingImages.mehendibanner,
+  'dj-music': weddingImages.real,
 };
 
 export function Header() {
@@ -584,7 +584,7 @@ export function Shell({ children }) {
 
 export function ImageBox({ image = weddingImages.couple, className = '', alt = '' }) {
   const isImageSource = image.startsWith('https://') || image.startsWith('/');
-  const fallbackImage = '/images/wedding/wedding vibes Decor.jpg.jpeg';
+  const fallbackImage = weddingImages.decor ;
   const [failedImage, setFailedImage] = useState(null);
   const imageSource = failedImage === image ? fallbackImage : image;
 

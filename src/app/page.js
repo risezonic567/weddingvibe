@@ -85,13 +85,13 @@ export default function Home() {
                   <LocationThumb cityName={c.name} className="arch-photo" />
                 </span>
                 <strong>{c.name}</strong>
-                <small>
+                {/* <small>
                   {getVenuesByCity(c.slug).length}{' '}
                   {getVenuesByCity(c.slug).length === 1 ? 'venue' : 'venues'}
                 </small>
                 <span className="mt-2 max-w-44 text-xs leading-relaxed text-neutral-600">
                   {CITY_DESCRIPTIONS[c.slug]}
-                </span>
+                </span> */}
               </Link>
             ))}
           </div>
@@ -143,7 +143,7 @@ export default function Home() {
 
       <About />
 
-      <section className="sec">
+      {/* <section className="sec">
         <div className="wrap">
           <p className="eyebrow">DESTINATION WEDDING PLANNING</p>
           <h2 className="h2">A destination wedding needs more than a nice backdrop</h2>
@@ -153,7 +153,7 @@ export default function Home() {
             and whether the venue is available before we talk about flowers.
           </p>
         </div>
-      </section>
+      </section> */}
 
       <ServicesScroll />
 

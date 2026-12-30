@@ -7,12 +7,13 @@ export const weddingImages = {
   couple: unsplash('photo-1744804298726-88ee70f07fdc'),
   bridal: unsplash('photo-1781077126479-437220427c93'),
   // bridal makeup page images
-  Realbride:"/images/service/bridalmakeup/Real bride.jpeg",
+  Realbride:"/images/service/bridalmakeup/Realbride.jpeg",
   haldi: "/images/service/bridalmakeup/haldi.jpeg",
   mehendi: "/images/service/bridalmakeup/mehendi.jpeg",
   reception: "/images/service/bridalmakeup/reception.jpeg",
   wedding: "/images/service/bridalmakeup/wedding.jpeg",
-  // makeup: unsplash('photo-1667522594484-cdd8dc95fbee'),
+  makeup: "/images/service/bridalmakeup/Realbride.jpeg",
+  bridalMakeup: "/images/service/bridalmakeup/Realbride.jpeg",
 
   // photography page images
   photography: "/images/service/photography/photography.jpeg",

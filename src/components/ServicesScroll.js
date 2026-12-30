@@ -3,14 +3,16 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { services } from '@/data/content';
+import { weddingImages } from '@/data/wedding-images';
+
 
 const serviceImages = {
-  decor: '/images/wedding/Decor.jpg.jpeg',
-  'photography-film': '/images/wedding/Photography%20%26%20film.jpg.jpeg',
-  catering: '/images/wedding/Catering.jpg.jpeg',
-  'mehendi-artists': '/images/wedding/Mehendi%20artists.jpg.jpeg',
-  'dj-music': '/images/wedding/DJ%20%26%20music.jpg.jpeg',
-  'bridal-makeup': '/images/wedding/Bridal%20makeup.jpg.jpeg',
+  decor:weddingImages.decor,
+  'photography-film': weddingImages.photography,
+  catering: weddingImages.cateringbanner,
+  'mehendi-artists': weddingImages.mehendibanner,
+  'dj-music': weddingImages.real,
+  'bridal-makeup': weddingImages.Realbride,
 
 };
 

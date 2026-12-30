@@ -82,7 +82,7 @@ export default async function VenueDetailsPage({ params }) {
           <div>
             <p className="mb-4 text-sm">{venue.name} · <Link href={`/wedding-venues/${city.slug}`} className={link}>{city.name}</Link></p>
             <h1 className={`${serif.className} mb-4 text-4xl leading-tight text-[#5e1830] sm:text-5xl`}>{title}</h1>
-            <p className="mb-4">{story.intro ?? venue.location}</p>
+            <p className="mb-4"><Rich text={story.intro ?? venue.location} /></p>
             <p className="mb-5 font-bold">{story.facts ?? `${venue.capacity} · From Rs ${venue.startingPrice} Lakh`}</p>
             <a href="#check-date" className="inline-block rounded-md bg-[#7b1f3f] px-5 py-3 font-bold !text-white">Check your date</a>
           </div>
@@ -132,7 +132,7 @@ export default async function VenueDetailsPage({ params }) {
             {story.faqs.map(([q, a]) => (
               <div key={q} className="mb-4">
                 <h3 className={h3}>{q}</h3>
-                <p>{a}</p>
+                <p><Rich text={a} /></p>
               </div>
             ))}
           </div>
