@@ -33,8 +33,8 @@ function Brand({ footer = false }) {
 
 const serviceMenuImages = {
   decor: weddingImages.decor,
-  photographyfilm: weddingImages.photography,
-  bridalmakeup: weddingImages.Realbride,
+  'photography-film': weddingImages.photography,
+  'bridal-makeup': weddingImages.Realbride,
   catering: weddingImages.cateringbanner,
   'mehendi-artists': weddingImages.mehendibanner,
   'dj-music': weddingImages.real,
