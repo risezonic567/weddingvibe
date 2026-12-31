@@ -1,39 +1,5 @@
 import { weddingImages } from './wedding-images';
-
-// Keep service, story, blog, testimonial, and general FAQ content here.
-const serviceInfo = [
-  ['Decor', 'Stage, mandap, entry and table styling to match your theme.', 35000, weddingImages.decor, 'Thoughtful mandap, stage and tablescape styling.'],
-  ['Photography & film', 'Candid photos, cinematic films and pre-wedding shoots.', 45000, weddingImages.couple, 'Candid photography and films that hold every moment.'],
-  ['Bridal makeup', 'Trial session, bridal look and touch-ups on the day.', 18000, weddingImages.makeup, 'Bridal looks, trials and on-day touch-ups.'],
-  ['Catering', 'Menus, live counters and tasting before you book.', 950, weddingImages.buffet, 'Menus and live counters your guests will remember.'],
-  ['Mehendi artists', 'Bridal and guest mehendi, traditional and modern designs.', 12000, weddingImages.mehendi, 'Beautiful bridal and guest mehendi designs.'],
-  ['DJ & music', 'DJ, dhol, live band and sangeet choreography.', 22000, weddingImages.music, 'DJs, dhol and live music for every celebration.'],
-];
-
-export const services = serviceInfo.map(([name, description, from, image, shortDescription], index) => ({
-  name,
-  slug: ['decor', 'photography-film', 'bridal-makeup', 'catering', 'mehendi-artists', 'dj-music'][index],
-  description,
-  shortDescription,
-  from,
-  image,
-  packages: ['Essential', 'Signature', 'Luxe'].map((tier, tierIndex) => ({
-    name: tier,
-    price: from * (tierIndex + 1),
-    inclusions: [
-      ['Planning consultation', 'Core service coverage', 'Dedicated coordinator', 'Setup and teardown'][tierIndex % 4],
-      ['Personalised design or schedule', 'Professional team', 'Edited delivery'][tierIndex % 3],
-      ['Premium materials and upgrades', 'Priority support', 'On-day coordination'][tierIndex % 3],
-    ],
-  })),
-  faqs: [
-    ['Can I book this service without a venue?', 'Absolutely. Our team can help with a standalone service or coordinate it with your venue booking.'],
-    ['Can I customise a package?', 'Yes. Share your plans and we will tailor the inclusions and quote.'],
-    ['How early should I book?', 'Six to twelve months is ideal for popular dates; ask us about your date.'],
-    ['Which cities do you cover?', 'We help couples in the cities listed on our wedding venue pages. Send us your city and we will confirm.'],
-    ['Is a consultation included?', 'Yes, your first consultation and estimate are complimentary.'],
-  ],
-}));
+export { services } from './services';
 
 // These sample stories are for the real weddings section, not venue listings.
 export const weddings = [
@@ -74,10 +40,10 @@ export const testimonials = [
 ];
 
 export const faqs = [
-  ['Can I enquire about a venue and services together?', 'Yes. We can coordinate your venue and the services you need through one enquiry.'],
-  ['Do you help with venue visits?', 'We can arrange a shortlist and coordinate visits around your schedule.'],
-  ['Are the starting prices final?', 'Starting prices are indicative. Final details depend on your date, guest count and selected inclusions.'],
-  ['How do I get started?', 'Tell us your date, city and guest count. A planner will contact you with suitable options.'],
+  ['Can I enquire about a venue and services together?', "Yes. Share your city, date and guest count, and we'll look at venue and services together so the budget makes sense as a whole."],
+  ['Do you help with venue visits?', 'Yes. We can shortlist venues and arrange visits, and a planner can join so you ask the right questions.'],
+  ['Are the starting prices final?', 'No. The "from" price is a starting point. Your final quote depends on your guest count, city and the inclusions you pick, and it\'s always in writing before you pay anything.'],
+  ['How do I get started?', "Fill in the quote form or message us on WhatsApp. A planner will call you back with options and prices."],
   ['Can I customise services?', 'Yes. Service packages are a starting point and can be tailored to your plans.'],
   ['Is the first consultation free?', 'Yes, the first consultation and shortlist are complimentary.'],
   ['How can venues join?', 'Use our List your venue form and our partnerships team will be in touch.'],

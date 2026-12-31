@@ -12,7 +12,7 @@ export const site = {
   mapsQuery: 'RZ11/D Upper Ground Floor Opp Palam Metro Station Gate No 3 Palam Dwarka Road Delhi 110045',
   instagram: '@weddingsvibe',
   socials: {
-    instagram: 'https://instagram.com/weddingsvibe',
+    instagram: 'https://www.instagram.com/weddingsvibee',
     linkedin: 'https://www.facebook.com/weddingsvibee',
     youtube: 'https://www.youtube.com/channel/UCHwLUq22LVu0MTHlFNZ0NTg',
     pinterest: 'https://in.pinterest.com/weddingsvibe01',
@@ -25,4 +25,5 @@ export const site = {
     { label: 'Blog', href: '/blog' },
     { label: 'Contact', href: '/contact' },
   ],
+  
 };

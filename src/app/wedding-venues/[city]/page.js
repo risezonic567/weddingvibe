@@ -1,3 +1,5 @@
+import { Children, cloneElement } from 'react';
+import { Cormorant_Garamond } from 'next/font/google';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { cities, getCityBySlug, getVenuesByCity } from '@data/venues';
@@ -289,6 +291,41 @@ export async function generateMetadata({ params }) {
     alternates: { canonical: url },
     openGraph: { title, description, url, images: image ? [image] : [] },
   };
+}
+
+const serif = Cormorant_Garamond({ subsets: ['latin'], weight: ['600', '700'] });
+const box = 'mx-auto w-full max-w-[1100px] px-5 sm:px-8';
+const Ornament = () => <div aria-hidden="true" className="mb-2 text-center tracking-[1em] text-[#c9972f]">❖✿❖</div>;
+
+const base = '[&_h2]:mb-4 [&_h2]:text-center [&_h2]:text-3xl [&_h2]:leading-tight [&_h3]:mb-3 [&_h3]:mt-6 [&_h3]:text-center [&_h3]:text-xl [&_h3]:font-bold [&_p]:mb-4 [&_p]:leading-7 [&_ul]:list-disc [&_ul]:pl-6 [&_li]:mb-2 [&_a]:underline';
+const light = '[&_h2]:text-[#5e1830] [&_h3]:text-[#5e1830] [&_a]:!text-[#8f2a47]';
+const dark = 'bg-[#1f3d2b] text-[#f4ecd8] [&_h2]:!text-[#f0d28a] [&_a]:!text-[#f0d28a]';
+const extras = '[&_th]:!bg-[#8f2a47] [&_th]:!text-white [&_th]:p-3 [&_td]:border-b [&_td]:border-[#eadfd6] [&_td]:p-3 [&_table]:w-full [&_table]:bg-white [&_table]:text-left [&_details]:mb-3 [&_details]:rounded-xl [&_details]:border [&_details]:border-[#e6c477] [&_details]:bg-white [&_details]:p-4 [&_summary]:font-bold';
+
+function Bands({ children }) {
+  const groups = [];
+  Children.toArray(children.props.children).forEach((el) => {
+    if (el.type === 'h2' || !groups.length) groups.push([]);
+    const props = el.type === 'h2' ? { className: serif.className } : el.type === 'details' ? { open: true } : null;
+    groups.at(-1).push(props ? cloneElement(el, props) : el);
+  });
+
+  return (
+    <article>
+      {groups.map((group, i) => {
+        const isDark = String(group[0].props?.children).includes('Jungle');
+        const tone = isDark ? dark : (i % 2 ? 'bg-[#f8ebe2] ' : 'bg-[#fffaf3] ') + light;
+        return (
+          <section key={i} className={['py-12', base, extras, tone].join(' ')}>
+            <div className="mx-auto w-full max-w-[860px] px-5">
+              <Ornament />
+              {group}
+            </div>
+          </section>
+        );
+      })}
+    </article>
+  );
 }
 
 export default async function CityVenuesPage({ params }) {
@@ -889,78 +926,69 @@ export default async function CityVenuesPage({ params }) {
         : null;
 
   return (
-    <section className="sec">
-      <div className="wrap">
-        {structuredData && (
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }}
-          />
-        )}
-        <p className="crumb"><Link href="/">Home</Link> / <Link href="/wedding-venues">Wedding Venues</Link> / {city.name}</p>
-        <p><Link href="/wedding-venues" className="btn btn-outline">← Back to all venues</Link></p>
-        <p className="eyebrow">WEDDING VENUES IN {city.name.toUpperCase()}</p>
-        <h1 className="h2">
-          {isUdaipur
-            ? 'Find Your Royal Udaipur Wedding Venue'
-            : isDelhiNcr
-              ? '5 Star Hotel Wedding Venues in Delhi'
-              : isRishikesh
-                ? 'Rishikesh Wedding Venues in India'
-                : isJaipur
-                  ? 'Palace Wedding Venues in Jaipur'
-                    : isUttarakhand
-                      ? 'Uttarakhand Destination Wedding Venues'
-                      : isJaisalmer
-                        ? 'Jaisalmer Destination Wedding Venues'
-                        : isGoa
-                          ? 'Beach Wedding Venues in Goa'
-                        : `Wedding venues in ${city.name}`}
+    <div className="bg-[#fffaf3]">
+      {structuredData && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData).replace(/</g, '\\u003c') }}
+        />
+      )}
+
+      <header className="bg-[#511022] px-5 py-12 text-center text-[#fff7ed]">
+        <p className="text-sm font-bold tracking-wide">WEDDING VENUES IN {city.name.toUpperCase()}</p>
+        <h1 className={serif.className + ' mb-3 text-4xl !text-[#f0d28a] sm:text-5xl'}>
+          {isUdaipur ? 'Find Your Royal Udaipur Wedding Venue'
+            : isDelhiNcr ? '5 Star Hotel Wedding Venues in Delhi'
+            : isRishikesh ? 'Rishikesh Wedding Venues in India'
+            : isJaipur ? 'Palace Wedding Venues in Jaipur'
+            : isUttarakhand ? 'Uttarakhand Destination Wedding Venues'
+            : isJaisalmer ? 'Jaisalmer Destination Wedding Venues'
+            : isGoa ? 'Beach Wedding Venues in Goa'
+            : `Wedding venues in ${city.name}`}
         </h1>
-        <p className="sub">
-          {cityVenues.length} wedding {cityVenues.length === 1 ? 'venue' : 'venues'} in {city.name}
-        </p>
-        <p className="sub">
-          {isJimCorbett
-            ? 'Forest resorts, open lawns and celebrations at the edge of Corbett National Park. Pick a setting and tell our planning team what you have in mind.'
-            : isUdaipur
-            ? 'Picture your baraat arriving while the evening light turns the Aravalli hills soft gold. Find a royal setting that looks beautiful and works for your guest list.'
-            : isDelhiNcr
-            ? 'A Delhi wedding has its own clock. Find a venue that keeps rooms, food and function spaces together, so the celebration stays your focus.'
-            : isRishikesh
-            ? 'Explore riverside and resort settings in Rishikesh, compare listed capacities and tell our planning team what you have in mind.'
-            : isJaipur
-            ? 'Compare palace wedding venues, heritage hotels, Tonk Road resorts and Amer venues by guest capacity, budget and style.'
-            : isUttarakhand
-            ? 'Compare destination wedding venues across Mussoorie, Rishikesh, Dehradun, Haridwar and Jim Corbett.'
-            : isJaisalmer
-            ? 'Compare 15 Jaisalmer venues, from heritage palaces to desert resorts, by guest capacity and setting.'
-            : isGoa
-            ? `Planning a beach wedding in Goa? Here are ${cityVenues.length} Goa wedding venues across North and South Goa, with guest capacities from 14 to 2,000. Compare them below, then send one enquiry and our team will arrange a free planning call and a shortlist.`
+        <Ornament />
+        <p>{cityVenues.length} wedding {cityVenues.length === 1 ? 'venue' : 'venues'} in {city.name}</p>
+        <p className="mx-auto mb-5 max-w-[640px] leading-7">
+          {isJimCorbett ? 'Forest resorts, open lawns and celebrations at the edge of Corbett National Park. Pick a setting and tell our planning team what you have in mind.'
+            : isUdaipur ? 'Picture your baraat arriving while the evening light turns the Aravalli hills soft gold. Find a royal setting that looks beautiful and works for your guest list.'
+            : isDelhiNcr ? 'A Delhi wedding has its own clock. Find a venue that keeps rooms, food and function spaces together, so the celebration stays your focus.'
+            : isRishikesh ? 'Explore riverside and resort settings in Rishikesh, compare listed capacities and tell our planning team what you have in mind.'
+            : isJaipur ? 'Compare palace wedding venues, heritage hotels, Tonk Road resorts and Amer venues by guest capacity, budget and style.'
+            : isUttarakhand ? 'Compare destination wedding venues across Mussoorie, Rishikesh, Dehradun, Haridwar and Jim Corbett.'
+            : isJaisalmer ? 'Compare 15 Jaisalmer venues, from heritage palaces to desert resorts, by guest capacity and setting.'
+            : isGoa ? `Planning a beach wedding in Goa? Here are ${cityVenues.length} Goa wedding venues across North and South Goa, with guest capacities from 14 to 2,000. Compare them below, then send one enquiry and our team will arrange a free planning call and a shortlist.`
             : city.intro}
         </p>
+        <Link href="/contact" className="inline-block rounded-full bg-[#edc968] px-6 py-3 font-bold !text-[#511022]">Plan my wedding</Link>
+      </header>
 
-        {cityVenues.length ? (
+      <div className={box + ' py-12'}>
+        {isJimCorbett && (
           <>
-            <VenueInfiniteGrid
-              venues={cityVenues}
-              cityName={city.name}
-              variant="actions"
-              afterFirstSix={<VenueQuiz source={`destination-${citySlug}`} defaultCity={city.name} />}
-            />
+            <Ornament />
+            <h2 className={serif.className + ' mb-6 text-center text-3xl !text-[#5e1830]'}>Choose your mandap by the forest</h2>
           </>
+        )}
+        {cityVenues.length ? (
+          <VenueInfiniteGrid
+            venues={cityVenues}
+            cityName={city.name}
+            variant="actions"
+            afterFirstSix={<VenueQuiz source={`destination-${citySlug}`} defaultCity={city.name} />}
+          />
         ) : (
           <>
-            <p className="sub">We are adding venues in this destination. Share your requirement and we will send options within 24 hours.</p>
+            <p className="mb-4 text-center">We are adding venues in this destination. Share your requirement and we will send options within 24 hours.</p>
             <VenueQuiz source={`destination-${citySlug}`} defaultCity={city.name} />
           </>
         )}
-
-        <div className="city-cta">
-          <span>Looking for a smaller budget?</span>{' '}
-          <Link className="btn btn-outline" href="/contact">Tell us your budget, we&apos;ll suggest options</Link>
+        <div className="mt-8 rounded-lg border border-[#e6c477] bg-white p-6 text-center">
+          <p className={serif.className + ' mb-3 text-2xl text-[#5e1830]'}>Looking for a smaller budget?</p>
+          <Link href="/contact" className="inline-block rounded-full bg-[#8f2a47] px-6 py-3 font-bold !text-white">Tell us your budget, we&apos;ll suggest options</Link>
         </div>
+      </div>
 
+      <Bands>
         {isJimCorbett ? (
           <article className="seo-copy jim-corbett-seo">
             <h2>Jim Corbett Wedding Resorts for Every Kind of Celebration</h2>
@@ -1110,6 +1138,14 @@ export default async function CityVenuesPage({ params }) {
               music, DJ and performers. And travel is the part people forget, meaning the cars or
               buses that bring guests from Delhi or Pantnagar.
             </p>
+            <div className="my-5 grid gap-3 text-center sm:grid-cols-5">
+              {[['Stay', 'Room tariff for family and guests.'], ['Food', 'Catering across every function.'], ['Decor', 'Mandap, stage and styling for each event.'], ['Entertainment', 'Music, DJ and performers.'], ['Travel', 'Cars or buses from Delhi or Pantnagar.']].map(([head, text]) => (
+                <div key={head} className="rounded-lg border border-[#e6c477] bg-white p-3">
+                  <strong className="text-[#5e1830]">{head}</strong>
+                  <p>{text}</p>
+                </div>
+              ))}
+            </div>
             <p>
               Before you compare quotes, ask every resort the same few questions. Are rooms
               included or charged separately? Is there a minimum room booking? Can you bring your
@@ -1991,8 +2027,12 @@ export default async function CityVenuesPage({ params }) {
             ))}
           </section>
         )}
-        {cityVenues.length > 0 && <VenueQuiz source={`destination-${citySlug}`} defaultCity={city.name} />}
-      </div>
-    </section>
+      </Bands>
+      {cityVenues.length > 0 && (
+        <div className={box + ' py-10'}>
+          <VenueQuiz source={`destination-${citySlug}`} defaultCity={city.name} />
+        </div>
+      )}
+    </div>
   );
 }
