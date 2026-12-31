@@ -1,5 +1,6 @@
 import { DM_Serif_Display, Poppins } from 'next/font/google';
 import { GoogleAnalytics } from '@next/third-parties/google';
+import ForceReload from '@/components/ForceReload';
 import './globals.css';
 import './enhancements.css';
 import './responsive.css';
@@ -56,6 +57,7 @@ export default function RootLayout({ children }) {
     return <html lang="en" className={`${playfair.variable} ${poppins.variable}`}>
         <body id="top" suppressHydrationWarning>
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
+            <ForceReload />
             <Shell>{children}</Shell>
         </body>
         {process.env.NODE_ENV === 'production' && <GoogleAnalytics gaId="G-YCS8T6WYW5" />}
