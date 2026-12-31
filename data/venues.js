@@ -325,7 +325,7 @@ export const venues = [
           meta: 'Check-in from 12 noon',
           text: 'Let the road journey end slowly. Your family checks in, settles into their rooms and meets again over tea near the Kosi. Keep this first afternoon light, so elders can rest before the celebrations begin.',
           label: 'The welcome',
-          image: '/images/jimcorbett/dencorbett/04ba2fcf-d090-473b-86e0-9fcc97f9a98d.webp',
+          image: '/images/wedding-venue/jimcorbett/welcome.jpeg',
           alt: 'Wedding guests arriving at The Den Corbett resort',
         },
         {
