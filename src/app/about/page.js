@@ -8,127 +8,127 @@ export const metadata = {
   alternates: { canonical: 'https://weddingsvibe.com/about' },
 };
 
+const steps = [
+  ['We talk', 'You tell us the rough guest count, your budget, the destinations you’re considering and anything non-negotiable, like a garden for the pheras or rooms for out-of-town relatives.'],
+  ['We shortlist', 'Instead of fifty tabs open on your phone, you get a handful of venues that match what you said.'],
+  ['We compare', 'Capacity, location, what’s included and what costs extra, side by side. If something doesn’t add up, we ask the venue before you have to.'],
+  ['We visit', 'When you’re close to deciding, we help with site visits and the questions people usually forget to ask.'],
+];
+
+const rules = [
+  ['Clear inclusions', 'We explain what’s included before you decide, not after you’ve paid.'],
+  ['No pushing', 'If a place isn’t right for your wedding, we’ll tell you, even if that means one less booking for us.'],
+  ['One planner', 'You’re never repeating your story to a new person.'],
+  ['Whole family', 'Parents have opinions, cousins have plans and grandparents have needs. We plan with all of them in mind.'],
+];
+
+const h2 = 'font-[family-name:var(--font-playfair)] text-3xl text-[#501021] md:text-4xl';
+const wrap = 'mx-auto max-w-5xl px-5';
+const card = 'rounded-2xl border border-[#eadfcb] bg-white p-6';
+
 export default function About() {
   return (
-    <section className="sec">
-      <div className="wrap narrow">
-        <p className="eyebrow">ABOUT US</p>
-        <h1 className="h2">About Weddings Vibe</h1>
+    <div className="bg-[#fffaf4] leading-7 text-[#4a433b]">
+      <section className="bg-[#501021] px-5 py-16 text-center text-[#fffaf4]">
+        <p className="text-sm font-semibold text-[#e8c98a]">About Weddings Vibe</p>
+        <h1 className="mx-auto mt-3 max-w-3xl font-[family-name:var(--font-playfair)] text-4xl leading-tight md:text-5xl">
+          Wedding venue consultants who listen before they suggest
+        </h1>
+        <p className="mx-auto mt-5 max-w-2xl">
+          Most wedding plans start with one question: where? Then come guests, budget and whether
+          that quote really includes everything.
+        </p>
+      </section>
 
-        <h2>Wedding Venue Consultants Who Listen Before They Suggest</h2>
-        <p>
-          Most wedding plans start with one question: where? Then the questions pile up. How many
-          guests are coming? What&apos;s the budget? And does that quote really include everything,
-          or only the part they told you about?
-        </p>
-        <p>
-          That&apos;s the gap we work in. Weddings Vibe is a team of wedding venue consultants
-          working across India. We don&apos;t hand you a giant list and wish you luck. We sit down
-          with you, understand what you&apos;re picturing, and show you fewer venues that actually
-          fit.
-        </p>
+      <section className={`${wrap} grid gap-8 py-14 md:grid-cols-2`}>
+        <div>
+          <h2 className={h2}>That’s the gap we work in</h2>
+          <p className="mt-4">
+            We’re a team of wedding venue consultants working across India. We don’t hand you a
+            giant list and wish you luck. We understand what you’re picturing and show you fewer
+            venues that actually fit.
+          </p>
+        </div>
+        <div className={card}>
+          <h2 className="font-[family-name:var(--font-playfair)] text-2xl text-[#501021]">Why we started</h2>
+          <p className="mt-3">
+            Planning a wedding in India often feels like running a small company. Every call ends
+            with a different number and a different story about what’s included. We wanted you to
+            talk to a person who has seen the options, answers plainly and doesn’t disappear after
+            the first call.
+          </p>
+        </div>
+      </section>
 
-        <h2>Why We Started Weddings Vibe</h2>
-        <p>
-          Planning a wedding in India often feels like running a small company. You call one person
-          for the venue, another for decor, someone else for food, and every call ends with a
-          different number and a slightly different story about what&apos;s included. Families get
-          tired long before the real planning begins.
-        </p>
-        <p>
-          We wanted to make that part easier. Weddings Vibe is a pan India wedding planning company
-          built around one idea: you should be able to talk to a person who has seen the options,
-          answers plainly, and doesn&apos;t disappear after the first call.
-        </p>
+      <section className="bg-[#f8ebe2] py-14">
+        <div className={wrap}>
+          <h2 className={`${h2} text-center`}>How our shortlisting works</h2>
+          <ol className="m-0 mt-8 grid list-none gap-4 p-0 sm:grid-cols-2 lg:grid-cols-4">
+            {steps.map(([title, text], i) => (
+              <li key={title} className={card}>
+                <span className="grid h-10 w-10 place-items-center rounded-full bg-[#501021] font-semibold text-[#e8c98a]">{i + 1}</span>
+                <h3 className="mt-4 text-lg font-semibold text-[#1f1b16]">{title}</h3>
+                <p className="mt-2 text-sm leading-6">{text}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </section>
 
-        <h2>Where We Work</h2>
-        <p>
-          Right now we plan weddings in {cities.length} destinations:{' '}
-          {cities.map((city, index) => (
-            <span key={city.slug}>
-              {index > 0 && (index === cities.length - 1 ? ' and ' : ', ')}
-              {city.name}
-            </span>
+      <section className="bg-[#1e3d2b] py-14 text-[#f4efe2]">
+        <div className="mx-auto max-w-3xl px-5 text-center">
+          <h2 className="font-[family-name:var(--font-playfair)] text-3xl text-[#e8c98a] md:text-4xl">Where we work</h2>
+          <p className="mt-4">
+            Forest resorts, lake palaces, desert forts, beach stays and city hotels across{' '}
+            {cities.length} destinations. A venue that looks perfect in photos can be a headache if
+            half your family has to travel eight hours to reach it.
+          </p>
+          <div className="mt-6 flex flex-wrap justify-center gap-3">
+            {cities.map((city) => (
+              <Link key={city.slug} href={`/wedding-venues/${city.slug}`} className="rounded-full border border-[#cba75f] px-5 py-2 text-sm hover:bg-[#cba75f] hover:text-[#1f1b16]">
+                {city.name}
+              </Link>
+            ))}
+          </div>
+          <Link href="/wedding-venues" className="mt-6 inline-block underline underline-offset-4">Browse all wedding venues</Link>
+        </div>
+      </section>
+
+      <section className={`${wrap} py-14`}>
+        <h2 className={`${h2} text-center`}>How we like to work</h2>
+        <div className="mt-8 grid gap-4 sm:grid-cols-2">
+          {rules.map(([title, text]) => (
+            <div key={title} className={`${card} border-l-4 border-l-[#cba75f]`}>
+              <h3 className="text-lg font-semibold text-[#1f1b16]">{title}</h3>
+              <p className="mt-2">{text}</p>
+            </div>
           ))}
-          . Forest resorts, lake palaces, desert forts, beach stays, city hotels. Every destination
-          has its own mood, and the best choice usually depends on your guests more than on the
-          place itself. A venue that looks perfect in photos can be a headache if half your family
-          has to travel eight hours to reach it.
+        </div>
+        <p className="mx-auto mt-8 max-w-3xl text-center">
+          Beyond the venue, we can connect you with teams for decor, photography and film, bridal
+          makeup, catering, mehendi, DJ and music. Book one, several or only the venue.{' '}
+          <Link href="/services" className="font-semibold underline underline-offset-4">See our services</Link>
         </p>
-        <p>
-          You can browse all of them on our{' '}
-          <Link href="/wedding-venues">wedding venues page</Link>.
-        </p>
+      </section>
 
-        <h2>What Our Wedding Venue Shortlisting Service Looks Like</h2>
-        <p>It&apos;s less complicated than it sounds.</p>
-        <p>
-          First, we talk. You tell us the rough guest count, the budget you&apos;re comfortable
-          with, which destinations you&apos;re considering, and anything that&apos;s
-          non-negotiable. Maybe it&apos;s a garden for the pheras, or rooms for all the out-of-town
-          relatives.
-        </p>
-        <p>
-          Then we shortlist. Instead of fifty tabs open on your phone, you get a handful of venues
-          that match what you said.
-        </p>
-        <p>
-          After that, we compare them with you, side by side. Capacity, location, what&apos;s
-          included, what costs extra. If something doesn&apos;t add up, we ask the venue before you
-          have to.
-        </p>
-        <p>
-          And when you&apos;re close to deciding, we help with site visits and the questions people
-          usually forget to ask until it&apos;s too late.
-        </p>
-
-        <h2>Beyond the Venue</h2>
-        <p>
-          Once the venue is sorted, the wedding starts to take shape, and most couples then need
-          the people who&apos;ll bring it to life. Through us you can find teams for decor,
-          photography and film, bridal makeup, catering, mehendi, and DJ and music. Some couples
-          book several of these, some book just one, and some only want help with the venue. All of
-          that is fine.
-        </p>
-        <p>
-          The details are on our <Link href="/services">services page</Link>.
-        </p>
-
-        <h2>How We Like to Work</h2>
-        <p>We keep a few simple rules, mostly because we&apos;ve seen what happens without them.</p>
-        <p>
-          We explain what&apos;s included before you decide, not after you&apos;ve paid. We
-          don&apos;t push a venue just because it&apos;s free on your date. If a place isn&apos;t
-          right for your wedding, we&apos;ll tell you, even if that means one less booking for us.
-          And you&apos;ll deal with one planner, so you&apos;re never repeating your story to a new
-          person.
-        </p>
-        <p>
-          A wedding also isn&apos;t only about the couple. Parents have opinions, cousins have
-          plans, and grandparents have needs that nobody thought of. We plan with the whole family
-          in mind, because that&apos;s who shows up.
-        </p>
-
-        <h2>Talk to Us, Wherever You Are</h2>
-        <p>
-          You don&apos;t have to live in a particular city to plan with us. Call{' '}
-          <a href={`tel:${site.phoneLink}`}>{site.phone}</a> or{' '}
-          <a href={`tel:${site.phoneLink2}`}>{site.phone2}</a>, write to{' '}
-          <a href={`mailto:${site.email}`}>{site.email}</a>, or message us on{' '}
-          <a href={`https://wa.me/${site.whatsapp}`}>WhatsApp</a>.
-        </p>
-        <p>
-          If you&apos;d like to meet in person, our office is at {site.address}. We&apos;re open{' '}
-          {site.hours}.
-        </p>
-        <p>Whether you have a date fixed or just a rough idea, we&apos;re happy to start from wherever you are.</p>
-        <p>
-          <Link className="btn" href="/contact">
-            Talk to Our Venue Consultants
-          </Link>
-        </p>
-        <p>With warm wishes,<br />Team Weddings Vibe</p>
-      </div>
-    </section>
+      <section className={`${wrap} pb-16`}>
+        <div className="rounded-3xl bg-[#501021] px-6 py-10 text-center text-[#fffaf4]">
+          <h2 className="font-[family-name:var(--font-playfair)] text-3xl text-[#e8c98a]">Talk to us, wherever you are</h2>
+          <p className="mt-4">
+            <a href={`tel:${site.phoneLink}`} className="underline">{site.phone}</a>
+            {' · '}
+            <a href={`tel:${site.phoneLink2}`} className="underline">{site.phone2}</a>
+            {' · '}
+            <a href={`mailto:${site.email}`} className="break-all underline">{site.email}</a>
+          </p>
+          <p className="mx-auto mt-3 max-w-xl text-sm">{site.address}. Open {site.hours}.</p>
+          <div className="mt-6 flex flex-wrap justify-center gap-3">
+            <Link href="/contact" className="rounded-full bg-[#cba75f] px-6 py-3 font-semibold text-[#1f1b16]">Talk to our venue consultants</Link>
+            <a href={`https://wa.me/${site.whatsapp}`} className="rounded-full border border-[#cba75f] px-6 py-3 font-semibold">WhatsApp us</a>
+          </div>
+          <p className="mt-6 text-sm">With warm wishes, Team Weddings Vibe</p>
+        </div>
+      </section>
+    </div>
   );
 }
