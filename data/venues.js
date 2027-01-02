@@ -461,7 +461,7 @@ export const venues = [
       ctaText: 'Send Weddings Vibe your date, guest count and number of functions. Our planning team will get in touch with options.',
     },
   },
-  
+
   {
     slug: 'lemon-tree-jim-corbett',
     citySlug: 'jim-corbett',
@@ -780,7 +780,7 @@ export const venues = [
           title: 'A slow mehendi',
           meta: 'Poolside',
           text: 'Let the first afternoon be unhurried. Book mehendi artists in numbers that match your guest list.',
-          image: '',
+          image: '/images/wedding-venue/jimcorbett/infinity-resorts-jim-corbett/mehnadi.jpeg',
           label: 'A slow mehendi',
           alt: 'Poolside mehendi at Infinity Resorts Corbett',
         },
@@ -788,7 +788,7 @@ export const venues = [
           title: 'Sangeet indoors',
           meta: 'Banquet hall',
           text: 'Winter evenings get cold by the water, so bring the dancing inside. Check the hall layout before your DJ and music team plans the stage.',
-          image: '',
+          image: '/images/wedding-venue/jimcorbett/infinity-resorts-jim-corbett/sangeet.jpeg',
           label: 'Sangeet indoors',
           alt: 'Sangeet night in the banquet hall, Dhikuli',
         },
@@ -796,7 +796,7 @@ export const venues = [
           title: 'Haldi in daylight',
           meta: 'Garden side',
           text: 'Keep it bright and simple with marigold decor and seats in partial shade.',
-          image: '',
+          image: '/images/wedding-venue/jimcorbett/infinity-resorts-jim-corbett/haldi.jpeg',
           label: 'Haldi in daylight',
           alt: 'Marigold haldi setup at Infinity Resorts, Jim Corbett',
         },
@@ -804,7 +804,7 @@ export const venues = [
           title: 'Pheras under open sky',
           meta: 'Main lawn · 250 seated or 400 floating',
           text: 'This is your Jim Corbett wedding lawn for 400 guests, counting those who stand and move around. For a fully seated ceremony, plan around 250.',
-          image: '',
+          image: '/images/wedding-venue/jimcorbett/infinity-resorts-jim-corbett/phere.jpeg',
           label: 'Pheras under open sky',
           alt: 'Mandap on the lawn at Infinity Resorts Jim Corbett',
         },
@@ -829,6 +829,7 @@ export const venues = [
       ctaText: 'Share your dates. We will find out the Infinity Resorts Corbett wedding cost and help plan your Infinity Resorts Jim Corbett wedding.',
     },
   },
+  
   {
     slug: 'taj-corbett-resort-and-spa-uttarakhand',
     citySlug: 'jim-corbett',
