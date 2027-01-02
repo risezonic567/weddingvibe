@@ -8,7 +8,7 @@ import { Shell } from '@/components/Site';
 import { site } from '@/data/site';
 
 const playfair = DM_Serif_Display({
-  variable: '--font-playfair', 
+  variable: '--font-playfair',
   subsets: ['latin'],
   weight: '400',
   style: ['normal', 'italic'],
@@ -20,7 +20,7 @@ export const metadata = { metadataBase: new URL('https://weddingsvibe.com'), tit
 const jsonLd = {
   '@context': 'https://schema.org',
   '@graph': [
-    {
+    { 
       '@type': 'LocalBusiness',
       '@id': 'https://weddingsvibe.com/#business',
       name: site.name,
@@ -54,12 +54,12 @@ const jsonLd = {
 };
 
 export default function RootLayout({ children }) {
-    return <html lang="en" className={`${playfair.variable} ${poppins.variable}`}>
-        <body id="top" suppressHydrationWarning>
-            <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
-            {/* <ForceReload /> */}
-            <Shell>{children}</Shell>
-        </body>
-        {process.env.NODE_ENV === 'production' && <GoogleAnalytics gaId="G-YCS8T6WYW5" />}
-    </html>;
+  return <html lang="en" className={`${playfair.variable} ${poppins.variable}`}>
+    <body id="top" suppressHydrationWarning>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
+      {/* <ForceReload /> */}
+      <Shell>{children}</Shell>
+    </body>
+    {process.env.NODE_ENV === 'production' && <GoogleAnalytics gaId="G-YCS8T6WYW5" />}
+  </html>;
 }
