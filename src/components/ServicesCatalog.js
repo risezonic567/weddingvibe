@@ -1,6 +1,13 @@
+'use client';
+
+import { useState } from 'react';
 import Link from 'next/link';
+import Image from 'next/image';
+import { Cormorant_Garamond } from 'next/font/google';
 import { services, faqs } from '@/data/content';
-import { ImageBox, EnquiryForm } from '@/components/Site';
+import { EnquiryForm } from '@/components/Site';
+
+const serif = Cormorant_Garamond({ subsets: ['latin'], weight: ['700'] });
 
 const serviceDescriptions = {
   decor: 'Mandap and stage design, floral work, entry setups, table styling and lighting. We start with your theme and the venue’s layout, then build around the space, so the decor suits the room instead of fighting it.',
@@ -26,213 +33,190 @@ const facilities = [
   ['One point of contact', 'Venue and services handled together.'],
 ];
 
-export default function ServicesCatalog({ activeSlug = null }) {
-  const visibleServices = activeSlug ? services.filter((service) => service.slug === activeSlug) : services;
+const included = [
+  'A design consultation and theme ideas',
+  'A written quote that lists every inclusion',
+  'Verified vendors, with past work you can look at',
+  'Setup and breakdown handled by our team',
+  'A coordinator available on the wedding day',
+];
+
+// Design wali photos. File na mile to service.image dikhegi.
+const photos = {
+  decor: '/images/service/decor/banner.jpeg',
+  'photography-film': '/images/service/photography/photography.jpeg',
+  'bridal-makeup': '/images/service/bridalmakeup/Realbride.jpeg',
+  catering: '/images/service/Catering/banner.jpeg',
+  'mehendi-artists': '/images/service/bridalmakeup/mehendi.jpeg',
+  'dj-music': '/images/service/Djmusic/Real%20dance%20floor.jpeg',
+};
+
+// Kis function mein kaunsi service highlight hogi
+const functions = {
+  All: null,
+  Mehendi: ['decor', 'photography-film', 'catering', 'mehendi-artists', 'dj-music'],
+  Haldi: ['decor', 'photography-film', 'catering', 'dj-music'],
+  Sangeet: ['decor', 'photography-film', 'catering', 'dj-music'],
+  'Wedding day': ['decor', 'photography-film', 'bridal-makeup', 'catering'],
+  Reception: ['decor', 'photography-film', 'bridal-makeup', 'catering', 'dj-music'],
+};
+
+const wrap = 'mx-auto w-full max-w-[1040px] px-5';
+const goldButton = 'inline-block rounded-full bg-[#cba75f] px-6 py-2.5 text-xs font-semibold !text-[#1f1b16]';
+const lineButton = 'inline-block rounded-full border border-[#1f1b16] bg-white px-5 py-2 text-xs font-semibold !text-[#1f1b16]';
+const box = 'rounded-[14px] border bg-white p-6 text-[#1f1b16]';
+
+function Arch({ slug, alt }) {
+  const fallback = services.find((s) => s.slug === slug)?.image;
+  const [src, setSrc] = useState(photos[slug] || fallback);
 
   return (
-    <div className="services-page">
-      <section className="service-hero">
-        <div className="wrap">
-          <p className="crumb">
-            <Link href="/">Home</Link> / <Link href="/services">Services</Link>
-            {activeSlug ? ` / ${visibleServices[0]?.name || ''}` : ''}
-          </p>
-          <h1>
-            {activeSlug
-              ? 'Everything your wedding needs, in one place.'
-              : 'Wedding Services in India, Handled by One Team'}
-          </h1>
-          {activeSlug ? (
-            <p>Decor, photography, makeup, catering and more. Book the venue and the team together, with one point of contact.</p>
-          ) : (
-            <>
-              <p>
-                Ask any couple how their planning began and the story is usually alike. A cousin
-                recommends a decorator, a friend knows a photographer, and someone else has a
-                caterer&apos;s number saved from another event. Within a week you&apos;re managing
-                five different chats, five different quotes and five different ideas of what
-                &quot;included&quot; means.
-              </p>
-              <p>
-                Weddings Vibe was set up to stop that. We bring wedding vendors in one place, and a
-                single planner coordinates all of them with you. You tell us the city, the date and
-                roughly what you want. We come back with options, written quotes and vendors whose
-                work we&apos;ve seen.
-              </p>
-            </>
-          )}
-          <Link className="btn" href="/contact">Get a free quote</Link>
+    <div className="relative aspect-[3/4] w-full overflow-hidden rounded-t-full rounded-b-[14px] border border-[#c4a05a] bg-[#e9dfca] outline outline-1 outline-offset-[6px] outline-[#c4a05a]">
+      <Image src={src} alt={alt} fill sizes="(max-width: 780px) 100vw, 400px" className="object-cover" onError={() => setSrc(fallback)} />
+    </div>
+  );
+}
+
+function Band({ title, tone = '', children }) {
+  const green = tone === 'green';
+  const bg = green ? 'bg-[#1e3d2b] text-[#f4efe2]' : tone === 'blush' ? 'bg-[#f8ebe2]' : '';
+
+  return (
+    <section className={`pb-11 pt-2 ${bg}`}>
+      <div className={wrap}>
+        <div aria-hidden="true" className="mb-2 mt-7 text-center tracking-[8px] text-[#c4a05a]">❖✿❖</div>
+        {title && <h2 className={`${serif.className} mb-4 text-center text-[30px] leading-tight ${green ? '!text-[#e8c98a]' : '!text-[#3a1a1f]'}`}>{title}</h2>}
+        {children}
+      </div>
+    </section>
+  );
+}
+
+export default function ServicesCatalog({ activeSlug = null }) {
+  const [activeFunction, setActiveFunction] = useState('All');
+  const visibleServices = activeSlug ? services.filter((s) => s.slug === activeSlug) : services;
+  const highlighted = functions[activeFunction];
+
+  return (
+    <div className="bg-[#fffaf4] text-sm leading-7 text-[#1f1b16]">
+      <section className="bg-[#501021] pb-10 pt-9 text-[#fffaf4]">
+        <div className={`${wrap} grid items-center gap-11 md:grid-cols-[1.2fr_1fr]`}>
+          <div>
+            <p className="text-[11px] font-semibold tracking-[3px] text-[#cba75f]"><Link href="/">HOME</Link> / <Link href="/services">SERVICES</Link></p>
+            <h1 className={`${serif.className} my-3 text-4xl leading-tight !text-[#e8c98a] sm:text-5xl`}>Wedding Services in India, Handled by One Team</h1>
+            <p>Ask any couple how their planning began and the story is usually alike. A cousin recommends a decorator, a friend knows a photographer, and someone else has a caterer’s number saved from another event. Within a week you’re managing five different chats, five different quotes and five different ideas of what “included” means.</p>
+            <p className="my-3">Weddings Vibe was set up to stop that. We bring wedding vendors in one place, and a single planner coordinates all of them with you. You tell us the city, the date and roughly what you want. We come back with options, written quotes and vendors whose work we’ve seen.</p>
+            <a className={goldButton} href="#quote">Get a free quote</a>
+          </div>
+          <div className="mx-auto w-full max-w-[300px] md:max-w-none"><Arch slug="decor" alt="Indian wedding decor and mandap" /></div>
         </div>
       </section>
 
-      <div className="service-chips">
-        <div className="wrap">
-          <Link className={`chip${activeSlug === null ? ' active' : ''}`} href="/services" aria-current={activeSlug === null ? 'page' : undefined}>
-            All services
-          </Link>
-          {services.map((service) => (
-            <Link
-              className={`chip${activeSlug === service.slug ? ' active' : ''}`}
-              href={`/services/${service.slug}`}
-              key={service.slug}
-              aria-current={activeSlug === service.slug ? 'page' : undefined}
-            >
-              {service.name}
-            </Link>
+      <Band title="Our wedding services">
+        <p className="text-center">Pick what you need, or ask for the lot. Each service has its own page with packages and past work.</p>
+        <p className="mb-2 mt-3 text-center font-bold">Which function are you planning?</p>
+        <div className="mb-7 flex flex-wrap justify-center gap-2">
+          {Object.keys(functions).map((name) => (
+            <button key={name} type="button" aria-pressed={activeFunction === name} onClick={() => setActiveFunction(name)}
+              className={`cursor-pointer rounded-full border border-[#eadfcb] px-4 py-1.5 text-xs font-medium ${activeFunction === name ? 'bg-[#0f2e17] text-white' : 'bg-white text-[#1f1b16]'}`}>
+              {name}
+            </button>
           ))}
         </div>
-      </div>
-
-      <section className="sec">
-        <div className="wrap">
-          <h2 className="h2">{activeSlug ? visibleServices[0]?.name : 'Our wedding services'}</h2>
-          <p className="sub">
-            Pick what you need, or ask for the lot. Each service has its own page with packages and past work.
-          </p>
-          <div className="grid service-grid">
-            {visibleServices.map((service) => (
-              <article className="card" key={service.slug}>
-                <ImageBox image={service.image} alt={service.name} />
-                <div className="cardbody">
-                  <h3>{service.name}</h3>
-                  <p>{activeSlug ? service.description : serviceDescriptions[service.slug]}</p>
-                  <div className="row">
-                    <strong>
-                      From ₹{service.from.toLocaleString('en-IN')}
-                      {service.slug === 'catering' ? ' / plate' : ''}
-                    </strong>
-                    <Link href={`/services/${service.slug}/details`}>View details</Link>
-                  </div>
-                </div>
-              </article>
-            ))}
-          </div>
+        <div className="grid gap-7 md:grid-cols-3">
+          {visibleServices.map((service, index) => (
+            <article key={service.slug} className={`text-center transition-opacity ${index % 3 === 1 ? 'md:mt-11' : ''} ${highlighted && !highlighted.includes(service.slug) ? 'opacity-30' : ''}`}>
+              <div className="mb-5"><Arch slug={service.slug} alt={service.name} /></div>
+              <h3 className="text-[17px] font-medium">{service.name}</h3>
+              <p>{serviceDescriptions[service.slug]}</p>
+              <strong className="my-1.5 block text-[#9a7428]">From ₹{service.from.toLocaleString('en-IN')}{service.slug === 'catering' ? ' / plate' : ''}</strong>
+              <Link className={lineButton} href={`/services/${service.slug}`}>View details</Link>
+            </article>
+          ))}
         </div>
-      </section>
+      </Band>
 
       {!activeSlug && (
         <>
-          <section className="sec">
-            <div className="wrap detail-split">
-              <ImageBox image={services[0].image} alt="Indian wedding decor and mandap" />
+          <Band tone="blush">
+            <div className="grid items-center gap-11 md:grid-cols-[1.2fr_1fr]">
               <div>
-                <p className="eyebrow">EXAMPLE: DECOR</p>
-                <h2 className="h2">What You Get With Every Service</h2>
-                <p className="sub">Each service page spells out what&apos;s included, so nothing surprises you later.</p>
-                {[
-                  'A design consultation and theme ideas',
-                  'A written quote that lists every inclusion',
-                  'Verified vendors, with past work you can look at',
-                  'Setup and breakdown handled by our team',
-                  'A coordinator available on the wedding day',
-                ].map((item) => <p className="tick" key={item}>{item}</p>)}
+                <h2 className={`${serif.className} mb-4 text-[30px] leading-tight !text-[#3a1a1f]`}>What You Get With Every Service</h2>
+                <p>Each service page spells out what’s included, so nothing surprises you later.</p>
+                <ul className="list-disc pl-5">{included.map((item) => <li key={item}>{item}</li>)}</ul>
               </div>
+              <div className="mx-auto w-full max-w-[300px] md:max-w-none"><Arch slug="decor" alt="Wedding decor setup" /></div>
             </div>
-          </section>
+          </Band>
 
-          <section className="sec">
-            <div className="wrap">
-              <h2 className="h2 center">Packages</h2>
-              <p className="sub center">
-                Every service comes in three levels. Pick the one that fits your budget and the size of your wedding, or tell us what you need and we&apos;ll customise it.
-              </p>
-              <div className="grid packages">
-                {services[0].packages.map((pack, index) => (
-                  <article className={`card package ${index === 1 ? 'popular' : ''}`} key={pack.name}>
-                    {index === 1 && <p className="eyebrow">MOST BOOKED</p>}
-                    <h3>{pack.name}</h3>
-                    <p>{packageDescriptions[pack.name]}</p>
-                    <p>From ₹{pack.price.toLocaleString('en-IN')}</p>
-                    {pack.inclusions.map((item) => <p className="tick" key={item}>{item}</p>)}
-                    <Link className="btn" href="/contact">Choose {pack.name}</Link>
-                  </article>
-                ))}
-              </div>
-              <p className="sub center">
-                Not sure which package suits you? Fill in the quote form or message us on WhatsApp.
-                We&apos;ll look at your city, date and guest count and suggest the right option.
-              </p>
-              <p className="sub center">
-                Prices shown are starting rates. Your final quote depends on your city, guest count
-                and the inclusions you choose, and it&apos;s always in writing before you pay.
-              </p>
-            </div>
-          </section>
-
-          <section className="sec facilities">
-            <div className="wrap">
-              <h2 className="h2">Facilities That Make Booking Easy</h2>
-              <div className="grid facility-grid">
-                {facilities.map(([title, description]) => (
-                  <article className="card" key={title}>
-                    <h3>{title}</h3>
-                    <p>{description}</p>
-                  </article>
-                ))}
-              </div>
-            </div>
-          </section>
-
-          <section className="sec">
-            <div className="wrap">
-              <h2 className="h2">Our Work</h2>
-              <p className="sub">A look at recent weddings and setups.</p>
-              <div className="portfolio">
-                {[services[0].image, services[1].image, services[2].image, services[4].image].map((image) => (
-                  <ImageBox image={image} key={image} />
-                ))}
-              </div>
-            </div>
-          </section>
-
-          <section className="sec">
-            <div className="wrap narrow">
-              <h2 className="h2">Why Couples Book Wedding Decor, Photography and Catering Services Together</h2>
-              <p>
-                Decor, photography and catering depend on each other more than people expect. The
-                decorator&apos;s lighting changes how photos turn out. The caterer&apos;s counters
-                need floor space the decor plan must leave free. When one team coordinates all
-                three, those clashes get fixed on paper instead of on the wedding day. That&apos;s
-                the reason we plan wedding decor, photography and catering services together, and
-                it&apos;s also why many couples save money, since fewer last-minute changes means
-                fewer extra charges.
-              </p>
-            </div>
-          </section>
-
-          <section className="sec">
-            <div className="wrap narrow">
-              <h2 className="h2">Wedding Services Across India</h2>
-              <p>
-                We work with couples across India, from city weddings to destination celebrations.
-                Tell us where you&apos;re getting married and we&apos;ll suggest vendors who already
-                know the venue.
-              </p>
-            </div>
-          </section>
-
-          <section className="sec">
-            <div className="wrap narrow">
-              <h2 className="h2">Frequently Asked Questions</h2>
-              {faqs.slice(0, 4).map(([question, answer]) => (
-                <details className="faq" key={question}>
-                  <summary>{question}</summary>
-                  <p>{answer}</p>
-                </details>
+          <Band title="Packages">
+            <p className="text-center">Every service comes in three levels. Pick the one that fits your budget and the size of your wedding, or tell us what you need and we’ll customise it.</p>
+            <div className="my-5 grid gap-7 md:grid-cols-3">
+              {services[0].packages.map((pack, index) => (
+                <article key={pack.name} className={`${box} ${index === 1 ? 'border-2 border-[#7a1f38]' : 'border-[#eadfcb]'}`}>
+                  <h3 className={`${serif.className} text-2xl`}>{pack.name}</h3>
+                  {index === 1 && <p className="text-[11px] font-semibold tracking-[3px] text-[#9a7428]">MOST BOOKED</p>}
+                  <p>{packageDescriptions[pack.name]}</p>
+                  <p className="font-bold">From ₹{pack.price.toLocaleString('en-IN')}</p>
+                  <ul className="mb-3 list-disc pl-5">{pack.inclusions.map((item) => <li key={item}>{item}</li>)}</ul>
+                  <Link className={lineButton} href="/contact">Choose {pack.name}</Link>
+                </article>
               ))}
             </div>
-          </section>
+            <p className="text-center">Not sure which package suits you? Fill in the quote form or message us on WhatsApp. We’ll look at your city, date and guest count and suggest the right option.</p>
+            <p className="text-center">Prices shown are starting rates. Your final quote depends on your city, guest count and the inclusions you choose, and it’s always in writing before you pay.</p>
+          </Band>
 
-          <section className="sec service-enquiry">
-            <div className="wrap detail-split">
+          <Band title="Facilities That Make Booking Easy" tone="green">
+            <div className="grid gap-7 md:grid-cols-3">
+              {facilities.map(([title, text]) => (
+                <article key={title} className={`${box} border-[#eadfcb]`}>
+                  <h3 className={`${serif.className} text-2xl`}>{title}</h3>
+                  <p>{text}</p>
+                </article>
+              ))}
+            </div>
+          </Band>
+
+          <Band title="Our Work">
+            <p className="text-center">A look at recent weddings and setups.</p>
+            <div className="mt-6 grid gap-7 sm:grid-cols-3">
+              {['decor', 'bridal-makeup', 'mehendi-artists'].map((slug) => <Arch key={slug} slug={slug} alt="Weddings Vibe work" />)}
+            </div>
+          </Band>
+
+          <Band title="Why Couples Book Wedding Decor, Photography and Catering Services Together" tone="blush">
+            <p>Decor, photography and catering depend on each other more than people expect. The decorator’s lighting changes how photos turn out. The caterer’s counters need floor space the decor plan must leave free. When one team coordinates all three, those clashes get fixed on paper instead of on the wedding day. That’s the reason we plan wedding decor, photography and catering services together, and it’s also why many couples save money, since fewer last-minute changes means fewer extra charges.</p>
+          </Band>
+
+          <Band title="Wedding Services Across India">
+            <p className="text-center">We work with couples across India, from city weddings to destination celebrations. Tell us where you’re getting married and we’ll suggest vendors who already know the venue.</p>
+          </Band>
+
+          <Band title="Frequently Asked Questions" tone="blush">
+            {faqs.slice(0, 4).map(([question, answer]) => (
+              <details key={question} className="group mb-2.5 rounded-[14px] border border-[#eadfcb] bg-white px-5 py-4">
+                <summary className="flex cursor-pointer list-none justify-between gap-3 font-medium [&::-webkit-details-marker]:hidden">
+                  {question}
+                  <span aria-hidden="true" className="grid h-[22px] w-[22px] flex-none place-items-center rounded-full bg-[#cba75f] leading-none">
+                    <span className="group-open:hidden">+</span><span className="hidden group-open:inline">−</span>
+                  </span>
+                </summary>
+                <p>{answer}</p>
+              </details>
+            ))}
+          </Band>
+
+          <Band>
+            <div id="quote" className="grid items-center gap-11 md:grid-cols-[1.2fr_1fr]">
               <div>
-                <h2 className="h2">Get a Free Quote</h2>
-                <p className="sub">Tell us what you need and we&apos;ll call you back with options and prices.</p>
-                <a className="btn" href="https://wa.me/919266730494">Chat on WhatsApp</a>
+                <h2 className={`${serif.className} mb-4 text-[30px] leading-tight !text-[#3a1a1f]`}>Get a Free Quote</h2>
+                <p className="mb-3">Tell us what you need and we’ll call you back with options and prices.</p>
+                <a className={lineButton} href="https://wa.me/919266730494">Chat on WhatsApp</a>
               </div>
               <EnquiryForm type="service" subject="Request a service quote" />
             </div>
-          </section>
+          </Band>
         </>
       )}
     </div>
