@@ -312,6 +312,100 @@ export const venues = [
       title: 'The Den Corbett Jim Corbett Wedding Venue | Weddings Vibe',
       description: 'Host an intimate wilderness wedding for 100 to 350 guests at The Den Corbett in Chilkiya Range, featuring Bijrani and Dhikala lawns and 54 rooms.',
     },
+    schema: {
+      '@context': 'https://schema.org',
+      '@graph': [
+        {
+          '@type': 'WebPage',
+          '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-den-corbett/#webpage',
+          url: 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-den-corbett',
+          name: 'The Den Corbett Wedding Venue',
+          description: 'Explore The Den Corbett, a forest-side wedding resort near the Kosi River in Jim Corbett, offering beautiful lawns, accommodation and destination wedding facilities.',
+          isPartOf: { '@id': 'https://weddingsvibe.com/#website' },
+          breadcrumb: { '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-den-corbett/#breadcrumb' },
+          mainEntity: { '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-den-corbett/#venue' },
+          inLanguage: 'en-IN',
+        },
+        {
+          '@type': 'WebSite',
+          '@id': 'https://weddingsvibe.com/#website',
+          url: 'https://weddingsvibe.com/',
+          name: 'Weddings Vibe',
+          inLanguage: 'en-IN',
+        },
+        {
+          '@type': 'BreadcrumbList',
+          '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-den-corbett/#breadcrumb',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://weddingsvibe.com/' },
+            { '@type': 'ListItem', position: 2, name: 'Wedding Venues', item: 'https://weddingsvibe.com/wedding-venues' },
+            { '@type': 'ListItem', position: 3, name: 'Jim Corbett', item: 'https://weddingsvibe.com/wedding-venues/jim-corbett' },
+            { '@type': 'ListItem', position: 4, name: 'The Den Corbett', item: 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-den-corbett' },
+          ],
+        },
+        {
+          '@type': ['EventVenue', 'LocalBusiness'],
+          '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-den-corbett/#venue',
+          name: 'The Den Corbett',
+          description: 'A destination wedding resort near the Kosi River in Jim Corbett, surrounded by forest landscapes and offering lawns, indoor event space and guest accommodation.',
+          address: {
+            '@type': 'PostalAddress',
+            addressLocality: 'Kumeriya',
+            addressRegion: 'Uttarakhand',
+            addressCountry: 'IN',
+          },
+          maximumAttendeeCapacity: 350,
+          numberOfRooms: 54,
+          amenityFeature: [
+            { '@type': 'LocationFeatureSpecification', name: 'Dhikala Lawn', value: true },
+            { '@type': 'LocationFeatureSpecification', name: 'Bijrani Lawn', value: true },
+            { '@type': 'LocationFeatureSpecification', name: 'Kosi Hall', value: true },
+            { '@type': 'LocationFeatureSpecification', name: 'Swimming Pool', value: true },
+            { '@type': 'LocationFeatureSpecification', name: 'Guest Accommodation', value: true },
+          ],
+          priceRange: 'Weddings starting from INR 10,00,000 for 100 guests',
+          currenciesAccepted: 'INR',
+        },
+        {
+          '@type': 'FAQPage',
+          '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-den-corbett/#faq',
+          mainEntity: [
+            {
+              '@type': 'Question',
+              name: 'How many guests fit at The Den Corbett?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'The Den Corbett suits weddings of approximately 100 to 350 guests. Each lawn is listed for 150 seated or 350 floating guests, while Kosi Hall accommodates 100 seated or 150 floating guests. Confirm the seating layout according to your final guest count.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'What does a wedding at The Den Corbett cost?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Weddings at The Den Corbett start from Rs 10 Lakh for 100 guests. The final quote depends on the wedding date, accommodation, meals, decor and number of functions. Taxes should be confirmed separately.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'Can we bring our pet to The Den Corbett?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'Yes, The Den Corbett welcomes pets in guest rooms without an additional accommodation charge. Pets are not permitted in the Spices of Corbett restaurant, the main swimming pool or inside the national park.',
+              },
+            },
+            {
+              '@type': 'Question',
+              name: 'How do guests get to The Den Corbett?',
+              acceptedAnswer: {
+                '@type': 'Answer',
+                text: 'The Den Corbett is located in Kumeriya on Ranikhet Road. Guests can travel by train to Ramnagar and continue by road. Pantnagar is the nearest airport, and guests travelling from Delhi can also reach the resort by road. Group transfers can be arranged in advance.',
+              },
+            },
+          ],
+        },
+      ],
+    },
     story: {
       title: 'The Den Corbett Wedding Venue',
       intro: 'A wedding resort near the Kosi River in Jim Corbett, with forest around you and your whole family in one place.',
@@ -371,97 +465,192 @@ export const venues = [
     },
   },
 
-  {
-    slug: 'golden-tusk',
-    citySlug: 'jim-corbett',
-    name: 'Golden Tusk',
-    location: 'Village Dhela, Ramnagar, Jim Corbett, Uttarakhand',
-    capacity: '30 - 800 guests',
-    startingPrice: 10,
-    startingPriceGuests: 30,
-    priceIncludes: [
-      'Expansive outdoor lawns and four versatile indoor halls',
-      'Luxury suites and villas on site (47 to 68)',
-      'Serene countryside backdrop near Dhela gate',
-    ],
-    spaces: [
-      'Lawns (up to 600 seated, 800 floating)',
-      'Hive 1&2 (up to 200 seated, 400 floating)',
-      'Rendezvous (up to 150 seated, 250 floating)',
-      'Buzz (up to 40 seated, 80 floating)',
-      'Mini Hive (up to 30 seated, 50 floating)',
-    ],
-    images: [
-      '/images/jimcorbett/goldentusk/457374e1-6a79-4b84-a6c6-f45e784cf36c.webp',
-      '/images/jimcorbett/goldentusk/4b567363-9f03-4c2a-bdfa-9b639df26c75.webp',
-      '/images/jimcorbett/goldentusk/97f29e5a-d4d9-48c0-8c33-aa71aeacd617.webp',
-      '/images/jimcorbett/goldentusk/d6d08f89-3490-4484-afd6-98558b68e5d3.webp',
-      '/images/jimcorbett/goldentusk/d6d08f89-3490-4484-afd6-98558b68e5d3_compressed.webp',
-    ],
-    meta: {
-      title: 'Golden Tusk Jim Corbett Wedding Venue | Weddings Vibe',
-      description: 'Celebrate your destination wedding at Golden Tusk in Ramnagar, Jim Corbett. Suits 30 to 800 guests with sprawling lawns, multiple halls, and 68 rooms.',
-    },
-    story: {
-      title: 'Golden Tusk Wedding Venue in Jim Corbett',
-      intro: 'A wedding resort in Dhela, near Ramnagar, with room for a 30-guest ceremony or an 800-guest celebration.',
-      facts: '30–800 guests · 47–68 rooms · From Rs 10 Lakh',
-      heroAlt: 'Golden Tusk wedding resort lawns in Dhela, Jim Corbett',
-      functionsTitle: 'Pick a space for every ritual',
-      functionsIntro: 'Golden Tusk has lawns and several indoor spaces, so each function can match its guest list. Weddings Vibe suggests this plan as a starting point.',
-      functions: [
-        {
-          title: 'Mehendi with your closest people',
-          meta: 'Buzz or Mini Hive · 30 to 40 seated',
-          text: 'Mehendi takes time, so choose a cosy room where cousins can sit, talk and let the designs dry. Buzz holds up to 80 floating guests and Mini Hive up to 50.',
-          image: '/images/wedding-venue/jimcorbett/golden-tusk/pexels-tanish-mehta-286672532-21207382.jpg.jpeg',
-          label: 'Mehendi with your closest people',
-          alt: 'Indoor mehendi seating at Golden Tusk Jim Corbett',
-        },
-        {
-          title: 'Haldi with space to play',
-          meta: 'Hive 1 & 2 or a section of the lawns',
-          text: 'Keep it indoors for comfort, or step out for daylight photos. Hive 1 & 2 are listed for 200 seated or 400 floating guests.',
-          image: '/images/wedding-venue/jimcorbett/golden-tusk/pexels-mahadi01-33786303.jpg.jpeg',
-          label: 'Haldi with space to play',
-          alt: 'Haldi decor for a wedding at Golden Tusk',
-        },
-        {
-          title: 'A sangeet that fills the floor',
-          meta: 'Rendezvous · 150 seated, 250 floating',
-          text: 'Plan the stage, dance floor and dinner counters together, so family performances have a clear view. For a bigger list, ask about Hive 1 & 2.',
-          image: '/images/wedding-venue/jimcorbett/golden-tusk/pexels-montage-art-media-3910955-6704921.jpg.jpeg',
-          label: 'A sangeet that fills the floor',
-          alt: 'Sangeet stage setup in Rendezvous hall at Golden Tusk',
-        },
-        {
-          title: 'Pheras and reception on the lawns',
-          meta: 'Lawns · up to 600 seated, 800 floating',
-          text: 'Large guest lists belong here. Set the mandap where elders can see the rituals, and keep dinner a short walk away.',
-          image: '/images/wedding-venue/jimcorbett/golden-tusk/pexels-zephyrevents-32866210.jpg.jpeg',
-          label: 'Pheras and reception on the lawns',
-          alt: 'Wedding mandap on the lawn at Golden Tusk Resort Corbett',
-        },
-      ],
-      knowTitle: 'Settle these before booking',
-      know: [
-        ['Menu', 'Ask for veg and non-veg per-plate quotes in writing, with taxes shown separately. Book a tasting for your main dinner.'],
-        ['Music', 'Listings show an in-house DJ, with outside DJs also permitted. Confirm charges and the cut-off time for your dates.'],
-        ['Rooms', 'Share your outstation guest count early. Check-in is listed from 2 PM and check-out until 11 AM, so plan the first lunch around arrivals.'],
-        ['Pets', 'Travel listings say pets are not allowed. Ask the resort before you plan around a furry family member.'],
-      ],
-      faqTitle: 'Golden Tusk wedding FAQs',
-      faqs: [
-        ['Can Golden Tusk host both small and large weddings?', 'Yes. Listed spaces range from Mini Hive for 30 seated guests to lawns for 600 seated or 800 floating.'],
-        ['What budget should we plan?', 'Weddings at Golden Tusk start from Rs 10 Lakh. Your total depends on guest count, date, rooms, menu and decor.'],
-        ['How far is it from Ramnagar station?', 'The resort is in Village Dhela, about 12 km from Ramnagar station. Arrange pickups for guests arriving by train.'],
-        ['Can guests stay at the venue?', 'Yes. The resort has suites and villas on site. Ask for a room-wise list before you assign families.'],
-      ],
-      ctaTitle: 'Planning a date at Golden Tusk?',
-      ctaText: 'Send Weddings Vibe your date, guest count and number of functions. Our planning team will get in touch with options.',
-    },
+ {
+  slug: 'golden-tusk',
+  citySlug: 'jim-corbett',
+  name: 'Golden Tusk',
+  location: 'Village Dhela, Ramnagar, Jim Corbett, Uttarakhand',
+  capacity: '30 - 800 guests',
+  startingPrice: 10,
+  startingPriceGuests: 30,
+  priceIncludes: [
+    'Expansive outdoor lawns and four versatile indoor halls',
+    'Luxury suites and villas on site (47 to 68)',
+    'Serene countryside backdrop near Dhela gate',
+  ],
+  spaces: [
+    'Lawns (up to 600 seated, 800 floating)',
+    'Hive 1&2 (up to 200 seated, 400 floating)',
+    'Rendezvous (up to 150 seated, 250 floating)',
+    'Buzz (up to 40 seated, 80 floating)',
+    'Mini Hive (up to 30 seated, 50 floating)',
+  ],
+  images: [
+    '/images/jimcorbett/goldentusk/457374e1-6a79-4b84-a6c6-f45e784cf36c.webp',
+    '/images/jimcorbett/goldentusk/4b567363-9f03-4c2a-bdfa-9b639df26c75.webp',
+    '/images/jimcorbett/goldentusk/97f29e5a-d4d9-48c0-8c33-aa71aeacd617.webp',
+    '/images/jimcorbett/goldentusk/d6d08f89-3490-4484-afd6-98558b68e5d3.webp',
+    '/images/jimcorbett/goldentusk/d6d08f89-3490-4484-afd6-98558b68e5d3_compressed.webp',
+  ],
+  meta: {
+    title: 'Golden Tusk Jim Corbett Wedding Venue | Weddings Vibe',
+    description: 'Celebrate your destination wedding at Golden Tusk in Ramnagar, Jim Corbett. Suits 30 to 800 guests with sprawling lawns, multiple halls, and 68 rooms.',
   },
-
+  schema: {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'WebSite',
+        '@id': 'https://weddingsvibe.com/#website',
+        url: 'https://weddingsvibe.com/',
+        name: 'Weddings Vibe',
+        inLanguage: 'en-IN',
+      },
+      {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-golden-tusk/#webpage',
+        url: 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-golden-tusk',
+        name: 'Golden Tusk Jim Corbett Wedding Venue | Weddings Vibe',
+        description: 'Plan a riverside wedding at The Golden Tusk, Dhela. See lawns, guest capacity, food and decor rules, then check your date with Weddings Vibe.',
+        isPartOf: { '@id': 'https://weddingsvibe.com/#website' },
+        breadcrumb: { '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-golden-tusk/#breadcrumb' },
+        mainEntity: { '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-golden-tusk/#venue' },
+        inLanguage: 'en-IN',
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-golden-tusk/#breadcrumb',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://weddingsvibe.com/' },
+          { '@type': 'ListItem', position: 2, name: 'Wedding Venues', item: 'https://weddingsvibe.com/wedding-venues' },
+          { '@type': 'ListItem', position: 3, name: 'Jim Corbett', item: 'https://weddingsvibe.com/wedding-venues/jim-corbett' },
+          { '@type': 'ListItem', position: 4, name: 'The Golden Tusk', item: 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-golden-tusk' },
+        ],
+      },
+      {
+        '@type': ['EventVenue', 'LocalBusiness'],
+        '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-golden-tusk/#venue',
+        name: 'The Golden Tusk',
+        description: 'A riverside wedding resort in Dhela, Jim Corbett, offering multiple lawns, indoor event spaces, accommodation options and destination wedding facilities.',
+        address: {
+          '@type': 'PostalAddress',
+          addressLocality: 'Dhela',
+          addressRegion: 'Uttarakhand',
+          addressCountry: 'IN',
+        },
+        maximumAttendeeCapacity: 250,
+        amenityFeature: [
+          { '@type': 'LocationFeatureSpecification', name: 'Bamboo Lawn', value: true },
+          { '@type': 'LocationFeatureSpecification', name: 'Kalpvirksha Lawn', value: true },
+          { '@type': 'LocationFeatureSpecification', name: 'Cycas Lawn', value: true },
+          { '@type': 'LocationFeatureSpecification', name: 'Plumeria Lawn', value: true },
+          { '@type': 'LocationFeatureSpecification', name: 'Kachnaar Lawn', value: true },
+          { '@type': 'LocationFeatureSpecification', name: 'Indoor Hive Event Space', value: true },
+          { '@type': 'LocationFeatureSpecification', name: 'Infinity Swimming Pool', value: true },
+          { '@type': 'LocationFeatureSpecification', name: 'Luxury Tents and Villas', value: true },
+        ],
+        priceRange: 'Wedding packages starting from INR 10,00,000',
+        currenciesAccepted: 'INR',
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-golden-tusk/#faq',
+        mainEntity: [
+          {
+            '@type': 'Question',
+            name: 'How many guests can The Golden Tusk host for a wedding?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'The Golden Tusk suits wedding gatherings of approximately 50 to 250 guests. Plumeria Lawn can accommodate up to 250 guests, while smaller lawns are suitable for functions of around 100 guests.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'What will a wedding at The Golden Tusk cost?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'The wedding cost depends on the event dates, number of rooms, meals, decor and number of functions. Couples can share their guest count and requirements with Weddings Vibe to request an itemised quotation with taxes shown separately.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Can we book the whole resort?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'The Golden Tusk offers exclusive property bookings for weddings. Couples should confirm the minimum room requirement and minimum number of nights directly before finalising their booking.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'How will guests reach The Golden Tusk?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'The Golden Tusk is located in Dhela village near Ramnagar, Uttarakhand. Guests can travel by train to Ramnagar, fly to Pantnagar or drive from Delhi NCR. Group transfers can be arranged in advance.',
+            },
+          },
+        ],
+      },
+    ],
+  },
+  story: {
+    title: 'Golden Tusk Wedding Venue in Jim Corbett',
+    intro: 'A wedding resort in Dhela, near Ramnagar, with room for a 30-guest ceremony or an 800-guest celebration.',
+    facts: '30–800 guests · 47–68 rooms · From Rs 10 Lakh',
+    heroAlt: 'Golden Tusk wedding resort lawns in Dhela, Jim Corbett',
+    functionsTitle: 'Pick a space for every ritual',
+    functionsIntro: 'Golden Tusk has lawns and several indoor spaces, so each function can match its guest list. Weddings Vibe suggests this plan as a starting point.',
+    functions: [
+      {
+        title: 'Mehendi with your closest people',
+        meta: 'Buzz or Mini Hive · 30 to 40 seated',
+        text: 'Mehendi takes time, so choose a cosy room where cousins can sit, talk and let the designs dry. Buzz holds up to 80 floating guests and Mini Hive up to 50.',
+        image: '/images/wedding-venue/jimcorbett/golden-tusk/pexels-tanish-mehta-286672532-21207382.jpg.jpeg',
+        label: 'Mehendi with your closest people',
+        alt: 'Indoor mehendi seating at Golden Tusk Jim Corbett',
+      },
+      {
+        title: 'Haldi with space to play',
+        meta: 'Hive 1 & 2 or a section of the lawns',
+        text: 'Keep it indoors for comfort, or step out for daylight photos. Hive 1 & 2 are listed for 200 seated or 400 floating guests.',
+        image: '/images/wedding-venue/jimcorbett/golden-tusk/pexels-mahadi01-33786303.jpg.jpeg',
+        label: 'Haldi with space to play',
+        alt: 'Haldi decor for a wedding at Golden Tusk',
+      },
+      {
+        title: 'A sangeet that fills the floor',
+        meta: 'Rendezvous · 150 seated, 250 floating',
+        text: 'Plan the stage, dance floor and dinner counters together, so family performances have a clear view. For a bigger list, ask about Hive 1 & 2.',
+        image: '/images/wedding-venue/jimcorbett/golden-tusk/pexels-montage-art-media-3910955-6704921.jpg.jpeg',
+        label: 'A sangeet that fills the floor',
+        alt: 'Sangeet stage setup in Rendezvous hall at Golden Tusk',
+      },
+      {
+        title: 'Pheras and reception on the lawns',
+        meta: 'Lawns · up to 600 seated, 800 floating',
+        text: 'Large guest lists belong here. Set the mandap where elders can see the rituals, and keep dinner a short walk away.',
+        image: '/images/wedding-venue/jimcorbett/golden-tusk/pexels-zephyrevents-32866210.jpg.jpeg',
+        label: 'Pheras and reception on the lawns',
+        alt: 'Wedding mandap on the lawn at Golden Tusk Resort Corbett',
+      },
+    ],
+    knowTitle: 'Settle these before booking',
+    know: [
+      ['Menu', 'Ask for veg and non-veg per-plate quotes in writing, with taxes shown separately. Book a tasting for your main dinner.'],
+      ['Music', 'Listings show an in-house DJ, with outside DJs also permitted. Confirm charges and the cut-off time for your dates.'],
+      ['Rooms', 'Share your outstation guest count early. Check-in is listed from 2 PM and check-out until 11 AM, so plan the first lunch around arrivals.'],
+      ['Pets', 'Travel listings say pets are not allowed. Ask the resort before you plan around a furry family member.'],
+    ],
+    faqTitle: 'Golden Tusk wedding FAQs',
+    faqs: [
+      ['Can Golden Tusk host both small and large weddings?', 'Yes. Listed spaces range from Mini Hive for 30 seated guests to lawns for 600 seated or 800 floating.'],
+      ['What budget should we plan?', 'Weddings at Golden Tusk start from Rs 10 Lakh. Your total depends on guest count, date, rooms, menu and decor.'],
+      ['How far is it from Ramnagar station?', 'The resort is in Village Dhela, about 12 km from Ramnagar station. Arrange pickups for guests arriving by train.'],
+      ['Can guests stay at the venue?', 'Yes. The resort has suites and villas on site. Ask for a room-wise list before you assign families.'],
+    ],
+    ctaTitle: 'Planning a date at Golden Tusk?',
+    ctaText: 'Send Weddings Vibe your date, guest count and number of functions. Our planning team will get in touch with options.',
+  },
+},
   {
     slug: 'lemon-tree-jim-corbett',
     citySlug: 'jim-corbett',
@@ -490,6 +679,148 @@ export const venues = [
     meta: {
       title: 'Lemon Tree Jim Corbett Wedding Venue | Weddings Vibe',
       description: 'Plan a vibrant celebration for 100 to 550 guests at Lemon Tree Premier, Jim Corbett, offering indoor banquet halls and 68 rooms near Mohaan.',
+    },schema:{
+       "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://weddingsvibe.com/#website",
+      "url": "https://weddingsvibe.com/",
+      "name": "Weddings Vibe",
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://weddingsvibe.com/wedding-venues/jim-corbett/lemon-tree-premier/#webpage",
+      "url": "https://weddingsvibe.com/wedding-venues/jim-corbett/lemon-tree-premier",
+      "name": "Lemon Tree Premier Jim Corbett Wedding | Weddings Vibe",
+      "description": "Explore lawn and hall spaces, rooms and booking points for a wedding at Lemon Tree Premier, Mohaan. Ask Weddings Vibe to check your date.",
+      "isPartOf": {
+        "@id": "https://weddingsvibe.com/#website"
+      },
+      "breadcrumb": {
+        "@id": "https://weddingsvibe.com/wedding-venues/jim-corbett/lemon-tree-premier/#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://weddingsvibe.com/wedding-venues/jim-corbett/lemon-tree-premier/#venue"
+      },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://weddingsvibe.com/wedding-venues/jim-corbett/lemon-tree-premier/#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://weddingsvibe.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Wedding Venues",
+          "item": "https://weddingsvibe.com/wedding-venues"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Jim Corbett",
+          "item": "https://weddingsvibe.com/wedding-venues/jim-corbett"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Lemon Tree Premier Jim Corbett",
+          "item": "https://weddingsvibe.com/wedding-venues/jim-corbett/lemon-tree-premier"
+        }
+      ]
+    },
+    {
+      "@type": [
+        "EventVenue",
+        "LocalBusiness"
+      ],
+      "@id": "https://weddingsvibe.com/wedding-venues/jim-corbett/lemon-tree-premier/#venue",
+      "name": "Lemon Tree Premier, Corbett",
+      "description": "A destination wedding resort in Mohaan, Jim Corbett, near the Kosi River, featuring open lawns, indoor banquet facilities and guest accommodation.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Mohaan",
+        "addressRegion": "Uttarakhand",
+        "addressCountry": "IN"
+      },
+      "numberOfRooms": 68,
+      "maximumAttendeeCapacity": 550,
+      "amenityFeature": [
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Open Wedding Lawns",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Tangerine Banquet Hall",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Swimming Pool",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Indoor Event Space",
+          "value": true
+        },
+        {
+          "@type": "LocationFeatureSpecification",
+          "name": "Outdoor Event Space",
+          "value": true
+        }
+      ],
+      "priceRange": "Wedding packages starting from INR 10,00,000",
+      "currenciesAccepted": "INR"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://weddingsvibe.com/wedding-venues/jim-corbett/lemon-tree-premier/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Will 300 people fit indoors at Lemon Tree Premier Jim Corbett?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The Tangerine banquet hall accommodates approximately 300 guests. The actual capacity may be lower depending on the stage, dance floor and seating or dining arrangement. Request a layout from the hotel before confirming."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the Lemon Tree Premier Corbett wedding cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The wedding cost depends on the event dates, guest count, accommodation, meals, decor and number of functions. Share your dates and requirements with Weddings Vibe to request an itemised quotation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What other wedding resorts can we visit near Lemon Tree Premier Jim Corbett?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can also explore The Den Corbett and The Golden Tusk in the Jim Corbett region. Visiting these properties together can help you compare wedding spaces, accommodation and facilities."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do outstation guests reach Lemon Tree Premier Jim Corbett?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Guests can travel by train to Ramnagar or fly to Pantnagar Airport and continue by road. Group pickups can be planned according to train and flight arrival times."
+          }
+        }
+      ]
+    }
+  ]
     },
     story: {
       title: 'Lemon Tree Jim Corbett Wedding Venue',
@@ -582,6 +913,166 @@ export const venues = [
     meta: {
       title: 'Acorn Hideaway Jim Corbett Wedding Venue | Weddings Vibe',
       description: 'Exchange vows amidst nature at Acorn Hideaway in Ramnagar, Jim Corbett. Well-suited for 65 to 500 guests with a large lawn and poolside setting.',
+    },schema:{
+      schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      publisher: {
+        '@id': 'https://weddingsvibe.com/#organization',
+      },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://weddingsvibe.com/#organization',
+      name: 'Weddings Vibe',
+      url: 'https://weddingsvibe.com/',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/acorn-hideaway-jim-corbett/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jim-corbett/acorn-hideaway-jim-corbett',
+      name: 'Acorn Hideaway Jim Corbett Wedding | Weddings Vibe',
+      description: 'Plan a close-knit wedding at Acorn Hideaway, Ramnagar. See lawn and poolside spaces, booking points and get help from Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/acorn-hideaway-jim-corbett/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/acorn-hideaway-jim-corbett/#venue',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/acorn-hideaway-jim-corbett/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jim Corbett Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/jim-corbett',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Acorn Hideaway Jim Corbett Wedding',
+          item: 'https://weddingsvibe.com/wedding-venues/jim-corbett/acorn-hideaway-jim-corbett',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/acorn-hideaway-jim-corbett/#venue',
+      name: 'Acorn Hideaway',
+      description: 'Acorn Hideaway is a wedding resort on Dhela Road in Ramnagar, near Jim Corbett National Park. The venue offers a main lawn, a second lawn, a poolside lawn and a conference hall, along with rooms, suites and luxury tents.',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Dhela Road, Sawal Deh Village',
+        addressLocality: 'Ramnagar',
+        addressRegion: 'Uttarakhand',
+        addressCountry: 'IN',
+      },
+      priceRange: 'Starting from INR 10,00,000',
+      maximumAttendeeCapacity: 250,
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Main wedding lawn',
+          value: 'Capacity up to 250 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Pool lawn',
+          value: 'Approximately 60 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Conference hall',
+          value: 'Approximately 150 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Second lawn',
+          value: 'Approximately 150 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Accommodation',
+          value: 'Suites, rooms and luxury tents',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'In-house catering',
+          value: true,
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/acorn-hideaway-jim-corbett/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Acorn Hideaway resort wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The wedding cost depends on your dates, room nights, plates and decor. Ask for every item separately so you can adjust the budget according to your priorities.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can it work as a Corbett wedding venue for 250 guests?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, the main lawn is listed for up to 250 guests. For a guest list under 150, the venue also offers a choice of smaller spaces.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a good poolside mehendi resort in Jim Corbett?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It has a pool lawn for an intimate gathering. Check the pool safety arrangements if young children are attending.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How will guests find the resort?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort is on Dhela Road in Sawal Deh village, Ramnagar. Ramnagar is the handy railway station and Pantnagar is the nearest airport.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Acorn Hideaway with Lemon Tree Premier, The Golden Tusk and other Jim Corbett wedding resorts.',
+          },
+        },
+      ],
+    },
+  ],
+},
     },
     story: {
       title: 'Acorn Hideaway Jim Corbett Wedding Venue',
@@ -677,6 +1168,178 @@ export const venues = [
       title: 'The Banyan Retreat Jim Corbett Wedding Venue | Weddings Vibe',
       description: 'Host a multi-function destination wedding for 80 to 400 guests at The Banyan Retreat, Ramnagar, featuring up to 140 rooms and five event venues.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      publisher: {
+        '@id': 'https://weddingsvibe.com/#organization',
+      },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://weddingsvibe.com/#organization',
+      name: 'Weddings Vibe',
+      url: 'https://weddingsvibe.com/',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-banyan-retreat/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-banyan-retreat',
+      name: 'The Banyan Retreat Jim Corbett Wedding | Weddings Vibe',
+      description: 'Plan a Banyan Retreat Jim Corbett wedding in Chhoi. See lawns, rooms and booking points, then check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-banyan-retreat/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-banyan-retreat/#venue',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-banyan-retreat/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jim Corbett Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/jim-corbett',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'The Banyan Retreat Jim Corbett Wedding',
+          item: 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-banyan-retreat',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-banyan-retreat/#venue',
+      name: 'The Banyan Retreat',
+      description: 'The Banyan Retreat is a wedding resort in Chhoi, Jim Corbett, near Hanuman Dham. It offers multiple wedding spaces, including Elephant Lawn, Sunbird Lawn, Ficus Courtyard, Pilkhan Lawn and Amber Conference Hall, along with 140 rooms.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Chhoi, Ramnagar',
+        addressRegion: 'Uttarakhand',
+        addressCountry: 'IN',
+      },
+      priceRange: 'Starting from INR 10,00,000',
+      numberOfRooms: 140,
+      maximumAttendeeCapacity: 500,
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Elephant Lawn',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Sunbird Lawn',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Ficus Courtyard',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Pilkhan Lawn',
+          value: 'Approximately 200 seated or 400 floating guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Amber Conference Hall',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Accommodation',
+          value: '140 rooms; listed overnight accommodation for approximately 350 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'In-house catering',
+          value: true,
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/the-banyan-retreat/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Banyan Retreat wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The wedding cost depends on your dates, room nights, plates and decor. Request an itemised quote so you can compare each expense separately.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a large wedding venue in Jim Corbett?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The hotel group lists capacity up to 500 guests. Each lawn holds a different number, so match your functions to the available spaces.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can all our guests stay at the resort?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort has 140 rooms and is listed for approximately 350 overnight guests.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Why do separate wedding lawns in Ramnagar, Corbett help?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Separate spaces allow one function area to be prepared while another event is running, helping reduce delays between celebrations.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How do we reach The Banyan Retreat?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort is in Chhoi, Jim Corbett, near Ramnagar railway station. Pantnagar is the nearest airport.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare The Banyan Retreat with Acorn Hideaway, Lemon Tree Premier and other Jim Corbett wedding resorts.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'The Banyan Retreat Jim Corbett Wedding Venue',
       intro: 'A long guest list needs space and beds. A Banyan Retreat Jim Corbett wedding gives you both at a wedding resort in Chhoi, Jim Corbett, close to Hanuman Dham.',
@@ -767,7 +1430,174 @@ export const venues = [
     meta: {
       title: 'Infinity Resorts Jim Corbett Wedding Venue | Weddings Vibe',
       description: 'Celebrate amidst mango orchards and river views at Infinity Resorts in Dhikuli, Jim Corbett. Ideal for weddings of 250 to 400 guests.',
+    },schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      publisher: {
+        '@id': 'https://weddingsvibe.com/#organization',
+      },
     },
+    {
+      '@type': 'Organization',
+      '@id': 'https://weddingsvibe.com/#organization',
+      name: 'Weddings Vibe',
+      url: 'https://weddingsvibe.com/',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/infinity-resorts-jim-corbett/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jim-corbett/infinity-resorts-jim-corbett',
+      name: 'Infinity Resorts Jim Corbett Wedding | Weddings Vibe',
+      description: 'Plan an Infinity Resorts Jim Corbett wedding by the Kosi in Dhikuli. See spaces and booking points, then check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/infinity-resorts-jim-corbett/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/infinity-resorts-jim-corbett/#venue',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/infinity-resorts-jim-corbett/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jim Corbett Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/jim-corbett',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Infinity Resorts Jim Corbett Wedding',
+          item: 'https://weddingsvibe.com/wedding-venues/jim-corbett/infinity-resorts-jim-corbett',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/infinity-resorts-jim-corbett/#venue',
+      name: 'Infinity Resorts',
+      description: 'Infinity Resorts is a riverside wedding resort in Dhikuli, Jim Corbett, beside the Kosi River. It offers a main wedding lawn, poolside area, banquet hall and river-facing and garden-facing rooms.',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Ranikhet Road, Dhikuli',
+        addressLocality: 'Ramnagar',
+        addressRegion: 'Uttarakhand',
+        addressCountry: 'IN',
+      },
+      priceRange: 'Starting from INR 10,00,000',
+      numberOfRooms: 50,
+      maximumAttendeeCapacity: 400,
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Main wedding lawn',
+          value: 'Up to 250 seated or 400 floating guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Poolside event area',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Banquet hall',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'River-facing rooms',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Garden-facing rooms',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Riverside setting',
+          value: 'Located beside the Kosi River',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/infinity-resorts-jim-corbett/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Infinity Resorts Corbett wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The wedding cost depends on the season, guest count, room nights and menu. Request an itemised quote for your dates.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Are Infinity Resorts wedding packages fixed?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'A package can usually be shaped around your functions. Ask the resort which services can be added or removed.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a good riverside wedding venue in Jim Corbett?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort sits on the banks of the Kosi River. Choose river-facing rooms early and keep an adult near children around the water.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there a Jim Corbett wedding lawn for 400 guests here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The main lawn is listed for up to 400 floating guests or 250 seated guests.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How do guests reach Dhikuli?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort is on Ranikhet Road in Dhikuli, Jim Corbett, a short drive from Ramnagar railway station.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we see?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Infinity Resorts with The Banyan Retreat, Acorn Hideaway and other Jim Corbett wedding resorts.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Infinity Resorts Jim Corbett Wedding Venue',
       intro: 'Wake up to the sound of the Kosi. An Infinity Resorts Jim Corbett wedding unfolds at a wedding resort in Dhikuli, Jim Corbett, with river-facing and garden-facing rooms.',
@@ -858,7 +1688,168 @@ export const venues = [
     meta: {
       title: 'Taj Corbett Resort & Spa Jim Corbett Wedding | Weddings Vibe',
       description: 'Experience five-star riverside luxury at Taj Corbett Resort & Spa in Dhikuli, tailored for destination weddings of 150 to 450 guests.',
+    },schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      publisher: {
+        '@id': 'https://weddingsvibe.com/#organization',
+      },
     },
+    {
+      '@type': 'Organization',
+      '@id': 'https://weddingsvibe.com/#organization',
+      name: 'Weddings Vibe',
+      url: 'https://weddingsvibe.com/',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/taj-corbett-resort/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jim-corbett/taj-corbett-resort',
+      name: 'Taj Corbett Resort Wedding | Weddings Vibe',
+      description: 'Planning a Taj Corbett resort wedding? See riverside lawn, hall capacity and booking points, then check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/taj-corbett-resort/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/taj-corbett-resort/#venue',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/taj-corbett-resort/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jim Corbett Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/jim-corbett',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Taj Corbett Resort Wedding',
+          item: 'https://weddingsvibe.com/wedding-venues/jim-corbett/taj-corbett-resort',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/taj-corbett-resort/#venue',
+      name: 'Taj Corbett Resort',
+      description: 'A luxury riverside wedding resort in Dhikuli near Garjia, Jim Corbett. The property offers a garden lawn, riverside lawn, Uttarakhand Woods banquet hall, restaurant and accommodation.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Dhikuli, Ramnagar',
+        addressRegion: 'Uttarakhand',
+        addressCountry: 'IN',
+      },
+      priceRange: 'Starting from INR 10,00,000',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Garden lawn',
+          value: '150 seated or 250 floating guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Uttarakhand Woods banquet hall',
+          value: '180 seated or 300 floating guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Riverside lawn',
+          value: '300 seated or 450 floating guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Restaurant',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Accommodation',
+          value: '60 or more rooms',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'In-house catering',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Riverside setting',
+          value: 'Located beside the Kosi River',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/taj-corbett-resort/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Taj Corbett wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The final wedding cost depends on dates, room nights, plates and decor. Request an itemised quote to understand the expenses.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Taj Corbett wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The riverside lawn is listed for 300 seated or 450 floating guests. The garden lawn accommodates 150 seated or 250 floating guests, while the Uttarakhand Woods banquet hall accommodates 180 seated or 300 floating guests.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it right for a luxury riverside wedding in Jim Corbett?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, if you value the riverside setting and service over a very large guest list.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where exactly is Taj Corbett Resort?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It is a wedding resort in Dhikuli near Garjia, Jim Corbett. Ramnagar is the nearest major railway station and Pantnagar is the nearest airport.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Taj Corbett Resort with Infinity Resorts, The Banyan Retreat and other Jim Corbett wedding resorts.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Taj Corbett Resort Wedding Venue',
       intro: 'The Kosi on one side, old trees overhead. A Taj Corbett resort wedding is for families who want a five star wedding venue in Jim Corbett without the noise of a city. You will find this wedding resort in Dhikuli near Garjia.',
@@ -951,6 +1942,156 @@ export const venues = [
       title: 'Resorts By The Baagh Jim Corbett Wedding Venue | Weddings Vibe',
       description: 'Plan a grand forest wedding for 120 to 1000 guests at Resorts By The Baagh in Jim Corbett, with three sprawling lawns and up to 90 rooms.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      publisher: {
+        '@id': 'https://weddingsvibe.com/#organization',
+      },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://weddingsvibe.com/#organization',
+      name: 'Weddings Vibe',
+      url: 'https://weddingsvibe.com/',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/resorts-by-the-baagh/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jim-corbett/resorts-by-the-baagh',
+      name: 'Resorts By The Baagh Wedding | Weddings Vibe',
+      description: 'Plan a Resorts By The Baagh wedding in Patkot with lawns, a banquet hall and on-site rooms. Check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/resorts-by-the-baagh/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/resorts-by-the-baagh/#venue',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/resorts-by-the-baagh/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jim Corbett Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/jim-corbett',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Resorts By The Baagh Wedding',
+          item: 'https://weddingsvibe.com/wedding-venues/jim-corbett/resorts-by-the-baagh',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/resorts-by-the-baagh/#venue',
+      name: 'Resorts By The Baagh',
+      description: 'Resorts By The Baagh is a wedding resort in Patkot, Jim Corbett, near the Sitabani forest belt and Shivalik hills. Its event spaces include Chital Lawn, Kakar Lawn, Jadau Lawn and an indoor banquet hall. The resort has approximately 90 rooms.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Patkot, Ramnagar',
+        addressRegion: 'Uttarakhand',
+        addressCountry: 'IN',
+      },
+      priceRange: 'Starting from INR 10,00,000',
+      maximumAttendeeCapacity: 1000,
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Chital Lawn',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Kakar Lawn',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Jadau Lawn',
+          value: 'Main wedding lawn; listed for large gatherings',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Banquet hall',
+          value: 'Up to 200 floating guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Accommodation',
+          value: 'Approximately 90 rooms',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Forest-side setting',
+          value: 'Located near the Sitabani forest belt and Shivalik hills',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/resorts-by-the-baagh/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Resorts By The Baagh wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The wedding cost depends on dates, rooms, plates and decor. Ask the resort for a written, itemised quote.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it really a 1000 guest wedding venue in Jim Corbett?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort lists capacity for up to 1,000 floating guests. Seated capacity is lower and depends on the lawn. Overnight accommodation is also more limited, with approximately 90 rooms.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is this a forest wedding venue near Ramnagar?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, the resort is located near the Sitabani forest belt. Ask about sound and fireworks rules before booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we see?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Resorts By The Baagh with Taj Corbett, Infinity Resorts and other Jim Corbett wedding resorts.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Resorts By The Baagh Wedding Venue in Jim Corbett',
       intro: 'Invite the whole clan to a Resorts By The Baagh wedding. This wedding resort in Patkot, Jim Corbett sits where the forest edge meets the Shivalik hills.',
@@ -1041,6 +2182,156 @@ export const venues = [
       title: 'Winsome Resort & Spa Jim Corbett Wedding Venue | Weddings Vibe',
       description: 'Host your dream celebration at Winsome Resort & Spa near Dabka River, Jim Corbett. Accommodates 50 to 1000 guests with lush lawns and poolside spaces.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      publisher: {
+        '@id': 'https://weddingsvibe.com/#organization',
+      },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://weddingsvibe.com/#organization',
+      name: 'Weddings Vibe',
+      url: 'https://weddingsvibe.com/',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/resorts-by-the-baagh/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jim-corbett/resorts-by-the-baagh',
+      name: 'Resorts By The Baagh Wedding | Weddings Vibe',
+      description: 'Plan a Resorts By The Baagh wedding in Patkot with lawns, a banquet hall and on-site rooms. Check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/resorts-by-the-baagh/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/resorts-by-the-baagh/#venue',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/resorts-by-the-baagh/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jim Corbett Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/jim-corbett',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Resorts By The Baagh Wedding',
+          item: 'https://weddingsvibe.com/wedding-venues/jim-corbett/resorts-by-the-baagh',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/resorts-by-the-baagh/#venue',
+      name: 'Resorts By The Baagh',
+      description: 'Resorts By The Baagh is a wedding resort in Patkot, Jim Corbett, near the Sitabani forest belt and Shivalik hills. Its event spaces include Chital Lawn, Kakar Lawn, Jadau Lawn and an indoor banquet hall. The resort has approximately 90 rooms.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Patkot, Ramnagar',
+        addressRegion: 'Uttarakhand',
+        addressCountry: 'IN',
+      },
+      priceRange: 'Starting from INR 10,00,000',
+      maximumAttendeeCapacity: 1000,
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Chital Lawn',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Kakar Lawn',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Jadau Lawn',
+          value: 'Main wedding lawn; listed for large gatherings',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Banquet hall',
+          value: 'Up to 200 floating guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Accommodation',
+          value: 'Approximately 90 rooms',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Forest-side setting',
+          value: 'Located near the Sitabani forest belt and Shivalik hills',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jim-corbett/resorts-by-the-baagh/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Resorts By The Baagh wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The wedding cost depends on dates, rooms, plates and decor. Ask the resort for a written, itemised quote.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it really a 1000 guest wedding venue in Jim Corbett?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort lists capacity for up to 1,000 floating guests. Seated capacity is lower and depends on the lawn. Overnight accommodation is also more limited, with approximately 90 rooms.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is this a forest wedding venue near Ramnagar?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, the resort is located near the Sitabani forest belt. Ask about sound and fireworks rules before booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we see?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Resorts By The Baagh with Taj Corbett, Infinity Resorts and other Jim Corbett wedding resorts.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Winsome Resort Jim Corbett Wedding Venue',
       intro: 'Say your vows where the forest begins. A Winsome Resort Jim Corbett wedding gives your family lawns, a pool and a spa in one place. You will find this wedding resort near Dabka River, in Nandpur.',
@@ -1145,6 +2436,164 @@ export const venues = [
       title: 'Fateh Garh Udaipur Heritage Wedding Venue | Weddings Vibe',
       description: 'Fateh Garh near Udaipur is a heritage fort-style venue with terraces, a garden and a banquet hall for 50 to 250 guests. Enquire with us for dates.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      publisher: {
+        '@id': 'https://weddingsvibe.com/#organization',
+      },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://weddingsvibe.com/#organization',
+      name: 'Weddings Vibe',
+      url: 'https://weddingsvibe.com/',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/fateh-garh/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/udaipur/fateh-garh',
+      name: 'Fateh Garh Udaipur Wedding | Weddings Vibe',
+      description: 'Plan a Fateh Garh Udaipur wedding on a Sisarma hilltop. See terraces, lawns, rooms and booking points, then check your date.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/fateh-garh/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/fateh-garh/#venue',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/fateh-garh/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Udaipur Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Fateh Garh Udaipur Wedding',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur/fateh-garh',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/fateh-garh/#venue',
+      name: 'Fateh Garh',
+      description: 'Fateh Garh is a heritage hilltop wedding venue in the Sisarma area of Udaipur. The property offers event spaces including Jay Bagh, Jula Lawn, a banquet hall and Baradari Terrace, along with 56 rooms and views of the surrounding hills.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Sisarma, Udaipur',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+      priceRange: 'Starting from INR 10,00,000',
+      numberOfRooms: 56,
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Jay Bagh',
+          value: '110 seated or 200 floating guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Jula Lawn',
+          value: '150 seated or 250 floating guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Banquet Hall',
+          value: '130 seated or 200 floating guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Baradari Terrace',
+          value: '300 seated or 450 floating guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Accommodation',
+          value: '56 rooms',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Hilltop setting',
+          value: 'Heritage property in Sisarma, Udaipur',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/fateh-garh/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Fateh Garh Udaipur wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The wedding cost depends on buyout nights, season, menu and decor. Share your dates to request an itemised quote.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Fateh Garh wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Baradari Terrace is listed for 300 seated guests or 450 floating guests. For overnight stays, plan around 56 rooms.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it right for an intimate destination wedding in Udaipur?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. A guest list of 100 to 200 lets everyone enjoy the spaces comfortably.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How far is the airport?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Allow about an hour by road from Udaipur airport.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where can we compare venues?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can browse other Udaipur wedding venues to compare heritage properties and destination wedding options.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Fateh Garh Udaipur Wedding Venue',
       intro: 'Lake views, stone walls and a long Mewar sunset. A Fateh Garh Udaipur wedding places your family at a [hilltop wedding venue in Udaipur](https://weddingsvibe.com/wedding-venues/udaipur)’s Sisarma area.',
@@ -1235,6 +2684,118 @@ export const venues = [
       title: 'Sarasiruham Resort Udaipur Wedding Venue | Weddings Vibe',
       description: 'Sarasiruham Resort sits by Lake Bagela near Eklingji, with the Anandam hall for weddings of 250 to 500 guests. Send an enquiry to get a quote.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/sarasiruham-resort#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/sarasiruham-resort',
+      },
+      headline: 'Sarasiruham Resort Wedding Venue in Udaipur',
+      description: 'Plan a Sarasiruham Resort wedding beside Lake Bagela. See lakeside, poolside and indoor spaces, then check your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'Sarasiruham Resort wedding',
+        'Sarasiruham Resort Udaipur',
+        'lakeside wedding resort in Nagda Udaipur',
+        'wedding venue near Eklingji',
+        'small destination wedding venue near Udaipur',
+        'poolside wedding Udaipur',
+        'Udaipur destination wedding',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/sarasiruham-resort#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Udaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Sarasiruham Resort',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur/sarasiruham-resort',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/sarasiruham-resort#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Sarasiruham Resort wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'There is no single price, because rooms, plates, decor, entertainment and season all change it. Ask for each as a separate line, with taxes shown, so you can see where to save.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a good small destination wedding venue near Udaipur?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, if your closest family matters more than a huge guest list. Decide your final number before you visit, and ask to see how that many chairs look on the lawn.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we have a private pool villa wedding in Udaipur here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort has pool suites and a poolside venue. Ask whether the whole property can be reserved for you.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is this lakeside wedding resort in Nagda, Udaipur?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It stands at Lake Bagela, roughly an hour’s drive from Udaipur airport.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it easy to reach a wedding venue near Eklingji?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It is, as long as everyone gets the map pin early. Book cars to meet trains at Udaipur City station.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Sarasiruham Resort Wedding Venue in Udaipur',
       intro: 'Picture your pheras with still water behind the mandap and the Aravalli hills turning gold. A Sarasiruham Resort wedding brings that to life at a [lakeside wedding resort in Nagda, Udaipur](https://weddingsvibe.com/wedding-venues/udaipur), where your family can slow down and actually spend time together.',
@@ -1325,6 +2886,126 @@ export const venues = [
       title: 'Bamboosa Resort Udaipur Wedding Venue | Weddings Vibe',
       description: 'Bamboosa Resort and Spa in Udaipur offers lawns, a sunset deck, gardens and a banquet for weddings of 60 to 600 guests. Share your date for a quote.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/bamboo-saa-resort#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/bamboo-saa-resort',
+      },
+      headline: 'Bamboo Saa Resort Udaipur Wedding Venue',
+      description: 'Plan a Bamboo Saa Resort Udaipur wedding near Sajjangarh. See function spaces, rooms and booking tips, then check your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'Bamboo Saa Resort Udaipur wedding',
+        'Bamboo Saa Resort wedding cost',
+        'eco-friendly wedding resort in Udaipur',
+        'wedding resort on Rani Road Udaipur',
+        'wedding venue near Sajjangarh',
+        'Udaipur destination wedding',
+        'Udaipur wedding venues',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/bamboo-saa-resort#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Udaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Bamboo Saa Resort',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur/bamboo-saa-resort',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/bamboo-saa-resort#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Bamboo Saa Resort wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Guests, room nights, season, menu and decor decide the cost. Ask for each on a separate line, with taxes shown.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it an eco friendly wedding resort in Udaipur?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort presents itself that way. Ask what this means for waste, water and decor during your functions.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where exactly is this wedding resort on Rani Road, Udaipur?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It is near the Sajjangarh Biological Park, about 25 km or so from the airport.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is a wedding venue near Sajjangarh easy for guests?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "Yes, the city's lakes are close. Still, share a map pin and group the airport pickups.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we plan a Udaipur wedding with pool deck functions?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'There is a pool deck. Confirm how many people it can safely hold.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Sarasiruham Resort, Fateh Garh and other Udaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Bamboo Saa Resort Udaipur Wedding Venue',
       intro: 'Green lawns below, the Monsoon Palace hills above. A Bamboo Saa Resort Udaipur wedding suits families who love the city but want to celebrate among trees, at a [wedding resort on Rani Road, Udaipur](https://weddingsvibe.com/wedding-venues/udaipur).',
@@ -1422,6 +3103,126 @@ export const venues = [
       title: 'The Oberoi Udaivilas Lake Pichola Wedding Venue | Weddings Vibe',
       description: 'Celebrate a palace wedding at The Oberoi Udaivilas on Lake Pichola, with gardens, a front lawn and halls for up to 800 guests. Enquire with us today.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/oberoi-udaivilas#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/oberoi-udaivilas',
+      },
+      headline: 'The Oberoi Udaivilas Wedding Venue in Udaipur',
+      description: 'Plan an Oberoi Udaivilas wedding on Lake Pichola. See lawns, gardens, guest capacity and booking points, then check your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'Oberoi Udaivilas wedding',
+        'Oberoi Udaivilas wedding cost',
+        'Oberoi Udaivilas wedding capacity',
+        'Lake Pichola palace wedding',
+        'luxury destination wedding in Udaipur',
+        'intimate palace wedding in Udaipur',
+        'Udaipur wedding venues',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/oberoi-udaivilas#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Udaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'The Oberoi Udaivilas',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur/oberoi-udaivilas',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/oberoi-udaivilas#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Oberoi Udaivilas wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Plan for one of the higher budgets in the city. A proposal built on your dates is the only figure worth trusting, so ask what it leaves out.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Oberoi Udaivilas wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Front Lawn is listed for about 400 seated. Far fewer can stay overnight, so plan other hotels for a bigger guest list.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Why choose a Lake Pichola palace wedding?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Boat transfers and water views turn ordinary moments, like the family walking to lunch, into ones you will want photographed.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it right for an intimate palace wedding in Udaipur?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Very much so. With around 150 to 200 people, you can greet everyone yourselves instead of waving across a crowd.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'When should we plan a luxury destination wedding in Udaipur?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'October to March is the comfortable season. Winter dates fill early, so enquire well ahead.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Fateh Garh, Bamboo Saa Resort and other Udaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'The Oberoi Udaivilas Wedding Venue in Udaipur',
       intro: 'Your guests cross the water, look up and see domes against the evening sky. That arrival is why couples dream of an Oberoi Udaivilas wedding, a Lake Pichola palace wedding where the setting speaks before the band does.',
@@ -1507,6 +3308,118 @@ export const venues = [
       title: 'Taj Lake Palace Udaipur Wedding Venue | Weddings Vibe',
       description: 'Taj Lake Palace floats in the middle of Lake Pichola and hosts weddings of 50 to 500 guests on its lawn, terrace and poolside. Send your enquiry now.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/taj-lake-palace#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/taj-lake-palace',
+      },
+      headline: 'Taj Lake Palace Wedding Venue in Udaipur',
+      description: 'Planning a Taj Lake Palace wedding? See boat access, guest capacity, function spaces and booking points, then check your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'Taj Lake Palace wedding',
+        'Taj Lake Palace wedding cost',
+        'Taj Lake Palace wedding capacity',
+        'island palace wedding in Udaipur',
+        'Lake Pichola destination wedding',
+        'royal boat entry wedding in Udaipur',
+        'Udaipur wedding venues',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/taj-lake-palace#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Udaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Taj Lake Palace',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur/taj-lake-palace',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/taj-lake-palace#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Taj Lake Palace wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It sits at the very top of Udaipur budgets and changes with buyout, nights and season. Rely on a written proposal, not an online figure.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Taj Lake Palace wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings commonly suggest up to about 200 guests. Comfortable numbers may be lower for a seated function.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Why pick an island palace wedding in Udaipur?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Privacy. A Lake Pichola destination wedding here keeps the day away from city traffic and passers-by.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is a royal boat entry wedding in Udaipur practical for elders?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Usually, with help at both jetties. Tell the hotel about wheelchairs early.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where else should we look?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Compare The Oberoi Udaivilas, Fateh Garh and other Udaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Taj Lake Palace Wedding Venue in Udaipur',
       intro: 'There is no road to this mandap. A Taj Lake Palace wedding begins on a boat, as white marble rises out of the water and your family steps into an island palace wedding in Udaipur.',
@@ -1589,6 +3502,118 @@ export const venues = [
       title: 'Holymont Udaipur Large Wedding Venue | Weddings Vibe',
       description: 'Holymont on NH 8 near Udaipur is built for big weddings, with a combined hall and lawn for 1250 to 1500 guests. Enquire with us to check your date.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/holymont#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/holymont',
+      },
+      headline: 'Holymont Wedding Venue in Udaipur',
+      description: 'Planning a Holymont Udaipur wedding? Explore lawns, ballroom, guest capacity, villas and booking checks in the Aravallis, then share your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'Holymont Udaipur wedding',
+        'Holymont wedding cost',
+        'Holymont wedding capacity',
+        'large wedding venue in Udaipur',
+        'Aravalli hills destination wedding',
+        'Udaipur wedding resort',
+        'Udaipur wedding venues',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/holymont#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Udaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Holymont',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur/holymont',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/holymont#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Holymont wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Packages start from Rs 10 Lakh. Your final figure depends on dates, room nights, plates, functions and decor, so ask for an itemised quote.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Holymont wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Revel Ballroom is listed for up to 1,500 guests and the Infinity Lawn for up to 2,500. Seated dinners with a large stage may hold fewer.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can all our guests stay on site?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort lists 126 villas, and the neighbouring Holymont Fort lists 35 rooms and suites about 750 metres away. A very large guest list may still need hotels nearby.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What if it rains or turns cold?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Hold the Revel Ballroom as your backup and agree on the deadline for moving a function indoors.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Raas Devigarh, Ramee Royal Resort and Spa, and other Udaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Holymont Wedding Venue in Udaipur',
       intro: 'The Aravallis stand where a city skyline might have been. A Holymont Udaipur wedding suits families with a long guest list who want open lawns, a grand ballroom and villa stays on one hillside estate. You will find this wedding resort on NH 8 at Leelera, Kotri Ka Dhana.',
@@ -1679,6 +3704,118 @@ export const venues = [
       title: 'Ramee Royal Resort Udaipur Wedding Venue | Weddings Vibe',
       description: 'Ramee Royal Resort & Spa near Balicha has a banquet and lawn for 500 to 800 guests, with ample parking and 118 rooms. Send an enquiry for pricing.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/ramee-royal-resort-and-spa#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/ramee-royal-resort-and-spa',
+      },
+      headline: 'Ramee Royal Resort & Spa Weddings, Balicha, Udaipur',
+      description: '118 rooms, lawn and banquet near IIM Udaipur. See how a Ramee Royal wedding can flow, what to ask before booking and check your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'Ramee Royal wedding',
+        'Ramee Royal Resort Udaipur wedding',
+        'Ramee Royal wedding cost',
+        'Ramee Royal Resort wedding capacity',
+        'wedding venue in Balicha Udaipur',
+        'wedding venue near IIM Udaipur',
+        'Udaipur wedding venues',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/ramee-royal-resort-and-spa#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Udaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Ramee Royal Resort & Spa',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur/ramee-royal-resort-and-spa',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/ramee-royal-resort-and-spa#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What should we budget?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings begin at Rs 10 Lakh. Your total moves with room nights, meals, decor and dates, so ask for each line separately.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can guests drive in?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. On-site parking is listed for about 200 cars, useful when many relatives come by road.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can the whole guest list stay over?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'That depends on sharing. Check how many guests the 118 rooms can take with extra beds, and hold nearby hotels for any overflow.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the plan if the weather turns?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Ask which indoor space backs up the lawn, how many it seats and when you must decide.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Want to compare a few more?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Look at Bamboosa Resort and Spa, Sarasiruham Resort or browse all Udaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Ramee Royal Resort & Spa Weddings, Balicha, Udaipur',
       intro: 'Nana wants an afternoon nap, the cousins want one more dance and your college friends are still on the highway. A Ramee Royal wedding in Udaipur has room for all three: 118 rooms, a lawn and a banquet space at one Balicha address, near IIM.',
@@ -1776,6 +3913,113 @@ export const venues = [
       title: 'The Leela Palace Udaipur Wedding Venue | Weddings Vibe',
       description: 'Hold a lakeside palace wedding at The Leela Palace Udaipur, with a courtyard, terrace and halls for 10 to 750 guests. Enquire with us for dates.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'The Leela Palace Udaipur Wedding Venue',
+      description: 'Planning a Leela Palace Udaipur wedding? Explore lakeside spaces, guest capacity, rooms and booking questions, then check your date with us.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/the-leela-palace-udaipur',
+      },
+      keywords: [
+        'The Leela Palace Udaipur wedding',
+        'Leela Palace Udaipur wedding venue',
+        'Udaipur destination wedding',
+        'Lake Pichola wedding venue',
+        'Udaipur palace wedding',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Udaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'The Leela Palace Udaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur/the-leela-palace-udaipur',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Leela Palace Udaipur wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Plan for a premium budget. The final figure depends on your dates, room nights, meal plates, decor and boat transfers, so ask for an itemised quote.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Leela Palace Udaipur wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The venue is listed for 10 to 750 guests. The Outer Courtyard seats up to 500, while the terrace and halls suit smaller functions.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can all our guests stay at the palace?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Not if the list is large. Keep the rooms for close family and elders, and block a second hotel nearby early.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How do guests reach the venue?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Maharana Pratap Airport is about 45 minutes away by road, followed by a boat ride across Lake Pichola. Share guest arrival times with the hotel in advance.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'See The Oberoi Udaivilas, Taj Lake Palace, Raas Devigarh and other Udaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'The Leela Palace Udaipur Wedding Venue',
       intro: 'The lake at your feet, the City Palace across the water and the Aravallis behind it. A Leela Palace Udaipur wedding suits families who want palace grandeur with room for a generous guest list. You will find it on the banks of Lake Pichola, outside Chandpole.',
@@ -1867,6 +4111,113 @@ export const venues = [
       title: 'Raas Devigarh Udaipur Palace Wedding Venue | Weddings Vibe',
       description: 'Raas Devigarh is an 18th-century palace hotel in Delwara, great for intimate weddings of 80 to 150 guests on its lawns. Ask us for a quote.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'Raas Devigarh Wedding Venue in Udaipur',
+      description: 'Plan a Raas Devigarh wedding at an 18th-century fort palace near Udaipur. See lawns, guest capacity, suites and cost factors, then check your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/udaipur/raas-devigarh',
+      },
+      keywords: [
+        'Raas Devigarh wedding',
+        'Raas Devigarh wedding venue',
+        'Udaipur fort wedding venue',
+        'Udaipur destination wedding',
+        'Rajasthan palace wedding',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Udaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Raas Devigarh',
+          item: 'https://weddingsvibe.com/wedding-venues/udaipur/raas-devigarh',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Raas Devigarh wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It depends on your dates, room nights, guest meals, decor and season. Ask for an itemised quote that shows taxes and buyout terms.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Raas Devigarh wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The venue is listed for 80 to 150 guests, with each lawn seating up to 80.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a good choice for a destination wedding in Udaipur?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, for a close guest list. You get a heritage setting away from city crowds, with Udaipur still within reach.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is Raas Devigarh?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It is in Delwara, on NH8 near Eklingji Temple. The drive from Udaipur’s Maharana Pratap Airport takes about 45 minutes.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'See The Leela Palace Udaipur, Fateh Garh and other Udaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Raas Devigarh Wedding Venue in Udaipur',
       intro: 'High above Delwara village, with the Aravalli hills all around, stands an 18th-century fort palace made for close celebrations. A Raas Devigarh wedding suits couples who want a fort wedding venue in Udaipur with history outside, calm modern suites inside and only their favourite people around.',
@@ -1972,6 +4323,122 @@ export const venues = [
       title: 'The Tivoli Chattarpur Wedding Venue in Delhi | Weddings Vibe',
       description: 'The Tivoli in Chattarpur offers two big lawns, a grand ballroom and a poolside for weddings of 60 to 1500 guests. Send an enquiry for dates and rates.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'The Tivoli Chattarpur Wedding Venue',
+      description: 'Planning The Tivoli Chattarpur wedding? See lawns, halls, poolside, rooms and booking points, then check your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/the-tivoli-chattarpur',
+      },
+      keywords: [
+        'The Tivoli Chattarpur wedding',
+        'Tivoli Chattarpur wedding venue',
+        'wedding resort in Chattarpur Delhi',
+        'South Delhi wedding lawn',
+        'poolside cocktail venue in South Delhi',
+        'Delhi NCR wedding venues',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Delhi NCR',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'The Tivoli Chattarpur',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr/the-tivoli-chattarpur',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Tivoli Chattarpur wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Plate rate, guest count, hall or lawn charges, decor and rooms make up the bill. Ask for each separately, with taxes.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Tivoli Chattarpur wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings show room for large gatherings, but the real number depends on which lawn or hall you book.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is a wedding resort in Chattarpur Delhi comfortable in summer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Use indoor halls by day and save the lawns for after sunset.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there a South Delhi wedding lawn with rooms here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, the property has lawns and guest rooms. Block rooms for close family early.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we book only a poolside cocktail venue in South Delhi?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Ask the venue about minimum guest numbers for a single function.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What else can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Browse more Delhi NCR wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'The Tivoli Chattarpur Wedding Venue',
       intro: 'No flights, no hill roads, no three-day leave for your guests. The Tivoli Chattarpur wedding keeps the baraat, the dinner and the dancing inside Delhi, at a wedding resort in Chattarpur Delhi.',
@@ -2055,6 +4522,122 @@ export const venues = [
       title: 'Pullman Novotel Aerocity Delhi Wedding Venue | Weddings Vibe',
       description: 'Pullman and Novotel at Aerocity has the Peacock Ballroom for large weddings of 700 to 1500 guests, with plenty of rooms and parking. Enquire with us.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'Pullman Novotel Aerocity Wedding Venue',
+      description: 'Plan a Pullman Novotel Aerocity wedding near Delhi airport. See ballroom, rooms and booking points, then check your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/pullman-novotel-aerocity',
+      },
+      keywords: [
+        'Pullman Novotel Aerocity wedding',
+        'Pullman Aerocity wedding cost',
+        'wedding hotel near Delhi airport',
+        'residential wedding in Aerocity',
+        'pillarless wedding ballroom in Delhi',
+        'Delhi NCR wedding venues',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Delhi NCR',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Pullman Novotel Aerocity',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr/pullman-novotel-aerocity',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Pullman Aerocity wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Plates, rooms, dates, decor and entertainment set the total. Ask for an itemised quote with taxes.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Pullman Aerocity wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It depends on the space you take. Listings range widely, so rely on the hotel’s floor plan.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Why choose a wedding hotel near Delhi airport?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Short transfers save time and keep elders comfortable.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is a residential wedding in Aerocity good for NRI families?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. Guests can fly in, stay and leave without crossing the city.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there a pillarless wedding ballroom in Delhi here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Peacock Ballroom at Pullman is described as pillarless.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What else can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'See The Tivoli and other Delhi NCR wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Pullman Novotel Aerocity Wedding Venue',
       intro: 'Your cousins land in the morning and join the haldi by noon. A Pullman Novotel Aerocity wedding puts the rooms, the food and the dance floor beside the airport, at a wedding hotel near Delhi airport.',
@@ -2141,7 +4724,123 @@ export const venues = [
     meta: {
       title: 'The Roseate Delhi NH 8 Wedding Venue | Weddings Vibe',
       description: 'The Roseate on NH 8 is a good choice for small weddings of 50 to 200 guests, with a pool deck, lawn and ballroom. Send us your enquiry for a quote.',
+    },schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'The Roseate Delhi Wedding Venue',
+      description: 'Plan The Roseate Delhi wedding on NH8. See lawn, ballroom, suites and booking points, then check your date with Weddings Vibe.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/the-roseate-delhi',
+      },
+      keywords: [
+        'The Roseate Delhi wedding',
+        'Roseate Delhi wedding venue',
+        'Roseate Delhi wedding capacity',
+        'intimate wedding resort on NH8 Delhi',
+        'wedding lawn near Delhi airport',
+        'destination style wedding in Delhi',
+        'Delhi NCR wedding venues',
+      ],
     },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Delhi NCR',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'The Roseate Delhi',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr/the-roseate-delhi',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Roseate Delhi wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It is a premium venue. Guest count, menu, rooms and decor decide the total, so get it itemised. Ask which taxes and service charges are extra, and what happens if your numbers change.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Roseate Delhi wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The hotel lists lawns for up to 350 guests. The ballroom is much smaller.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it an intimate wedding resort on NH8 Delhi?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, it shines with a short, carefully chosen list.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Why pick a wedding lawn near Delhi airport?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Outstation relatives reach quickly and leave without a long drive.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can it feel like a destination style wedding in Delhi?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Staying over, with water and gardens around, gets you close to that mood.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What else can we see?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Compare Pullman and Novotel Aerocity, The Tivoli and more Delhi NCR wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'The Roseate Delhi Wedding Venue',
       intro: 'Step off the highway and the noise drops away into water and green. The Roseate Delhi wedding offers a destination style wedding in Delhi, with no flight to book. Water channels, old trees and calm courtyards give your photographs a sense of place, while your guests still sleep in their own city that week if they wish.',
@@ -2226,6 +4925,115 @@ export const venues = [
       title: 'Roseate House Aerocity Wedding Venue in Delhi | Weddings Vibe',
       description: 'Roseate House at Aerocity has an indoor hall for weddings of 200 to 300 guests, close to the airport. Share your date and get a quote from our team.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'Roseate House Aerocity Wedding Venue',
+      description: 'Explore Roseate House Aerocity wedding spaces, guest capacity, rooms and booking details for an intimate wedding near IGI Airport.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/roseate-house-aerocity',
+      },
+      keywords: [
+        'Roseate House Aerocity wedding',
+        'Roseate House wedding cost',
+        'Roseate House wedding capacity',
+        'boutique wedding hotel in Aerocity',
+        'indoor wedding venue near IGI airport',
+        'wedding ballroom for 200 guests in Delhi',
+        'Delhi NCR wedding venues',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Delhi NCR',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Roseate House Aerocity',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr/roseate-house-aerocity',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Roseate House wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It depends on guest count, menu, rooms, decor and date. Request an itemised quote with taxes and service charges shown.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Roseate House wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings suggest about 200 seated or 300 floating in the ballroom. Confirm it with the hotel before you plan it as a wedding ballroom for 200 guests in Delhi.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it an indoor wedding venue near IGI airport?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. The hotel is in Aerocity, a few minutes from the terminals and close to the Airport Express metro.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Who suits this boutique wedding hotel in Aerocity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Couples with a short guest list who care about design, service and easy travel.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Do you have other options nearby?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Compare Pullman and Novotel Aerocity, The Roseate and more Delhi NCR wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Roseate House Aerocity Wedding Venue',
       intro: 'Some couples would rather have two hundred people they love than a thousand they barely know. A Roseate House Aerocity wedding is built around that choice, inside a boutique wedding hotel in Aerocity with art, calm corners and a rooftop pool.',
@@ -2313,6 +5121,123 @@ export const venues = [
       title: 'The Grand Vasant Kunj Wedding Venue in Delhi | Weddings Vibe',
       description: 'The Grand in Vasant Kunj has a large green lawn, a ballroom with terrace and a rooftop garden for weddings of up to 1000 guests. Enquire with us.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'The Grand Vasant Kunj Wedding Venue',
+      description: 'Plan The Grand Vasant Kunj wedding with a pillarless ballroom, lawns and rooms in South Delhi. Check your date with Weddings Vibe.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/the-grand-vasant-kunj',
+      },
+      keywords: [
+        'The Grand Vasant Kunj wedding',
+        'Grand Vasant Kunj wedding cost',
+        'Grand Vasant Kunj wedding capacity',
+        'pillarless wedding ballroom in Vasant Kunj',
+        'South Delhi wedding hotel with lawns',
+        'residential wedding near Ambience Mall',
+        'Delhi NCR wedding venues',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Delhi NCR',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'The Grand Vasant Kunj',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr/the-grand-vasant-kunj',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Grand Vasant Kunj wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Guest numbers, menu, rooms, decor and date shape the bill. Ask for every line separately, with taxes and service charges.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Grand Vasant Kunj wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The hotel lists up to 480 at round tables in the ballroom without a stage, and about 384 with one, which is generous for a pillarless wedding ballroom in Vasant Kunj.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a South Delhi wedding hotel with lawns?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, it has outdoor spaces as well as indoor halls. Keep an indoor backup for fog or rain.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Why choose a residential wedding near Ambience Mall?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Guests stay in one place, and anyone who forgets a safety pin or a gift can pick it up quickly.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How far is the airport?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It is roughly 9 to 10 km from IGI Airport. Allow extra time during evening traffic.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What else can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'See Roseate House Aerocity and more Delhi NCR wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'The Grand Vasant Kunj Wedding Venue',
       intro: 'Big Delhi families need room to move, and relatives who do not have to drive home at midnight. The Grand Vasant Kunj wedding brings both together at a South Delhi wedding hotel with lawns, banquet halls and rooms on Nelson Mandela Marg.',
@@ -2402,6 +5327,123 @@ export const venues = [
       title: 'Crowne Plaza Rohini Delhi Wedding Venue | Weddings Vibe',
       description: 'Crowne Plaza Rohini offers multiple ballrooms and a terrace for weddings of 35 to 500 guests in North Delhi. Send an enquiry for dates and pricing.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      headline: 'Crowne Plaza Rohini Wedding Venue',
+      description: 'Plan a Crowne Plaza Rohini wedding in Sector 10. See banquet halls, rooms and booking points, then check your date with Weddings Vibe.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/crowne-plaza-rohini',
+      },
+      keywords: [
+        'Crowne Plaza Rohini wedding',
+        'Crowne Plaza Rohini wedding cost',
+        'Crowne Plaza Rohini wedding capacity',
+        'five star wedding hotel in Rohini',
+        'North Delhi wedding venue with rooms',
+        'wedding banquet hall near Rithala Metro',
+        'Delhi NCR wedding venues',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Delhi NCR',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Crowne Plaza Rohini',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr/crowne-plaza-rohini',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Crowne Plaza Rohini wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Plate rate, guest count, rooms, decor and date decide it. Ask for an itemised quote that shows taxes and service charges.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Crowne Plaza Rohini wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings put the Crystal hall at about 350 seated or 560 in all. The hotel also mentions larger event space, so confirm for your layout.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is this a five star wedding hotel in Rohini?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, it is a five star hotel run under the IHG group, at Twin District Centre in Sector 10.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there a wedding banquet hall near Rithala Metro?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'This one is a short ride from Rithala station on the Red Line.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Does it suit a North Delhi wedding venue with rooms search?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. Halls and guest rooms are under one roof, which saves late-night travel.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What else can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'See The Grand Vasant Kunj and more Delhi NCR wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Crowne Plaza Rohini Wedding Venue',
       intro: 'Why should half your family cross Delhi on a wedding night? A Crowne Plaza Rohini wedding keeps the celebration close to home for North and West Delhi, inside a five star wedding hotel in Rohini.',
@@ -2486,6 +5528,132 @@ export const venues = [
       title: 'The Imperial Janpath Wedding Venue in Delhi | Weddings Vibe',
       description: 'Hold a central Delhi wedding at The Imperial on Janpath, with a garden lawn and ballroom for 150 to 1000 guests. Tell us your date and get a quote.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/the-imperial-new-delhi#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/the-imperial-new-delhi',
+      },
+      headline: 'The Imperial New Delhi Wedding Venue on Janpath',
+      description: 'Plan The Imperial New Delhi wedding on Janpath. Explore the lawn, ballroom and garden, then check your date with Weddings Vibe.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'The Imperial New Delhi wedding',
+        'heritage wedding venue in Connaught Place',
+        'wedding lawn on Janpath Delhi',
+        'ballroom wedding venue in central Delhi',
+        'luxury hotel for intimate wedding in Delhi',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/the-imperial-new-delhi#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Delhi NCR Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'The Imperial New Delhi Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr/the-imperial-new-delhi',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/the-imperial-new-delhi#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Imperial Delhi wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Packages start from Rs 10 Lakh. Your date, plates, rooms, decor and entertainment change the final figure, so ask for an itemised quote with taxes.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a heritage wedding venue in Connaught Place?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. The hotel stands on Janpath, a short walk from Connaught Place, and its colonial-era architecture is a big part of the appeal.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there a wedding lawn on Janpath, Delhi here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, the Imperial Lawn. Ask how many chairs fit once the mandap, stage and food counters are in place.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Do you have a ballroom wedding venue in central Delhi for bad weather?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Royal Ballroom works well as an indoor option. Ask whether it can be held as a backup for your lawn function.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a good luxury hotel for an intimate wedding in Delhi?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It can be, especially if you care more about setting and service than a very large crowd.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which month suits The Imperial New Delhi wedding?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'October to March is the usual season. December and January evenings are cold and can be hazy, so arrange heaters and keep an indoor plan.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we see?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Look at Shangri-La New Delhi, The Leela Palace Chanakyapuri and more Delhi NCR wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'The Imperial New Delhi Wedding Venue on Janpath',
       intro: 'Tall palms, white walls and the hum of Connaught Place just outside the gate. The Imperial New Delhi wedding suits families who want a heritage wedding venue in Connaught Place, with old-world charm their photographs will show for years.',
@@ -2582,6 +5750,132 @@ export const venues = [
       title: 'Shangri-La New Delhi Wedding | Weddings Vibe',
       description: 'Plan a Shangri-La New Delhi wedding on Ashoka Road. Explore the ballroom and garden lawns, then check your date with Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/shangri-la-eros-new-delhi#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/shangri-la-eros-new-delhi',
+      },
+      headline: 'Shangri-La New Delhi Wedding Venue on Ashoka Road',
+      description: 'Plan a Shangri-La New Delhi wedding on Ashoka Road. Explore the ballroom and garden lawns, then check your date with Weddings Vibe.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'Shangri-La New Delhi wedding',
+        'wedding venue on Ashoka Road Delhi',
+        'ballroom wedding venue near Connaught Place',
+        'garden wedding venue in central Delhi',
+        '5 star wedding hotel for 300 guests in Delhi',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/shangri-la-eros-new-delhi#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Delhi NCR Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Shangri-La New Delhi Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr/shangri-la-eros-new-delhi',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/shangri-la-eros-new-delhi#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Shangri-La Delhi wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It starts from Rs 10 Lakh. The final amount depends on your date, plates, rooms, decor and entertainment, so ask for each as a separate line with taxes.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a convenient wedding venue on Ashoka Road, Delhi?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It is central. Guests can use the Janpath or Rajiv Chowk metro stations, and those flying in arrive at Indira Gandhi International Airport.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there a ballroom wedding venue near Connaught Place here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, the Shangri-La Ballroom. Ask to see it set for your headcount, with the stage and dance floor marked.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we have a garden wedding venue in central Delhi with an indoor backup?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Garden Lawns give you the open sky. Ask the hotel which indoor space it can hold if the weather turns.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is this a 5 star wedding hotel for 300 guests in Delhi?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'A gathering of this size can be planned, but seated and standing layouts differ. Get a floor plan before you confirm.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which month suits a Shangri-La New Delhi wedding?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'October to March is the usual season. December and January nights are cold and can be foggy, so plan heaters and allow extra time for flights.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we see?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Look at The Imperial New Delhi, The Leela Palace Chanakyapuri and more Delhi NCR wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Shangri-La New Delhi Wedding Venue on Ashoka Road',
       intro: 'Your guests land, check in and are already at the celebration. A Shangri-La New Delhi wedding keeps rooms, rituals and dinner under one roof, at a wedding venue on Ashoka Road, Delhi, minutes from Connaught Place.',
@@ -2677,7 +5971,134 @@ export const venues = [
       title: 'The Leela Palace Chanakyapuri Wedding | Weddings Vibe',
       description: 'Plan The Leela Palace Chanakyapuri wedding in Delhi’s Diplomatic Enclave. Explore the ballrooms and terrace, then check your date.',
     },
-    story: {
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/the-leela-palace-chanakyapuri#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/the-leela-palace-chanakyapuri',
+      },
+      headline: 'The Leela Palace Chanakyapuri Wedding Venue in Delhi',
+      description: 'Plan The Leela Palace Chanakyapuri wedding in Delhi’s Diplomatic Enclave. Explore the ballrooms and terrace, then check your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'The Leela Palace Chanakyapuri wedding',
+        'wedding venue in Diplomatic Enclave',
+        'small luxury wedding venue in Delhi',
+        'terrace wedding venue in Delhi',
+        'ballroom for an intimate wedding in Chanakyapuri',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/the-leela-palace-chanakyapuri#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Delhi NCR Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'The Leela Palace Chanakyapuri Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/delhi-ncr/the-leela-palace-chanakyapuri',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/delhi-ncr/the-leela-palace-chanakyapuri#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Leela Palace Delhi wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It starts from Rs 10 Lakh. Date, plates, rooms, decor and entertainment change the total, so ask for an itemised quote with taxes shown.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is this a wedding venue in Diplomatic Enclave?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. The hotel is in Chanakyapuri, Delhi’s Diplomatic Enclave. Guests flying into Indira Gandhi International Airport will find it easy to reach.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a good small luxury wedding venue in Delhi?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It suits families who value service and detail over a very long guest list.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we book a terrace wedding venue in Delhi with an indoor backup?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Palace Terrace gives you open sky. Ask which ballroom can be held if it rains or turns too cold.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which space works as a ballroom for an intimate wedding in Chanakyapuri?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Start by seeing the Royal Ballroom for a very small ritual and the Grand Ballroom for a larger family function.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which month suits The Leela Palace Chanakyapuri wedding?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'October to March is the usual season. December and January evenings can be cold and hazy, so ask for heaters on the terrace.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we see?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Look at The Imperial New Delhi, Shangri-La New Delhi and more Delhi NCR wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
+    story:
+     {
       title: 'The Leela Palace Chanakyapuri Wedding Venue in Delhi',
       intro: 'Quiet, tree-lined roads, warm lights and only the people you truly want beside you. The Leela Palace Chanakyapuri wedding is made for couples who would like a wedding venue in Diplomatic Enclave with palace-style polish and an unhurried pace.',
       facts: 'Ballrooms and Palace Terrace · From Rs 10 Lakh',
@@ -2776,6 +6197,133 @@ export const venues = [
       title: 'Jaipur Marriott Wedding Venue | Weddings Vibe',
       description: 'Plan a Jaipur Marriott wedding near Jawahar Circle, with ballrooms, a garden and poolside space. Check your date with Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/jaipur-marriott#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/jaipur-marriott',
+      },
+      headline: 'Jaipur Marriott Wedding Venue near Jawahar Circle',
+      description: 'Plan a Jaipur Marriott wedding near Jawahar Circle, with ballrooms, a garden and poolside space. Check your date with Weddings Vibe.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'Jaipur Marriott wedding',
+        'Jaipur Marriott wedding cost',
+        'wedding venue near Jawahar Circle',
+        'ballroom wedding venue in Jaipur',
+        'garden mehendi venue in Jaipur',
+        '5 star wedding hotel near Jaipur airport',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/jaipur-marriott#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Jaipur Marriott Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur/jaipur-marriott',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/jaipur-marriott#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Jaipur Marriott wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It starts from Rs 10 Lakh. Your date, rooms, plates and decor change the total, so ask for an itemised quote with taxes.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is this wedding hotel near Jawahar Circle?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It is on Ashram Marg, near Jawahar Circle. Share the location pin with guests who are driving in.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a good ballroom wedding venue in Jaipur?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It has more than one ballroom, so one can be dressed while another is in use. Check which ones are free on your dates.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there a garden mehendi venue in Jaipur at this hotel?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, the Jade Garden. Ask about shade and a backup room for warm or rainy days.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is this a 5 star wedding hotel near Jaipur airport for outstation guests?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It is. Guests can reach the hotel quickly after landing, so your chachu on the late flight can still make it in time for dinner.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which month suits a Jaipur Marriott wedding?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'October to March is the most comfortable. Summer is very hot, so keep daytime functions indoors.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we see?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Look at Le Meridien Jaipur, Holiday Inn Jaipur and more Jaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Jaipur Marriott Wedding Venue near Jawahar Circle',
       intro: 'Your relatives land in Jaipur, and soon they are sipping chai in the lobby. A Jaipur Marriott wedding keeps things that easy, because this wedding hotel near Jawahar Circle is a short drive from the airport.',
@@ -2872,6 +6420,133 @@ export const venues = [
       title: 'Le Meridien Jaipur Wedding in Kukas | Weddings Vibe',
       description: 'Plan a Le Meridien Jaipur wedding in Kukas, with lawns, a ballroom and poolside space. Check your date with Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/le-meridien-jaipur#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/le-meridien-jaipur',
+      },
+      headline: 'Le Meridien Jaipur Wedding Venue in Kukas',
+      description: 'Plan a Le Meridien Jaipur wedding in Kukas, with lawns, a ballroom and poolside space. Check your date with Weddings Vibe.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'Le Meridien Jaipur wedding',
+        'Le Meridien Jaipur wedding cost',
+        'wedding resort in Kukas Jaipur',
+        'lawn wedding venue in Kukas',
+        'poolside haldi venue in Jaipur',
+        'destination wedding resort on Jaipur Delhi highway',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/le-meridien-jaipur#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Le Meridien Jaipur Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur/le-meridien-jaipur',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/le-meridien-jaipur#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Le Meridien Jaipur wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It starts from Rs 10 Lakh. Your date, rooms, plates and decor change the total, so ask for an itemised quote with taxes.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is this wedding resort in Kukas, Jaipur?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It is in Kukas, on the side of Jaipur that leads towards Delhi, not far from Amer.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a good lawn wedding venue in Kukas?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It has the Amer Lawns for large functions. Ask to see them laid out for your number.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there a poolside haldi venue in Jaipur here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, the resort has a poolside space. Check the rules on haldi and flowers near the water.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a destination wedding resort on Jaipur Delhi highway?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. That makes it handy for families travelling by road from Delhi.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which month suits a Le Meridien Jaipur wedding?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'October to March is the most comfortable. Winter nights can be chilly on open lawns, so arrange heaters.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we see?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Look at Jaipur Marriott Hotel, Fairmont Jaipur and more Jaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Le Meridien Jaipur Wedding Venue in Kukas',
       intro: 'Aravalli hills in the distance, dhol at the gate and enough open space for the whole family. A Le Meridien Jaipur wedding suits couples who want a wedding resort in Kukas, Jaipur, away from the crowded city lanes.',
@@ -2968,6 +6643,133 @@ export const venues = [
       title: 'Holiday Inn Jaipur Wedding Venue | Weddings Vibe',
       description: 'Plan a Holiday Inn Jaipur wedding on Sardar Patel Marg, with a lawn, poolside and banquet space. Check your date with Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/holiday-inn-jaipur#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/holiday-inn-jaipur',
+      },
+      headline: 'Holiday Inn Jaipur Wedding Venue on Sardar Patel Marg',
+      description: 'Plan a Holiday Inn Jaipur wedding on Sardar Patel Marg, with a lawn, poolside and banquet space. Check your date with Weddings Vibe.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'Holiday Inn Jaipur wedding',
+        'Holiday Inn Jaipur wedding cost',
+        'wedding lawn in central Jaipur',
+        'banquet hall near Sardar Patel Marg',
+        'poolside mehendi in Jaipur city',
+        'big wedding venue in Jaipur city',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/holiday-inn-jaipur#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Holiday Inn Jaipur Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur/holiday-inn-jaipur',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/holiday-inn-jaipur#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Holiday Inn Jaipur wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It starts from Rs 10 Lakh. Your date, rooms, plates and decor change the total, so ask for an itemised quote with taxes.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there a wedding lawn in central Jaipur here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, Kingston Lawn is used for the large functions. Ask to see where the stage, mandap and food would go.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is this a banquet hall near Sardar Patel Marg?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The hotel is on Sardar Patel Marg itself, and Chancellor Banquet is its indoor space for mid-sized functions.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we do a poolside mehendi in Jaipur city?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, for a smaller group. The pool area suits close family and friends.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a big wedding venue in Jaipur city?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The lawn can take a large gathering, while the indoor rooms suit smaller ones.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which month suits a Holiday Inn Jaipur wedding?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'October to March is the most comfortable. In summer, plan daytime functions indoors.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we see?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Look at Jaipur Marriott Hotel, ITC Rajputana and more Jaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Holiday Inn Jaipur Wedding Venue on Sardar Patel Marg',
       intro: 'Half the family lives across town and the other half is coming by train. A Holiday Inn Jaipur wedding works for both, because you are right in the middle of the city, not an hour outside it.',
@@ -3067,6 +6869,118 @@ export const venues = [
       title: 'Anantara Jewel Bagh Jaipur Wedding | Weddings Vibe',
       description: 'Gardens for up to 1,000 guests and 150 rooms on Tonk Road. Plan your Anantara Jewel Bagh Jaipur wedding and check your date with us.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/anantara-jewel-bagh-jaipur#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/anantara-jewel-bagh-jaipur',
+      },
+      headline: 'Anantara Jewel Bagh Jaipur: A Garden Palace Wedding Venue',
+      description: 'Gardens for up to 1,000 guests and 150 rooms on Tonk Road. Plan your Anantara Jewel Bagh Jaipur wedding and check your date with us.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'Anantara Jewel Bagh Jaipur wedding',
+        'Anantara Jewel Bagh wedding cost',
+        'Anantara Jewel Bagh wedding venue',
+        'Jaipur garden wedding venue',
+        'wedding venue in Sitapura Jaipur',
+        'Jaipur palace wedding venue',
+        'Amer Bagh wedding',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/anantara-jewel-bagh-jaipur#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Anantara Jewel Bagh Jaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur/anantara-jewel-bagh-jaipur',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/anantara-jewel-bagh-jaipur#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Anantara Jewel Bagh wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings start from Rs 10 Lakh. A multi-day celebration with rooms can cost far more, so ask for a full written quote.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How large can the wedding be?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Amer Bagh is listed for up to 1,000 guests. Your stage, dining and seating plan decide the comfortable number.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What if the sky opens up?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The indoor ballroom is listed for up to 300, so plan cover early for a bigger guest list.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where can outstation guests land?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Jaipur International Airport is the nearest airport, about half an hour’s drive away, depending on traffic.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other Jaipur venues should we see?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Compare Taj Amer, Fairmont Jaipur and more Jaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Anantara Jewel Bagh Jaipur: A Garden Palace Wedding Venue',
       intro: 'Jaipur taught the world how to host a baraat, and yours deserves a proper stage. An Anantara Jewel Bagh Jaipur wedding brings gardens, courtyards and indoor halls in Sitapura, off Tonk Road, so the celebration can change colour with every function.',
@@ -3160,6 +7074,117 @@ export const venues = [
       title: 'Taj Amer Jaipur Wedding Venue | Weddings Vibe',
       description: 'Plan a Taj Amer Jaipur wedding near Amer Fort: 245 rooms, grand halls and lawn. See capacity, booking checks and enquire for your date.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/taj-amer#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/taj-amer',
+      },
+      headline: 'Taj Amer: A Wedding Venue near Amer Fort, Jaipur',
+      description: 'Plan a Taj Amer Jaipur wedding near Amer Fort: 245 rooms, grand halls and lawn. See capacity, booking checks and enquire for your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'Taj Amer Jaipur wedding',
+        'Taj Amer wedding cost',
+        'Taj Amer wedding capacity',
+        'wedding venue near Amer Fort',
+        'destination wedding in Jaipur',
+        'Jaipur luxury wedding venue',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/taj-amer#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Taj Amer Jaipur Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur/taj-amer',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/taj-amer#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Taj Amer wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings start from Rs 10 Lakh. A multi-day wedding with a large room block will cost much more, so ask for an itemised proposal.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Taj Amer wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Plan around 150 to 700 guests. The right number for each function depends on its seating and stage.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can the family stay together?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The hotel is widely listed with 245 rooms and suites. Block yours early and confirm check-in times.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it close to the old city?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It sits in Amer, on the Delhi Highway side of Jaipur, so allow extra time for shopping trips into town.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What else is nearby to compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'See The JaiBagh Palace, Le Meridien Jaipur and all Jaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Taj Amer: A Wedding Venue near Amer Fort, Jaipur',
       intro: 'Before the first guest arrives, the Aravallis have already done half the decorating. A Taj Amer Jaipur wedding places your family at Kunda, in the fort country of Amer, with grand halls for the big nights and a lawn for the ones under the sky.',
@@ -3250,6 +7275,118 @@ export const venues = [
       title: 'Novotel Jaipur Wedding Venue, Sitapura | Weddings Vibe',
       description: 'Big guest list? Plan a Novotel Jaipur wedding with banquet hall and lawn for up to 2,000 floating guests and 226 rooms. Check your date.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/novotel-jaipur#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/novotel-jaipur',
+      },
+      headline: 'Novotel Jaipur: A Large Wedding Venue in Sitapura',
+      description: 'Big guest list? Plan a Novotel Jaipur wedding with banquet hall and lawn for up to 2,000 floating guests and 226 rooms. Check your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'Novotel Jaipur wedding',
+        'Novotel Jaipur wedding cost',
+        'Novotel Jaipur wedding capacity',
+        'large wedding venue in Sitapura',
+        'Jaipur wedding banquet hall',
+        'wedding lawn in Jaipur',
+        'wedding venue on Tonk Road',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/novotel-jaipur#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Novotel Jaipur Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur/novotel-jaipur',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/novotel-jaipur#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Novotel Jaipur wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings start from Rs 10 Lakh. Rooms, plates and decor for a large wedding raise the figure, so ask for an itemised quote.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Novotel Jaipur wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The banquet hall and lawn together are listed for 1,000 seated or 2,000 floating guests.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can outstation guests stay on site?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The property is listed with 226 rooms. Plan sharing early and arrange nearby stays for any extra guests.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it easy to reach?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It is on Tonk Road in Sitapura, on the southern side of Jaipur. Check airport and station travel times for your function hours.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which venues should we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'See Anantara Jewel Bagh, Jaipur Marriott Hotel and all Jaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Novotel Jaipur: A Large Wedding Venue in Sitapura',
       intro: 'Some families send fifty invitations. Yours sends five hundred and still remembers someone at midnight. A Novotel Jaipur wedding is made for that kind of love, with a banquet hall, a lawn and guest rooms together on NH 12, Tonk Road.',
@@ -3343,6 +7480,118 @@ export const venues = [
       title: 'ITC Rajputana Jaipur Wedding Venue | Weddings Vibe',
       description: 'An ITC Rajputana wedding near Jaipur Junction: indoor hall, open terrace and on-site rooms. Check capacity and enquire for your date.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/itc-rajputana#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/itc-rajputana',
+      },
+      headline: 'ITC Rajputana: A City Wedding Venue in Jaipur',
+      description: 'An ITC Rajputana wedding near Jaipur Junction: indoor hall, open terrace and on-site rooms. Check capacity and enquire for your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'ITC Rajputana Jaipur wedding',
+        'ITC Rajputana wedding cost',
+        'ITC Rajputana wedding capacity',
+        'wedding venue near Jaipur Junction',
+        'Jaipur city wedding venue',
+        'Jaipur banquet hall wedding',
+        'Jaipur terrace wedding venue',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/itc-rajputana#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'ITC Rajputana Jaipur Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur/itc-rajputana',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/itc-rajputana#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the ITC Rajputana wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings start from Rs 10 Lakh. Rooms, plates, decor and dates change the figure, so ask for an itemised quote.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the ITC Rajputana wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listing suggests 250 to 500 guests, with 300 seated in the hall and 250 seated on the terrace.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there a wedding lawn?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listed spaces are an indoor hall and an open terrace. Choose another venue if a large lawn is essential.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How far is the railway station?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Jaipur Junction is only a few kilometres away. Allow extra time at busy hours.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which venues should we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'See Holiday Inn Jaipur, Jaipur Marriott Hotel and all Jaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'ITC Rajputana: A City Wedding Venue in Jaipur',
       intro: 'Your uncle’s train gets in at noon, and by lunch he is already giving advice at the venue. An ITC Rajputana wedding keeps the celebration in Gopalbari, a short ride from Jaipur Junction, with a hall, a terrace and rooms under one roof.',
@@ -3435,6 +7684,118 @@ export const venues = [
       title: 'Fairmont Jaipur Wedding Venue, Kukas | Weddings Vibe',
       description: 'Plan a Fairmont Jaipur wedding in Kukas with a palace setting, lawn, indoor hall and 245 rooms. Check capacity and enquire for your date.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/fairmont-jaipur#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/fairmont-jaipur',
+      },
+      headline: 'Fairmont Jaipur: A Palace Wedding Venue in Kukas',
+      description: 'Plan a Fairmont Jaipur wedding in Kukas with a palace setting, lawn, indoor hall and 245 rooms. Check capacity and enquire for your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'Fairmont Jaipur wedding',
+        'Fairmont Jaipur wedding cost',
+        'Fairmont Jaipur wedding capacity',
+        'palace wedding venue in Kukas',
+        'Jaipur luxury wedding venue',
+        'destination wedding in Jaipur',
+        'Fairmont Jaipur wedding lawn',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/fairmont-jaipur#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Fairmont Jaipur Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur/fairmont-jaipur',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/fairmont-jaipur#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Fairmont Jaipur wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It is a luxury budget that changes with season, rooms, meals and functions. Ask for a written, itemised proposal.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Fairmont Jaipur wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The lawn and indoor hall are each listed for up to 500 seated. Plan around 500 to 700 guests and confirm the layout.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can guests stay at the venue?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The hotel is widely listed with 245 rooms and suites, so much of a destination group can stay together.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How far is the airport?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Kukas is on the northern side of the city. Allow around 45 minutes to an hour from Jaipur airport, depending on traffic.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which venues should we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'See Le Meridien Jaipur, Taj Amer and all Jaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Fairmont Jaipur: A Palace Wedding Venue in Kukas',
       intro: 'Hear ye: the groom is on his way, and a plain doorway simply will not do. A Fairmont Jaipur wedding gives your family arches, courtyards and Aravalli air in Kukas, with the feeling of a royal court and the comfort of staying right there.',
@@ -3532,6 +7893,118 @@ export const venues = [
       title: 'The JaiBagh Palace Jaipur Wedding | Weddings Vibe',
       description: 'Lawns, courtyard and poolside near Amer. Plan a JaiBagh Palace wedding for 150 to 1,800 guests, see booking checks and ask about your date.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/the-jaibagh-palace#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/the-jaibagh-palace',
+      },
+      headline: 'The JaiBagh Palace: A Lawn Wedding Venue in Amer, Jaipur',
+      description: 'Lawns, courtyard and poolside near Amer. Plan a JaiBagh Palace wedding for 150 to 1,800 guests, see booking checks and ask about your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'The JaiBagh Palace wedding',
+        'JaiBagh Palace wedding cost',
+        'JaiBagh Palace wedding capacity',
+        'lawn wedding venue in Amer Jaipur',
+        'Jaipur palace wedding venue',
+        'large wedding venue in Jaipur',
+        'wedding venue near Kukas',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/the-jaibagh-palace#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'The JaiBagh Palace Jaipur Wedding',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur/the-jaibagh-palace',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/the-jaibagh-palace#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the JaiBagh Palace wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings start from Rs 10 Lakh. Guest count, rooms, meals and decor change the total, so ask for an itemised quote.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the JaiBagh Palace wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The venue is listed for 150 to 1,800 guests, with Bageecha Lawn taking up to 1,600 seated.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can two functions run on one day?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'There are two lawns, but check sound overlap and setup time before planning both.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it close to Amer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It is at Kacherawalla in the Amer area, near Kukas. Plan airport pickups with traffic in mind.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which venues should we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'See Taj Amer, Mundota Palace and all Jaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'The JaiBagh Palace: A Lawn Wedding Venue in Amer, Jaipur',
       intro: 'Push open the gate and the first question is which lawn gets the baraat. A JaiBagh Palace wedding gives your family open greens, a courtyard and a poolside at Kacherawalla, Amer, for days when four walls feel too small.',
@@ -3629,6 +8102,118 @@ export const venues = [
       title: 'Bhanwar Singh Palace Jaipur Wedding | Weddings Vibe',
       description: 'Plan a Bhanwar Singh Palace wedding in Bagru: large lawns, indoor halls and 150 rooms for up to 2,500 guests. Enquire for your date.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/bhanwar-singh-palace-jaipur#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/bhanwar-singh-palace-jaipur',
+      },
+      headline: 'Bhanwar Singh Palace: A Grand Wedding Venue in Bagru, Jaipur',
+      description: 'Plan a Bhanwar Singh Palace wedding in Bagru: large lawns, indoor halls and 150 rooms for up to 2,500 guests. Enquire for your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: [
+        'Bhanwar Singh Palace wedding',
+        'Bhanwar Singh Palace wedding cost',
+        'Bhanwar Singh Palace wedding capacity',
+        'destination wedding in Jaipur',
+        'wedding venue in Bagru',
+        'wedding venue in Dahmi Kalan',
+        'Jaipur palace wedding venue',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/bhanwar-singh-palace-jaipur#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Bhanwar Singh Palace Jaipur Wedding',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur/bhanwar-singh-palace-jaipur',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/bhanwar-singh-palace-jaipur#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Bhanwar Singh Palace wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings start from Rs 10 Lakh. A multi-day wedding with rooms and meals can cost many times that, so ask for a full quote.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Bhanwar Singh Palace wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The venue is listed for 100 to 2,500 guests. The Charbagh is listed for up to 1,500 seated.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it good for a destination wedding in Jaipur?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, especially if you want many functions and a large group staying on one property.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is it located?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It is at Dahmi Kalan in Bagru, on the Ajmer Road side of Jaipur.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which venues should we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'See The Raj Palace Jaipur, Mundota Palace and all Jaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Bhanwar Singh Palace: A Grand Wedding Venue in Bagru, Jaipur',
       intro: 'Some weddings are a snack. This one is a full Rajasthani thali. A Bhanwar Singh Palace wedding in Dahmi Kalan, Bagru, serves up gardens, lawns, indoor halls and rooms, with space for every relative who says they are bringing “just two more”.',
@@ -3723,6 +8308,110 @@ export const venues = [
       title: 'Mundota Palace Wedding, Jaipur | Weddings Vibe',
       description: 'Fort views, polo lawns and 125 rooms. Plan a Mundota Palace wedding near Jaipur for up to 3,500 guests and enquire about your date.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/mundota-palace#article',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/mundota-palace',
+      },
+      headline: 'Mundota Palace: A Fort Wedding Venue near Jaipur',
+      description: 'Fort views, polo lawns and 125 rooms. Plan a Mundota Palace wedding near Jaipur for up to 3,500 guests and enquire about your date.',
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      articleSection: 'Wedding Venues',
+      inLanguage: 'en-IN',
+      keywords: 'Mundota Palace wedding, Mundota Palace Jaipur, fort wedding venue near Jaipur, Jaipur destination wedding, Jaipur wedding venues',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/mundota-palace#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Mundota Palace',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur/mundota-palace',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/mundota-palace#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Mundota Palace wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'This is a premium budget that depends on rooms, nights, season, meals and decor. Ask for a written, itemised proposal.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Mundota Palace wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The venue is listed for 200 to 3,500 guests, with the Polo Lawns taking up to 3,000 seated.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can all guests stay at the palace?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Around 125 rooms are listed. Larger guest lists will need hotels in Jaipur and transport.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it inside Jaipur city?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'No. It is at Mundota, outside the city, so plan airport and station transfers early.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which venues should we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Bhanwar Singh Palace, The JaiBagh Palace and other Jaipur wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Mundota Palace: A Fort Wedding Venue near Jaipur',
       intro: 'Years from now, someone will begin the story with, “We got married below a fort.” A Mundota Palace wedding sets your family in the Aravalli country outside Jaipur, where a hilltop fort watches over wide polo lawns and quiet gardens.',
@@ -3825,6 +8514,118 @@ export const venues = [
       title: 'The Raj Palace Jaipur Wedding Venue | Weddings Vibe',
       description: 'Gardens, courtyards and ballrooms on Amer Road. Plan a Raj Palace Jaipur wedding for 80 to 1,200 guests and enquire about your date.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/the-raj-palace#article',
+      headline: 'The Raj Palace: A Heritage Wedding Venue on Amer Road, Jaipur',
+      description: 'Explore The Raj Palace Jaipur as a heritage wedding venue featuring gardens, courtyards and ballrooms. Plan celebrations for 80 to 1,200 guests with Weddings Vibe.',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/the-raj-palace',
+      },
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      inLanguage: 'en-IN',
+      articleSection: 'Wedding Venues',
+      keywords: [
+        'The Raj Palace Jaipur wedding',
+        'The Raj Palace wedding cost',
+        'The Raj Palace wedding capacity',
+        'Heritage wedding venue in Jaipur',
+        'Wedding venue on Amer Road',
+        'Palace wedding in Jaipur',
+        'Jaipur wedding venues',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/the-raj-palace#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'The Raj Palace: A Heritage Wedding Venue on Amer Road, Jaipur',
+          item: 'https://weddingsvibe.com/wedding-venues/jaipur/the-raj-palace',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaipur/the-raj-palace#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is The Raj Palace Jaipur wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings start from Rs 10 Lakh. The final cost depends on accommodation, meals, wedding functions and decor. Request an itemised quotation covering all expenses before booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is The Raj Palace wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Raj Palace is listed for 80 to 1,200 guests. Charbagh and Maharani Bagh each accommodate up to 700 seated guests. Confirm the capacity of your selected venue space and seating arrangement.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there parking?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'On-site parking is listed for approximately 300 cars. Confirm parking availability and arrangements for wedding guests and coaches before the event.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can a large family stay over?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Raj Palace listing shows 65 rooms. Larger wedding groups may need additional accommodation at nearby hotels, so confirm room availability and group booking arrangements early.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which venues should we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Rambagh Palace Jaipur, Taj Amer and other Jaipur wedding venues before deciding on The Raj Palace for your celebration.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'The Raj Palace: A Heritage Wedding Venue on Amer Road, Jaipur',
       intro: 'A new hall can copy an arch, but it cannot copy the feeling of a house that has seen generations celebrate. A Raj Palace Jaipur wedding brings your family to Jorawar Singh Gate, with gardens, courtyards and ballrooms behind palace walls.',
@@ -3922,6 +8723,134 @@ export const venues = [
       title: 'Rambagh Palace Wedding, Jaipur | Weddings Vibe',
       description: 'Plan a Rambagh Palace wedding in Jaipur, with palace lawns, gardens and heritage charm. Check your date with Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/pebbles-resort#article',
+      headline: 'Pebbles Resort Wedding Venue in Rishikesh',
+      description: 'Plan a Pebbles Resort wedding in Rishikesh, with open lawns amid hill and river surroundings. Explore wedding function ideas, guest arrangements and booking tips with Weddings Vibe.',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/pebbles-resort',
+      },
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      inLanguage: 'en-IN',
+      articleSection: 'Wedding Venues',
+      keywords: [
+        'Pebbles Resort wedding',
+        'Pebbles Resort wedding cost',
+        'Lawn wedding in Rishikesh',
+        'Wedding venue in Rishikesh',
+        'Marriage garden for 300 guests in Rishikesh',
+        'Riverside resort wedding in Uttarakhand',
+        'Daytime wedding venue in Rishikesh',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/pebbles-resort#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Uttarakhand',
+          item: 'https://weddingsvibe.com/wedding-venues/uttarakhand',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Pebbles Resort Wedding Venue in Rishikesh',
+          item: 'https://weddingsvibe.com/wedding-venues/uttarakhand/pebbles-resort',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/pebbles-resort#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Pebbles Resort wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Pebbles Resort wedding cost starts from Rs 10 Lakh. The final amount depends on the wedding date, catering plates, rooms and decor. Request an itemised quotation including taxes before booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we have a lawn wedding in Rishikesh with hill views here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, Pebbles Resort offers an open lawn surrounded by hills and river scenery. Visit the property to identify the best view for your wedding setup.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a riverside resort wedding in Uttarakhand?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort is described as having river surroundings. Confirm the distance between the river and the function areas, particularly when children are attending.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there a marriage garden for 300 guests in Rishikesh here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The lawn and marriage garden are listed for up to 300 guests. Confirm whether this capacity refers to seated or standing arrangements and allow additional space for the mandap and food counters.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a good daytime wedding venue in Rishikesh?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "Yes, the open lawns are suitable for daytime wedding functions. Confirm the venue's evening timing and sound restrictions before booking.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which month suits a Pebbles Resort wedding?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'October to April is generally pleasant for outdoor wedding celebrations in Rishikesh. Keep an indoor alternative ready if you are planning a wedding during the monsoon season.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we see?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Hotel Indira Nikunj, jüSTa Rasa Retreat and Spa Rishikesh, and other Rishikesh wedding venues before finalising your Pebbles Resort wedding.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Rambagh Palace Wedding Venue in Jaipur',
       intro: 'Peacocks on the grass, lamps along the arches and your nani quietly saying she has never seen anything like it. A Rambagh Palace wedding is for families who have always pictured a royal palace wedding venue in Jaipur.',
@@ -4017,6 +8946,134 @@ export const venues = [
       title: 'Pebbles Resort Wedding, Rishikesh | Weddings Vibe',
       description: 'Plan a Pebbles Resort wedding in Rishikesh, with open lawns amid hill and river surroundings. Check your date with Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/pebbles-resort#article',
+      headline: 'Pebbles Resort Wedding Venue in Rishikesh',
+      description: 'Plan a Pebbles Resort wedding in Rishikesh, with open lawns amid hill and river surroundings. Explore wedding function ideas, guest arrangements and booking tips with Weddings Vibe.',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/pebbles-resort',
+      },
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      inLanguage: 'en-IN',
+      articleSection: 'Wedding Venues',
+      keywords: [
+        'Pebbles Resort wedding',
+        'Pebbles Resort wedding cost',
+        'Lawn wedding in Rishikesh',
+        'Wedding venue in Rishikesh',
+        'Marriage garden for 300 guests in Rishikesh',
+        'Riverside resort wedding in Uttarakhand',
+        'Daytime wedding venue in Rishikesh',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/pebbles-resort#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Uttarakhand',
+          item: 'https://weddingsvibe.com/wedding-venues/uttarakhand',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Pebbles Resort Wedding Venue in Rishikesh',
+          item: 'https://weddingsvibe.com/wedding-venues/uttarakhand/pebbles-resort',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/pebbles-resort#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Pebbles Resort wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Pebbles Resort wedding cost starts from Rs 10 Lakh. The final amount depends on the wedding date, catering plates, rooms and decor. Request an itemised quotation including taxes before booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we have a lawn wedding in Rishikesh with hill views here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, Pebbles Resort offers an open lawn surrounded by hills and river scenery. Visit the property to identify the best view for your wedding setup.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a riverside resort wedding in Uttarakhand?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort is described as having river surroundings. Confirm the distance between the river and the function areas, particularly when children are attending.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there a marriage garden for 300 guests in Rishikesh here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The lawn and marriage garden are listed for up to 300 guests. Confirm whether this capacity refers to seated or standing arrangements and allow additional space for the mandap and food counters.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a good daytime wedding venue in Rishikesh?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "Yes, the open lawns are suitable for daytime wedding functions. Confirm the venue's evening timing and sound restrictions before booking.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which month suits a Pebbles Resort wedding?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'October to April is generally pleasant for outdoor wedding celebrations in Rishikesh. Keep an indoor alternative ready if you are planning a wedding during the monsoon season.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we see?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Hotel Indira Nikunj, jüSTa Rasa Retreat and Spa Rishikesh, and other Rishikesh wedding venues before finalising your Pebbles Resort wedding.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Pebbles Resort Wedding Venue in Rishikesh',
       intro: 'Sun on the grass, hills all around and the smell of fresh puris from the kitchen. A Pebbles Resort wedding suits families who picture a simple, open-air lawn wedding in Rishikesh with hill views.',
@@ -4112,6 +9169,134 @@ export const venues = [
       title: 'Forest Vines Resort Wedding Venue, Corbett | Weddings Vibe',
       description: 'Plan your haldi by the pool and pheras on the lawn at Forest Vines, Ramnagar. See the spaces, the questions to ask and get help from Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/forest-vines-by-dls-hotels#article',
+      headline: 'Forest Vines Resort Wedding Venue in Jim Corbett',
+      description: 'Plan your haldi by the pool and pheras on the lawn at Forest Vines, Ramnagar. Explore wedding spaces, accommodation, function ideas and booking tips with Weddings Vibe.',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/forest-vines-by-dls-hotels',
+      },
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      inLanguage: 'en-IN',
+      articleSection: 'Wedding Venues',
+      keywords: [
+        'Forest Vines Resort wedding',
+        'Forest Vines wedding cost',
+        'Wedding resort in Ramnagar',
+        'Forest wedding venue in Jim Corbett',
+        'Poolside wedding in Corbett',
+        'Destination wedding in Jim Corbett',
+        'Jim Corbett wedding venues',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/forest-vines-by-dls-hotels#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Uttarakhand',
+          item: 'https://weddingsvibe.com/wedding-venues/uttarakhand',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Forest Vines Resort Wedding Venue in Jim Corbett',
+          item: 'https://weddingsvibe.com/wedding-venues/uttarakhand/forest-vines-by-dls-hotels',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/forest-vines-by-dls-hotels#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Forest Vines wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listing starts from Rs 10 Lakh. The final cost depends on the wedding date, rooms, catering plates and decor. Request an itemised quotation before booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is Forest Vines Resort?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Forest Vines Resort is located in the Khushalpur area of Ramnagar, Uttarakhand, close to the Corbett belt. Share the exact map pin and pick-up timings with your guests in advance.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How many guests can it take?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Weddings Vibe listing mentions a capacity of up to 1,000 guests. Other listings show smaller lawn capacities, so confirm the seated and floating guest capacity for your chosen event space.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we plan a poolside wedding in Corbett here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The pool deck can be considered for intimate functions such as haldi or cocktails. The lawn may be more suitable for pheras and larger dinners. Confirm the permitted arrangements with the resort.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it right for a destination wedding in Jim Corbett?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Forest Vines can suit a destination wedding in Jim Corbett, particularly when close family members can be accommodated in its 42 rooms and additional guests can stay at nearby properties.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can the music go on late?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Ask the resort about outdoor music cut-off times and whether celebrations can move indoors afterwards. Confirm the permitted timings in writing before booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Resorts By The Baagh, The Banyan Retreat, Infinity Resorts and other Jim Corbett wedding venues before choosing Forest Vines Resort.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Forest Vines Resort Wedding Venue in Jim Corbett',
       intro: 'Some weddings are over in one evening. A Forest Vines Resort wedding can stretch across slow mornings, long lunches and one very loud night. It is a wedding resort in Ramnagar with a lawn, a banquet hall and a pool to move between.',
@@ -4203,6 +9388,134 @@ export const venues = [
       title: 'Trideus Wild Fraser Wedding, Jim Corbett | Weddings Vibe',
       description: 'A boutique, forest-view setting in Ramnagar for a close-knit wedding. Explore function ideas, stay options and what to ask before you book.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/trideus-the-wild-fraser-corbett#article',
+      headline: 'Trideus Wild Fraser Wedding Venue in Jim Corbett',
+      description: 'A boutique, forest-view setting in Ramnagar for a close-knit wedding. Explore wedding function ideas, accommodation options, guest arrangements and booking tips for Trideus The Wild Fraser Corbett.',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/trideus-the-wild-fraser-corbett',
+      },
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      inLanguage: 'en-IN',
+      articleSection: 'Wedding Venues',
+      keywords: [
+        'Trideus Wild Fraser wedding',
+        'Trideus wedding cost',
+        'Intimate wedding venue in Jim Corbett',
+        'Boutique wedding resort in Ramnagar',
+        'Destination wedding in Corbett',
+        'Pool villa resort in Corbett',
+        'Jim Corbett wedding venues',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/trideus-the-wild-fraser-corbett#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Uttarakhand',
+          item: 'https://weddingsvibe.com/wedding-venues/uttarakhand',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Trideus Wild Fraser Wedding Venue in Jim Corbett',
+          item: 'https://weddingsvibe.com/wedding-venues/uttarakhand/trideus-the-wild-fraser-corbett',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/trideus-the-wild-fraser-corbett#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What will the Trideus wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listing starts from Rs 10 Lakh. The final cost depends on your wedding dates, accommodation, menu and decor. Request an itemised quotation for each expense before booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it an intimate wedding venue in Jim Corbett or a big one?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Trideus The Wild Fraser is suited to smaller celebrations, with a listed capacity of 50 to 150 guests. Families with larger guest lists should compare bigger resorts.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where exactly is it?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort is located in the Nandpur area on Kaladhungi Road, Ramnagar. Share the exact map pin with your wedding guests for easier navigation.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there a pool?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, the resort has an outdoor pool, and hotel listings also show a luxury villa with a private pool. Confirm which pool facilities are included in your booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Does it work for a small destination wedding in Corbett?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It can be suitable for a small destination wedding in Corbett, especially when most guests travel together and stay overnight. Confirm room allotments, check-in times and transportation arrangements in advance.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'When should we book?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Start planning once you have two or three possible wedding dates. Ask the resort about the advance payment required to hold a date and its cancellation or rescheduling terms.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Forest Vines, The Den Corbett and other Jim Corbett wedding venues before finalising your Trideus Wild Fraser wedding.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Trideus Wild Fraser Wedding Venue in Jim Corbett',
       intro: 'Picture a guest list where you know every face. That is the mood a Trideus Wild Fraser wedding is made for. This boutique wedding resort in Ramnagar gives your people a forest view, a pool and time to actually sit together.',
@@ -4297,6 +9610,133 @@ export const venues = [
       title: 'Hotel Elara Wedding Venue in Dehradun | Weddings Vibe',
       description: 'Planning a lively city celebration in Dehradun? See how Hotel Elara can host your functions, what to check before booking and how Weddings Vibe helps.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/hotel-elara#article',
+      headline: 'Hotel Elara Wedding Venue in Dehradun',
+      description: 'Planning a lively city celebration in Dehradun? Explore wedding functions, guest arrangements, venue facilities and estimated costs for a Hotel Elara wedding with Weddings Vibe.',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/hotel-elara',
+      },
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      inLanguage: 'en-IN',
+      articleSection: 'Wedding Venues',
+      keywords: [
+        'Hotel Elara wedding',
+        'Hotel Elara wedding cost',
+        'Wedding venue in Dehradun',
+        'Destination wedding in Dehradun',
+        'Banquet hall in Dehradun',
+        'City wedding hotel in Dehradun',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/hotel-elara#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Uttarakhand',
+          item: 'https://weddingsvibe.com/wedding-venues/uttarakhand',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Hotel Elara Wedding Venue in Dehradun',
+          item: 'https://weddingsvibe.com/wedding-venues/uttarakhand/hotel-elara',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/hotel-elara#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Elara wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listing starts from Rs 10 Lakh. The total cost depends on your wedding date, plate count, rooms and decor. Request an itemised quotation before booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is Hotel Elara?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Hotel Elara is a city wedding hotel in Dehradun, Uttarakhand. Share the exact map pin with your guests along with the function timings.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How many guests can it host?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listed guest capacity is 50 to 500. Confirm the capacity for your chosen event space and seating arrangement before booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a good fit for a destination wedding in Dehradun?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Hotel Elara suits families looking for the convenience of a city location. For a destination wedding in Dehradun, check room availability in advance so out-of-town guests have suitable accommodation.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we bring our own decorator or DJ?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Ask the hotel about its outside vendor policy before paying an advance, as some venues require couples to use in-house services.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is this wedding venue in Dehradun right for a small function?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listing starts at 50 guests, making it worth considering for smaller functions such as an engagement or haldi. Confirm the suitability of the selected event space with the hotel.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Pebbles Resort, Forest Vines and Trideus The Wild Fraser in Uttarakhand before finalising your Hotel Elara wedding.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Hotel Elara Wedding Venue in Dehradun',
       intro: 'Long guest list? Relatives who like to arrive early and leave late? A Hotel Elara wedding keeps everyone in the city, close to the shops, tailors and last-minute errands. It is a city wedding hotel in Dehradun for families who would rather celebrate than commute.',
@@ -4390,6 +9830,133 @@ export const venues = [
       title: 'Highland Resort Wedding Venue, Mussoorie | Weddings Vibe',
       description: 'Say your vows with the hills around you in Barlowganj. See function ideas for Hotel Highland Resort, what to check early and how Weddings Vibe can help.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Article',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/hotel-highland-resort#article',
+      headline: 'Hotel Highland Resort Wedding Venue in Mussoorie',
+      description: 'Say your vows with the hills around you in Barlowganj. Explore wedding function ideas, guest arrangements, venue planning tips and estimated costs for Hotel Highland Resort in Mussoorie.',
+      mainEntityOfPage: {
+        '@type': 'WebPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/hotel-highland-resort',
+      },
+      author: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Weddings Vibe',
+        url: 'https://weddingsvibe.com/',
+      },
+      inLanguage: 'en-IN',
+      articleSection: 'Wedding Venues',
+      keywords: [
+        'Hotel Highland Resort wedding',
+        'Highland Resort wedding cost',
+        'Wedding venue in Mussoorie',
+        'Destination wedding in Mussoorie',
+        'Wedding resort in Barlowganj',
+        'Hill station wedding in Mussoorie',
+      ],
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/hotel-highland-resort#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Uttarakhand',
+          item: 'https://weddingsvibe.com/wedding-venues/uttarakhand',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Hotel Highland Resort Wedding Venue in Mussoorie',
+          item: 'https://weddingsvibe.com/wedding-venues/uttarakhand/hotel-highland-resort',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/uttarakhand/hotel-highland-resort#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Highland wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listing starts from Rs 10 Lakh. Dates, catering plates, rooms and decor can change the total cost, so confirm each expense in writing before booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is the resort?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Hotel Highland Resort is a wedding resort in Barlowganj, Mussoorie. Share the map location with guests and arrange cabs from Dehradun in advance.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How many guests can attend?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listing shows a guest capacity of 100 to 300. Confirm the separate seated capacities of the banquet hall and lawn with the venue.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which months suit a hill station wedding in Mussoorie?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Spring and autumn are usually comfortable choices for a hill station wedding in Mussoorie. Avoid scheduling outdoor functions during heavy monsoon weeks and keep warm layers ready for winter.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How do we plan a destination wedding in Mussoorie for elderly guests?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Check accessibility, steps, parking distance and ground-floor room availability. Allow elderly guests time to rest after travelling.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can the party go on late?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Confirm the permitted function timings with the venue before booking the DJ. Schedule the loudest part of the celebration earlier in the evening.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Hotel Elara, Pebbles Resort and Forest Vines by DLS Hotels as alternative wedding venues in Mussoorie or nearby areas.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Hotel Highland Resort Wedding Venue in Mussoorie',
       intro: 'Shawls come out, chai goes round twice and nobody is in a hurry to go indoors. That is the charm of a Highland Resort wedding. If a hill station wedding in Mussoorie has been on your mind, start by picturing these days with mountains behind you.',
@@ -4481,6 +10048,337 @@ export const venues = [
       title: 'Park Grace Haridwar Wedding Venue | Weddings Vibe',
       description: 'Plan your rituals and celebrations close to the Ganga. Explore function ideas for DLS Park Grace, what to confirm early and how Weddings Vibe can help.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+      publisher: {
+        '@id': 'https://weddingsvibe.com/#organization',
+      },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://weddingsvibe.com/#organization',
+      name: 'Weddings Vibe',
+      url: 'https://weddingsvibe.com/',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace',
+      name: 'Park Grace Haridwar Wedding Venue | Weddings Vibe',
+      description: 'Plan your rituals and celebrations close to the Ganga. Explore function ideas for DLS Park Grace, what to confirm early and how Weddings Vibe can help.',
+      inLanguage: 'en-IN',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      publisher: {
+        '@id': 'https://weddingsvibe.com/#organization',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace#venue',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Haridwar Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/haridwar',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Park Grace Haridwar Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace#venue',
+      name: 'DLS Park Grace',
+      description: 'DLS Park Grace is a wedding venue on Rishikesh Road in the Bhoopatwala area of Haridwar, with a lawn and indoor banquet space for wedding functions and celebrations.',
+      url: 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Rishikesh Road, Bhoopatwala',
+        addressLocality: 'Haridwar',
+        addressRegion: 'Uttarakhand',
+        addressCountry: 'IN',
+      },
+      priceRange: 'Starting from INR 10,00,000',
+      maximumAttendeeCapacity: 400,
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding lawn',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Indoor banquet space',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Accommodation for close family',
+          value: true,
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Park Grace wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Weddings Vibe listing starts from Rs 10 Lakh. The final total depends on your date, meals, rooms and decor. Ask the venue for an itemised quote.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is DLS Park Grace?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'DLS Park Grace is a wedding hotel on Rishikesh Road, in the Bhoopatwala area of Haridwar. Share the map pin and arrival timings with your guests.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How many guests can it host?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listing shows a guest range of 50 to 400. Confirm the separate capacity of the lawn and indoor banquet space before booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we have the pheras outdoors?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The lawn can be used for outdoor functions. Keep a rain and winter backup arrangement ready for your ceremony.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it suited to a destination wedding in Haridwar?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It can suit families travelling together for wedding rituals. Confirm room availability, pick-up arrangements and rest time for senior guests.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we bring our own vendors?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Ask the hotel which services are provided in-house and which outside vendors are permitted before paying any vendor an advance.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can also compare Pebbles Resort, Hotel Elara and Hotel Highland Resort before finalising your Park Grace Haridwar wedding.',
+          },
+        },
+      ],
+    },
+  ],
+},schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+      publisher: {
+        '@id': 'https://weddingsvibe.com/#organization',
+      },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://weddingsvibe.com/#organization',
+      name: 'Weddings Vibe',
+      url: 'https://weddingsvibe.com/',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace',
+      name: 'Park Grace Haridwar Wedding Venue | Weddings Vibe',
+      description: 'Plan your rituals and celebrations close to the Ganga. Explore function ideas for DLS Park Grace, what to confirm early and how Weddings Vibe can help.',
+      inLanguage: 'en-IN',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      publisher: {
+        '@id': 'https://weddingsvibe.com/#organization',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace#venue',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Haridwar Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/haridwar',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Park Grace Haridwar Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace#venue',
+      name: 'DLS Park Grace',
+      description: 'DLS Park Grace is a wedding venue on Rishikesh Road in the Bhoopatwala area of Haridwar, with a lawn and indoor banquet space for wedding functions and celebrations.',
+      url: 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Rishikesh Road, Bhoopatwala',
+        addressLocality: 'Haridwar',
+        addressRegion: 'Uttarakhand',
+        addressCountry: 'IN',
+      },
+      priceRange: 'Starting from INR 10,00,000',
+      maximumAttendeeCapacity: 400,
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding lawn',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Indoor banquet space',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Accommodation for close family',
+          value: true,
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/haridwar/dls-park-grace#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Park Grace wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Weddings Vibe listing starts from Rs 10 Lakh. The final total depends on your date, meals, rooms and decor. Ask the venue for an itemised quote.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is DLS Park Grace?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'DLS Park Grace is a wedding hotel on Rishikesh Road, in the Bhoopatwala area of Haridwar. Share the map pin and arrival timings with your guests.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How many guests can it host?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listing shows a guest range of 50 to 400. Confirm the separate capacity of the lawn and indoor banquet space before booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we have the pheras outdoors?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The lawn can be used for outdoor functions. Keep a rain and winter backup arrangement ready for your ceremony.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it suited to a destination wedding in Haridwar?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It can suit families travelling together for wedding rituals. Confirm room availability, pick-up arrangements and rest time for senior guests.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we bring our own vendors?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Ask the hotel which services are provided in-house and which outside vendors are permitted before paying any vendor an advance.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can also compare Pebbles Resort, Hotel Elara and Hotel Highland Resort before finalising your Park Grace Haridwar wedding.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'DLS Park Grace Haridwar Wedding Venue',
       intro: 'Some families want the pandit, the elders’ blessings and the Ganga all within easy reach. A Park Grace Haridwar wedding is for them. Plan a destination wedding in Haridwar where the rituals get their full time and the fun still finds its place.',
@@ -4631,6 +10529,181 @@ export const venues = [
       title: 'Chokhi Dhani Jaisalmer Wedding | Weddings Vibe',
       description: 'Plan a Chokhi Dhani Jaisalmer wedding with lawns, poolside and Rajasthani style near the fort. Check your date with Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      publisher: {
+        '@id': 'https://weddingsvibe.com/#organization',
+      },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://weddingsvibe.com/#organization',
+      name: 'Weddings Vibe',
+      url: 'https://weddingsvibe.com/',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/suryagarh-jaisalmer/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jaisalmer/suryagarh-jaisalmer',
+      name: 'Suryagarh Jaisalmer Wedding | Weddings Vibe',
+      description: 'Plan a Suryagarh Jaisalmer wedding with courtyards, gardens and desert views on Sam Road. Check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/suryagarh-jaisalmer/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/suryagarh-jaisalmer/#venue',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/suryagarh-jaisalmer/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaisalmer Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Suryagarh Jaisalmer Wedding',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer/suryagarh-jaisalmer',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/suryagarh-jaisalmer/#venue',
+      name: 'Suryagarh Jaisalmer',
+      description: 'Suryagarh is a fort-style wedding venue on Sam Road in Jaisalmer, offering heritage courtyards, gardens, desert views and 83 rooms and suites. Its event spaces include the Bawdi area, Lake Garden, Celebration Garden and central courtyard.',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Sam Road',
+        addressLocality: 'Jaisalmer',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+      priceRange: 'Starting from INR 10,00,000',
+      numberOfRooms: 83,
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Bawdi area',
+          value: 'Stepwell area suitable for a small Haldi gathering',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Lake Garden',
+          value: 'Garden event space; listed with Celebration Garden for up to approximately 400 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Celebration Garden',
+          value: 'Garden event space; listed with Lake Garden for up to approximately 400 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Central courtyard',
+          value: 'Approximately 200 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Accommodation',
+          value: '83 rooms and suites',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Desert setting',
+          value: 'Fort-style heritage property on Sam Road, Jaisalmer',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/suryagarh-jaisalmer/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Suryagarh Jaisalmer wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'This is a premium palace budget. Dates, room nights, menu, decor and entertainment affect the cost, so request a written, itemised proposal.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Suryagarh Jaisalmer wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings suggest approximately 200 guests in the courtyard and approximately 400 in the larger gardens. Confirm both capacities with the hotel.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Why choose a fort style wedding venue on Sam Road?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You get desert scenery and fort-like architecture while Jaisalmer town stays within reach.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What makes a royal courtyard wedding in Jaisalmer special?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The open sky, carved stone and evening lamps create a setting that feels personal.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can guests visit places during a wedding near Kuldhara village?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. The old abandoned village is a short drive away, so guests can plan a morning outing between wedding functions.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'When is the best time to marry here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'October to March is generally the comfortable season. Winter weekends fill quickly, so enquire early.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What else can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Chokhi Dhani Jaisalmer and other Jaisalmer wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Chokhi Dhani Jaisalmer Wedding Venue',
       intro: 'Golden sandstone, folk drums and a long desert evening. A Chokhi Dhani Jaisalmer wedding lets your family celebrate the Rajasthani way, as a palace hotel wedding on Barmer Road Jaisalmer with the old city close by.',
@@ -4715,6 +10788,181 @@ export const venues = [
       title: 'Suryagarh Jaisalmer Wedding | Weddings Vibe',
       description: 'Plan a Suryagarh Jaisalmer wedding with courtyards, gardens and desert views on Sam Road. Check your date with Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      publisher: {
+        '@id': 'https://weddingsvibe.com/#organization',
+      },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://weddingsvibe.com/#organization',
+      name: 'Weddings Vibe',
+      url: 'https://weddingsvibe.com/',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/suryagarh-jaisalmer/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jaisalmer/suryagarh-jaisalmer',
+      name: 'Suryagarh Jaisalmer Wedding | Weddings Vibe',
+      description: 'Plan a Suryagarh Jaisalmer wedding with courtyards, gardens and desert views on Sam Road. Check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/suryagarh-jaisalmer/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/suryagarh-jaisalmer/#venue',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/suryagarh-jaisalmer/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaisalmer Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Suryagarh Jaisalmer Wedding',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer/suryagarh-jaisalmer',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/suryagarh-jaisalmer/#venue',
+      name: 'Suryagarh Jaisalmer',
+      description: 'Suryagarh is a fort-style wedding venue on Sam Road in Jaisalmer, offering heritage courtyards, gardens, desert views and 83 rooms and suites. Its event spaces include the Bawdi area, Lake Garden, Celebration Garden and central courtyard.',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Sam Road',
+        addressLocality: 'Jaisalmer',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+      priceRange: 'Starting from INR 10,00,000',
+      numberOfRooms: 83,
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Bawdi area',
+          value: 'Stepwell area suitable for a small Haldi gathering',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Lake Garden',
+          value: 'Garden event space; listed with Celebration Garden for up to approximately 400 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Celebration Garden',
+          value: 'Garden event space; listed with Lake Garden for up to approximately 400 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Central courtyard',
+          value: 'Approximately 200 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Accommodation',
+          value: '83 rooms and suites',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Desert setting',
+          value: 'Fort-style heritage property on Sam Road, Jaisalmer',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/suryagarh-jaisalmer/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Suryagarh Jaisalmer wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'This is a premium palace budget. Dates, room nights, menu, decor and entertainment affect the cost, so request a written, itemised proposal.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Suryagarh Jaisalmer wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings suggest approximately 200 guests in the courtyard and approximately 400 in the larger gardens. Confirm both capacities with the hotel.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Why choose a fort style wedding venue on Sam Road?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You get desert scenery and fort-like architecture while Jaisalmer town stays within reach.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What makes a royal courtyard wedding in Jaisalmer special?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The open sky, carved stone and evening lamps create a setting that feels personal.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can guests visit places during a wedding near Kuldhara village?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. The old abandoned village is a short drive away, so guests can plan a morning outing between wedding functions.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'When is the best time to marry here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'October to March is generally the comfortable season. Winter weekends fill quickly, so enquire early.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What else can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Chokhi Dhani Jaisalmer and other Jaisalmer wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Suryagarh Jaisalmer Wedding Venue',
       intro: 'The road runs through open desert, and then sandstone walls rise ahead. A Suryagarh Jaisalmer wedding begins with that first sight of a fort style wedding venue on Sam Road, glowing gold as your family arrives.',
@@ -4800,6 +11048,175 @@ export const venues = [
       title: 'Jaisalkot Jaisalmer Wedding | Weddings Vibe',
       description: 'Plan a Jaisalkot Jaisalmer wedding with lawn, hall and poolside spaces off Sam Road. Check your date with Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      publisher: {
+        '@id': 'https://weddingsvibe.com/#organization',
+      },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://weddingsvibe.com/#organization',
+      name: 'Weddings Vibe',
+      url: 'https://weddingsvibe.com/',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/jaisalkot/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jaisalmer/jaisalkot',
+      name: 'Jaisalkot Jaisalmer Wedding | Weddings Vibe',
+      description: 'Plan a Jaisalkot Jaisalmer wedding with lawn, hall and poolside spaces off Sam Road. Check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/jaisalkot/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/jaisalkot/#venue',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/jaisalkot/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaisalmer Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Jaisalkot Jaisalmer Wedding',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer/jaisalkot',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/jaisalkot/#venue',
+      name: 'Jaisalkot',
+      description: 'Jaisalkot is a boutique fort hotel wedding venue off Sam Road at Kuldhara Turn in Jaisalmer. The property offers a lawn, banquet hall, poolside event space and rooms on site.',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Sam Road, Kuldhara Turn',
+        addressLocality: 'Jaisalmer',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+      priceRange: 'Starting from INR 10,00,000',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Poolside event space',
+          value: 'Approximately 80 to 150 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Lawn',
+          value: 'Approximately 200 seated or 300 floating guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Banquet hall',
+          value: 'Indoor event space; confirm capacity with the property',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Accommodation',
+          value: 'Rooms available on site',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Boutique fort hotel setting',
+          value: true,
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/jaisalkot/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Jaisalkot Jaisalmer wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The cost changes with dates, room nights, plates, decor and entertainment. Ask for an itemised quote with each cost and applicable taxes listed separately.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Jaisalkot Jaisalmer wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings suggest approximately 200 seated and 300 floating guests for the lawn or hall. Confirm the capacity with the hotel for your specific setup.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Who should choose a boutique fort hotel wedding in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It suits couples who prefer a close circle, local character and a relaxed wedding pace.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there a wedding lawn near Kuldhara Turn here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. The property is off Sam Road at Kuldhara Turn and has an outdoor lawn.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Why plan a mid size destination wedding on Sam Road?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'A mid-size wedding can make travel and room arrangements easier to manage while allowing guests to explore Jaisalmer Fort and the dunes.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'When is the weather kind?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'October to March is generally the comfortable season for a Jaisalmer wedding. Guests should carry warm layers for cooler nights.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What else can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Suryagarh, Chokhi Dhani Jaisalmer and other Jaisalmer wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Jaisalkot Jaisalmer Wedding Venue',
       intro: 'Not every desert wedding needs five hundred chairs. A Jaisalkot Jaisalmer wedding suits families who want sandstone walls, quiet surroundings and faces they know, as a boutique fort hotel wedding in Jaisalmer.',
@@ -4887,6 +11304,172 @@ export const venues = [
       title: 'SKK The Fern Jaisalmer Wedding | Weddings Vibe',
       description: 'Plan an SKK The Fern Jaisalmer wedding with lawns, banquet space and on-site rooms near the station. Check your date with Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      publisher: {
+        '@id': 'https://weddingsvibe.com/#organization',
+      },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://weddingsvibe.com/#organization',
+      name: 'Weddings Vibe',
+      url: 'https://weddingsvibe.com/',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/skk-the-fern-jaisalmer/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jaisalmer/skk-the-fern-jaisalmer',
+      name: 'SKK The Fern Jaisalmer Wedding | Weddings Vibe',
+      description: 'Plan an SKK The Fern Jaisalmer wedding with lawns, banquet space and on-site rooms near the station. Check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/skk-the-fern-jaisalmer/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/skk-the-fern-jaisalmer/#venue',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/skk-the-fern-jaisalmer/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaisalmer Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'SKK The Fern Jaisalmer Wedding',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer/skk-the-fern-jaisalmer',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/skk-the-fern-jaisalmer/#venue',
+      name: 'SKK The Fern Jaisalmer',
+      description: 'SKK The Fern Jaisalmer is a wedding hotel in Jaisalmer offering lawns, banquet spaces and 104 rooms and suites. Its event spaces include Panchayat, Durbar banquet hall and Shahi Bagh. The property is located approximately 2 km from Jaisalmer Railway Station.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Jaisalmer',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+      priceRange: 'Starting from INR 10,00,000',
+      numberOfRooms: 104,
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Panchayat',
+          value: 'Approximately 300 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Durbar Banquet Hall',
+          value: 'Indoor banquet space',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Shahi Bagh',
+          value: 'Listed for up to 1,000 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Accommodation',
+          value: '104 rooms and suites',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Eco-friendly positioning',
+          value: 'Branded as an Ecotel property',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Railway station access',
+          value: 'Approximately 2 km from Jaisalmer Railway Station',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/skk-the-fern-jaisalmer/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the SKK The Fern Jaisalmer wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Rooms, plates, functions, decor and dates determine the wedding cost. Ask for an itemised quote that clearly shows taxes.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the SKK The Fern Jaisalmer wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The hotel group lists spaces ranging from about 150 guests to several thousand. Confirm the capacity for your chosen lawn or hall.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it an eco-friendly wedding hotel in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It is branded as an Ecotel property. Ask the hotel how its environmental practices apply to events, including water use and waste management.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How good is a wedding lawn near Jaisalmer Railway Station?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The station is approximately 2 km away, making guest pickups and transfers convenient.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we do a big fat wedding in Jaisalmer with rooms here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. The property has 104 rooms and suites. Very large guest lists may still require accommodation at nearby hotels.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What else can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Suryagarh, Jaisalkot and other Jaisalmer wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'SKK The Fern Jaisalmer Wedding Venue',
       intro: 'Some families do not do small. An SKK The Fern Jaisalmer wedding gives a long baraat space to dance and a roof for many of its members, ideal for a big fat wedding in Jaisalmer with rooms.',
@@ -4983,6 +11566,154 @@ export const venues = [
       title: 'Hotel Heritage Inn Jaisalmer Wedding | Weddings Vibe',
       description: 'A Hotel Heritage Inn Jaisalmer wedding with fort-city outings, lawn vows and poolside time on Sam Road. Ask Weddings Vibe about dates.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      publisher: {
+        '@id': 'https://weddingsvibe.com/#organization',
+      },
+    },
+    {
+      '@type': 'Organization',
+      '@id': 'https://weddingsvibe.com/#organization',
+      name: 'Weddings Vibe',
+      url: 'https://weddingsvibe.com/',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/hotel-heritage-inn-jaisalmer/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jaisalmer/hotel-heritage-inn-jaisalmer',
+      name: 'Hotel Heritage Inn Jaisalmer Wedding | Weddings Vibe',
+      description: 'A Hotel Heritage Inn Jaisalmer wedding with fort-city outings, lawn vows and poolside time on Sam Road. Ask Weddings Vibe about dates.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/hotel-heritage-inn-jaisalmer/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/hotel-heritage-inn-jaisalmer/#venue',
+      },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/hotel-heritage-inn-jaisalmer/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaisalmer Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Hotel Heritage Inn Jaisalmer Wedding',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer/hotel-heritage-inn-jaisalmer',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/hotel-heritage-inn-jaisalmer/#venue',
+      name: 'Hotel Heritage Inn Jaisalmer',
+      description: 'A wedding venue on Sam Road in Jaisalmer offering lawn, poolside and indoor hall settings, with rooms on site. The page describes a suggested guest range of 50 to 150; confirm the suitable capacity and layout directly with the venue.',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Sam Road',
+        addressLocality: 'Jaisalmer',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+      priceRange: 'Starting from INR 10,00,000',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding lawn',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Poolside event area',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Indoor hall',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Rooms on site',
+          value: true,
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/hotel-heritage-inn-jaisalmer/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Heritage Inn Jaisalmer wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Think of the wedding cost in four parts: rooms, plates, setting and entertainment. Ask the hotel to price each one for your dates.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Heritage Inn Jaisalmer wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Published numbers do not agree with each other. Share your guest list and ask the venue for a seating plan in writing.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Will a family destination wedding in Golden City tire our elders?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Not if outings stay optional and rooms are close to the functions.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is a poolside and lawn wedding in Jaisalmer comfortable in winter?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Afternoons are pleasant. After sunset, keep shawls and heaters ready.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How close is the fort?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Hotel Heritage Inn is on Sam Road, approximately 3 km from Jaisalmer Fort.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Hotel Heritage Inn Jaisalmer Wedding Venue',
       intro: 'Your mama is bargaining for a puppet, your cousins are lost somewhere near Patwon Ki Haveli, and lunch is in an hour. That is the happy chaos of a Hotel Heritage Inn Jaisalmer wedding, where the city becomes part of the celebration.',
@@ -5071,6 +11802,152 @@ export const venues = [
       title: 'Taj Gorbandh Palace Wedding | Weddings Vibe',
       description: 'Thinking of a Taj Gorbandh Palace wedding? See the lawn, indoor room, stay and timing points, then check your date with Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/taj-gorbandh-palace#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jaisalmer/taj-gorbandh-palace',
+      name: 'Taj Gorbandh Palace Wedding | Weddings Vibe',
+      description: 'Thinking of a Taj Gorbandh Palace wedding? See the lawn, indoor room, stay and timing points, then check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      about: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/taj-gorbandh-palace#venue',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/taj-gorbandh-palace#breadcrumb',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/taj-gorbandh-palace#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaisalmer',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Taj Gorbandh Palace Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer/taj-gorbandh-palace',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/taj-gorbandh-palace#venue',
+      name: 'Taj Gorbandh Palace, Jaisalmer',
+      description: 'Taj Gorbandh Palace is a sandstone palace-style wedding venue in Jaisalmer, featuring the Mewar Lawn, Qafila indoor event room and in-house catering facilities.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Jaisalmer',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+      maximumAttendeeCapacity: 1500,
+      priceRange: 'Starting from INR 10,00,000',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Mewar Lawn',
+          value: 'Outdoor wedding lawn for large gatherings; confirm exact seated and floating capacity',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Qafila Indoor Room',
+          value: 'Approximately 100 seated or 150 floating guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding Style',
+          value: 'Sandstone palace and haveli-style setting',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Catering',
+          value: 'In-house catering',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding Guest Range',
+          value: 'Approximately 35 to 1,500 guests, subject to event space and layout',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/taj-gorbandh-palace#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Gorbandh Palace wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The wedding cost depends on room nights, meals, season and event setup. Request a detailed proposal for your dates and check which services and charges are included.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Gorbandh Palace wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Mewar Lawn is listed for large gatherings, while the Qafila indoor room accommodates approximately 100 seated or 150 floating guests. Confirm the exact capacity for your event layout with the hotel.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What makes a haveli style destination wedding different?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'A haveli-style destination wedding offers traditional architectural details, carved stone, balconies and intimate spaces where family members can relax and spend time together between wedding functions.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is a sandstone palace wedding in Jaisalmer good for photographs?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. The sandstone architecture creates a distinctive backdrop, especially around sunset. Keep some time free for couple and family portraits.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Do we need to leave the city for a royal wedding lawn in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'No. Taj Gorbandh Palace is located within Jaisalmer, making it convenient for guests travelling to and from the railway station and nearby sightseeing locations.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Taj Gorbandh Palace Wedding Venue',
       intro: 'A gorbandh is the beaded ornament a camel wears around its neck on festive days. It is a fitting name for a place to dress up in, and a Taj Gorbandh Palace wedding gives you a sandstone palace wedding in Jaisalmer with that festive spirit.',
@@ -5159,6 +12036,157 @@ export const venues = [
       title: 'Himmatgarh Palace Jaisalmer Wedding | Weddings Vibe',
       description: 'Picture a Himmatgarh Palace Jaisalmer wedding near Vyas Chhatri and the fort. See stay and booking points, then check your date.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/himmatgarh-palace-jaisalmer#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jaisalmer/himmatgarh-palace-jaisalmer',
+      name: 'Himmatgarh Palace Jaisalmer Wedding | Weddings Vibe',
+      description: 'Picture a Himmatgarh Palace Jaisalmer wedding near Vyas Chhatri and the fort. See stay and booking points, then check your date.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      about: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/himmatgarh-palace-jaisalmer#venue',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/himmatgarh-palace-jaisalmer#breadcrumb',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/himmatgarh-palace-jaisalmer#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaisalmer',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Himmatgarh Palace Jaisalmer Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer/himmatgarh-palace-jaisalmer',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/himmatgarh-palace-jaisalmer#venue',
+      name: 'Himmatgarh Palace, Jaisalmer',
+      description: 'Himmatgarh Palace is a boutique heritage wedding venue in Jaisalmer, offering palace-style accommodation, a lawn and poolside event space near Vyas Chhatri and Jaisalmer Fort.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Jaisalmer',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+      maximumAttendeeCapacity: 1000,
+      priceRange: 'Starting from INR 10,00,000',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Poolside Event Space',
+          value: 'Approximately 80 to 150 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Palace Lawn',
+          value: 'Outdoor wedding ceremony and event space',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Boutique Heritage Accommodation',
+          value: 'Limited guest rooms',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Nearby Landmark',
+          value: 'Located near Vyas Chhatri',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Jaisalmer Fort',
+          value: 'Less than 2 km away, as stated in the venue listing',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding Guest Range',
+          value: 'Approximately 70 to 1000 guests, subject to event layout and venue confirmation',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/himmatgarh-palace-jaisalmer#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Himmatgarh Palace wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The wedding cost depends on your dates, rooms, menu and event setup. Request a written quotation with individual costs and applicable taxes listed.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Himmatgarh Palace wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Capacity figures vary across listings. Confirm the exact number of guests the hotel can accommodate, including seated capacity for each event space, before booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we plan a small destination wedding near Jaisalmer Fort here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. Himmatgarh Palace is a possible option for a small destination wedding near Jaisalmer Fort, which is stated to be less than 2 km away.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Why choose a wedding near Vyas Chhatri?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The location gives wedding guests convenient access to Vyas Chhatri, a popular sunset viewpoint in Jaisalmer, without requiring a separate bus journey.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Who will enjoy a boutique heritage wedding in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It can suit families who appreciate heritage surroundings, shorter walks and spending time together in a more intimate setting.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Himmatgarh Palace Jaisalmer Wedding Venue',
       intro: 'Across the road stand the Vyas Chhatris, and at sunset people walk over just to watch the sky. A Himmatgarh Palace Jaisalmer wedding puts that view on your doorstep, for a wedding near Vyas Chhatri that feels personal.',
@@ -5253,6 +12281,174 @@ export const venues = [
       title: 'Storii Jaisalmer Wedding Venue by ITC | Weddings Vibe',
       description: 'Haldi by the pool, sangeet indoors and desert evenings to remember. See how to plan your functions at Storii by ITC Hotels with help from Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/storii-by-itc-hotels-jaisalmer#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jaisalmer/storii-by-itc-hotels-jaisalmer',
+      name: 'Storii Jaisalmer Wedding Venue by ITC | Weddings Vibe',
+      description: 'Haldi by the pool, sangeet indoors and desert evenings to remember. See how to plan your functions at Storii by ITC Hotels with help from Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      about: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/storii-by-itc-hotels-jaisalmer#venue',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/storii-by-itc-hotels-jaisalmer#breadcrumb',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/storii-by-itc-hotels-jaisalmer#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaisalmer',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Storii Jaisalmer Wedding Venue by ITC Hotels',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer/storii-by-itc-hotels-jaisalmer',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/storii-by-itc-hotels-jaisalmer#venue',
+      name: 'Storii by ITC Hotels, Jaisalmer',
+      description: 'Storii by ITC Hotels is a desert wedding resort on Jodhpur–Jaisalmer Road, offering accommodation, poolside space, outdoor areas and indoor air-conditioned event spaces for wedding functions.',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Jodhpur–Jaisalmer Road',
+        addressLocality: 'Jaisalmer',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+      numberOfRooms: 130,
+      priceRange: 'Starting from INR 10,00,000',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Poolside Event Space',
+          value: 'Available for wedding functions, subject to venue approval and timings',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Indoor Event Space',
+          value: 'Suitable for mehendi and other wedding functions',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Air-Conditioned Event Space',
+          value: 'Indoor option for sangeet and other celebrations',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Outdoor Event Area',
+          value: 'Available for baraat and pheras, subject to venue arrangements',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Accommodation',
+          value: '130 guest rooms',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding Guest Capacity',
+          value: 'Capacity depends on the selected event space and seating arrangement; confirm with the hotel',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/storii-by-itc-hotels-jaisalmer#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Storii wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Weddings Vibe listing starts from Rs 10 Lakh. The final cost depends on rooms, meals, dates and decor, so request an itemised quote before booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is the hotel?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Storii by ITC Hotels is located on the Jodhpur–Jaisalmer Road in Rajasthan. It is an option for families planning a desert destination wedding in Jaisalmer.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How many guests can attend?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Guest capacity depends on the selected event space and seating arrangement. Share your expected guest count with the hotel and request the confirmed seated capacity for each function.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is a poolside wedding in Jaisalmer possible at Storii?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The property has poolside space that may be considered for wedding functions. Confirm event timings, pool access and venue permissions with the hotel, especially for evening celebrations.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which months are good for a destination wedding in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'November to February is generally a popular period for destination weddings in Jaisalmer because daytime temperatures are usually more comfortable. Evenings can be chilly, so plan accordingly.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What if it is too cold to dance outside?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The air-conditioned indoor event space can be considered for the sangeet. Confirm its capacity, availability and event closing time before finalising your stage and entertainment arrangements.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Suryagarh Jaisalmer, Jaisalmer Marriott Resort & Spa and Jaisalkot before choosing your wedding venue in Jaisalmer.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Storii Jaisalmer Wedding Venue by ITC Hotels',
       intro: 'Mornings are mild, the sandstone turns gold by evening and your cousins are already planning their outfits. A Storii Jaisalmer wedding gives the family a desert holiday along with the rituals. Think of it as a desert wedding resort in Jaisalmer where guests can stay, dress up and walk down to the next function.',
@@ -5347,6 +12543,184 @@ export const venues = [
       title: 'Jaisalmer Marriott Wedding Venue | Weddings Vibe',
       description: 'Pheras in the courtyard, dancing in the ballroom, haldi by the pool. Plan your functions at Jaisalmer Marriott Resort & Spa with Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/jaisalmer-marriott#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jaisalmer/jaisalmer-marriott',
+      name: 'Jaisalmer Marriott Wedding Venue | Weddings Vibe',
+      description: 'Pheras in the courtyard, dancing in the ballroom, haldi by the pool. Plan your functions at Jaisalmer Marriott Resort & Spa with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      about: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/jaisalmer-marriott#venue',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/jaisalmer-marriott#breadcrumb',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/jaisalmer-marriott#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaisalmer',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Jaisalmer Marriott Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer/jaisalmer-marriott',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/jaisalmer-marriott#venue',
+      name: 'Jaisalmer Marriott Resort & Spa',
+      description: 'Jaisalmer Marriott Resort & Spa is a destination wedding venue on Sam Road in Jaisalmer, featuring a central courtyard, poolside event space, Palm Garden, ballroom, indoor banquet facilities and 137 rooms.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Jaisalmer',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+      maximumAttendeeCapacity: 2000,
+      numberOfRooms: 137,
+      priceRange: 'Starting from INR 10,00,000',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Poolside Event Space',
+          value: 'Up to 180 seated guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Palm Garden',
+          value: 'Outdoor wedding and mehendi space',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Central Courtyard',
+          value: 'Up to 300 seated guests; floating capacity listed up to 2,000',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Ballroom',
+          value: 'Indoor wedding and sangeet venue',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Indoor Banquet',
+          value: 'Indoor event space',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Accommodation',
+          value: '137 rooms and suites',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Parking',
+          value: 'Approximately 25 cars',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding Guest Range',
+          value: 'Approximately 180 to 2,000 guests, depending on event layout',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/jaisalmer-marriott#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Marriott Jaisalmer wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Weddings Vibe listing starts from Rs 10 Lakh. The final cost depends on rooms, meals, dates and decor, so request a written cost breakdown before booking.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is it?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Jaisalmer Marriott Resort & Spa is located on Sam Road, along the Jaisalmer–Sam–Dhanana route near Kishan Ghat. Share the location pin with guests before they travel.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Will 2,000 people really fit?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listed figure of 2,000 refers to a floating crowd in the courtyard. Seated capacity is much lower, with the central courtyard listed for up to approximately 300 seated guests. Ask the venue for a layout for each function.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is a courtyard wedding in Jaisalmer too cold in winter?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Evenings in Jaisalmer can feel chilly during winter. Consider an earlier ceremony time and arrange heaters and shawls for guests.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What if we prefer an indoor sangeet?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can consider the ballroom or indoor banquet for an indoor sangeet. These spaces provide a more controlled setting for lighting and sound.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Does it work for a destination wedding in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. The resort is suitable for families who want to stay and celebrate at one property. Plan airport and railway station transfers in advance for arriving guests.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Storii by ITC Hotels Jaisalmer, Suryagarh Jaisalmer and Fort Rajwada before finalising your Jaisalmer wedding venue.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Jaisalmer Marriott Wedding Venue',
       intro: 'First the dhol, then your mausi asking where the chai is. A Jaisalmer Marriott wedding has space for both the grand moments and the family chaos. If you want a destination wedding in Jaisalmer with a big baraat energy, this one is worth a look.',
@@ -5445,6 +12819,170 @@ export const venues = [
       title: 'Fort Rajwada Wedding Venue, Jaisalmer | Weddings Vibe',
       description: 'Sandstone walls, open lawns and a terrace for slow evenings. See how your functions could run at Fort Rajwada and let Weddings Vibe help you plan.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/fort-rajwada-jaisalmer/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jaisalmer/fort-rajwada-jaisalmer',
+      name: 'Fort Rajwada Wedding Venue, Jaisalmer | Weddings Vibe',
+      description: 'Sandstone walls, open lawns and a terrace for slow evenings. See how your functions could run at Fort Rajwada and let Weddings Vibe help you plan.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/fort-rajwada-jaisalmer/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/fort-rajwada-jaisalmer/#venue',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/fort-rajwada-jaisalmer/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaisalmer',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Fort Rajwada',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/fort-rajwada-jaisalmer/#venue',
+      name: 'Fort Rajwada',
+      description: 'Fort Rajwada is a sandstone wedding venue in Jaisalmer, Rajasthan, featuring large lawns, a terrace and a poolside event area. It offers 95 rooms and suites and spaces for weddings and related celebrations.',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Jodhpur–Barmer Link Road, Indira Colony',
+        addressLocality: 'Jaisalmer',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+      numberOfRooms: 95,
+      maximumAttendeeCapacity: 1500,
+      priceRange: 'Wedding packages starting from INR 10,00,000',
+      currenciesAccepted: 'INR',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Poolside',
+          value: 'Event space with seating for up to 50 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Terrace',
+          value: 'Event space with seating for up to 250 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Lawn 1',
+          value: 'Outdoor wedding space with seating for up to 500 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Lawn 2',
+          value: 'Outdoor wedding space with seating for up to 1,000 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Guest Accommodation',
+          value: '95 rooms and suites',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/fort-rajwada-jaisalmer/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Rajwada wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Weddings Vibe listing starts from Rs 10 Lakh. The final cost depends on the wedding date, rooms, food plates and other arrangements. Request an itemised quotation to understand the package inclusions.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is Fort Rajwada located?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Fort Rajwada is located on Jodhpur–Barmer Link Road in Indira Colony, Jaisalmer, Rajasthan.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we have a lawn wedding in Jaisalmer in December?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. December is a popular period for outdoor weddings in Jaisalmer. Evenings can be cold, so arrange heaters and advise guests to bring warm clothing.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is the Fort Rajwada terrace big enough for a wedding function?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "The terrace is listed with seating capacity for up to 250 guests. For a larger dinner or gathering, consider using one of the venue's lawns.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we bring outside vendors to Fort Rajwada?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "Confirm the hotel's outside vendor policy before making payments. Some hotels may require couples to use approved or in-house vendors for catering, decor or music.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is Fort Rajwada suited to a royal wedding in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Fort Rajwada is suitable for couples seeking a sandstone palace-style setting with large lawns. Folk artists, traditional safas and heritage-inspired decor can complement the royal wedding atmosphere.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other wedding venues in Jaisalmer can we compare with Fort Rajwada?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Fort Rajwada with Jaisalmer Marriott Resort and Spa, Suryagarh and Storii by ITC Hotels Jaisalmer before finalising your wedding venue.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Fort Rajwada Wedding Venue in Jaisalmer',
       intro: 'Your dadi will love it. Your cousins will photograph every pillar. A Fort Rajwada wedding is for families who want a royal wedding in Jaisalmer, with turbans, folk singers and a little drama at the baraat.',
@@ -5536,6 +13074,159 @@ export const venues = [
       title: 'Mandir Palace Wedding Venue, Jaisalmer | Weddings Vibe',
       description: 'A palace lawn in the heart of Jaisalmer for a close-knit celebration. See how to plan each function and get help from Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/welcomheritage-mandir-palace/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jaisalmer/welcomheritage-mandir-palace',
+      name: 'Mandir Palace Wedding Venue, Jaisalmer | Weddings Vibe',
+      description: 'A palace lawn in the heart of Jaisalmer for a close-knit celebration. See how to plan each function and get help from Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/welcomheritage-mandir-palace/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/welcomheritage-mandir-palace/#venue',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/welcomheritage-mandir-palace/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaisalmer',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'WelcomHeritage Mandir Palace',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/welcomheritage-mandir-palace/#venue',
+      name: 'WelcomHeritage Mandir Palace',
+      description: 'WelcomHeritage Mandir Palace is a heritage wedding venue near Gandhi Chowk in Jaisalmer, Rajasthan. It features a palace lawn for wedding ceremonies and celebrations, along with heritage rooms for guests.',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Gandhi Chowk Road, Sadar Bazar',
+        addressLocality: 'Jaisalmer',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+      maximumAttendeeCapacity: 250,
+      priceRange: 'Wedding packages starting from INR 10,00,000',
+      currenciesAccepted: 'INR',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Palace Lawn',
+          value: 'Outdoor wedding space with seating for up to 200 guests and floating capacity for up to 250 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Heritage Accommodation',
+          value: 'Heritage guest rooms available on site',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding Functions',
+          value: 'Suitable for welcome gatherings, mehendi, sangeet and wedding ceremonies',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/welcomheritage-mandir-palace/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the WelcomHeritage wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Weddings Vibe listing starts from Rs 10 Lakh. The final cost depends on the wedding date, rooms, food plates and decor. Request an itemised quotation to understand the package inclusions.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is WelcomHeritage Mandir Palace located?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'WelcomHeritage Mandir Palace is located on Gandhi Chowk Road in Sadar Bazar, Jaisalmer, Rajasthan.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is Mandir Palace suitable for an intimate wedding in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. The venue is suitable for a close-knit wedding celebration, particularly for families who prefer a smaller gathering in a heritage palace setting.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can 400 people attend a wedding at Mandir Palace?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listed floating capacity is up to 250 guests, so a gathering of 400 people exceeds the stated capacity. Consider a larger wedding venue for a guest list of that size.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What makes Mandir Palace a heritage wedding venue in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Mandir Palace offers a palace setting and heritage rooms on site. Couples can complement the venue with folk musicians, traditional safas and heritage-inspired wedding decor.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is the Mandir Palace lawn suitable for winter weddings?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The lawn can be considered for winter wedding functions, but Jaisalmer evenings can be cold. Arrange heaters, shawls and warm drinks to keep guests comfortable.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other wedding venues in Jaisalmer can we compare with Mandir Palace?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare WelcomHeritage Mandir Palace with Fort Rajwada, Jaisalmer Marriott Resort and Spa, and Storii by ITC Hotels Jaisalmer before choosing your wedding venue.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Mandir Palace Wedding Venue in Jaisalmer',
       intro: 'Imagine your baraat stepping out into the old city, and the neighbours peeking from their windows. A Mandir Palace wedding puts you near Gandhi Chowk, right in the middle of Jaisalmer life. For a heritage wedding in Jaisalmer that feels personal, that is a lovely start.',
@@ -5630,6 +13321,175 @@ export const venues = [
       title: 'Desert Tulip Wedding Venue, Jaisalmer | Weddings Vibe',
       description: 'Courtyard pheras, a rooftop sangeet and a terrace for your closest people. See how to plan your functions at Desert Tulip with Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/desert-tulip-jaisalmer/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jaisalmer/desert-tulip-jaisalmer',
+      name: 'Desert Tulip Wedding Venue, Jaisalmer | Weddings Vibe',
+      description: 'Courtyard pheras, a rooftop sangeet and a terrace for your closest people. See how to plan your functions at Desert Tulip with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/desert-tulip-jaisalmer/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/desert-tulip-jaisalmer/#venue',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/desert-tulip-jaisalmer/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaisalmer',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Desert Tulip Wedding Venue',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/desert-tulip-jaisalmer/#venue',
+      name: 'Desert Tulip',
+      description: 'Desert Tulip is a wedding venue in Jaisalmer featuring a central courtyard, Meherab Rooftop, ballroom and Saanjh Terrace. The venue has 64 guest rooms and event spaces for wedding functions.',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Jodhpur Road, NH 15',
+        addressLocality: 'Jaisalmer',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+      numberOfRooms: 64,
+      maximumAttendeeCapacity: 1200,
+      priceRange: 'Wedding packages starting from INR 10,00,000',
+      currenciesAccepted: 'INR',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Central Courtyard',
+          value: 'Wedding function space with seating capacity of up to 800 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Meherab Rooftop',
+          value: 'Rooftop event space with seating capacity of up to 450 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Ballroom',
+          value: 'Indoor event space with seating capacity of up to 250 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Saanjh Terrace',
+          value: 'Terrace event space with seating capacity of up to 80 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Guest Accommodation',
+          value: '64 guest rooms',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Parking',
+          value: 'Parking for approximately 100 cars',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/desert-tulip-jaisalmer/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Desert Tulip hotel wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Weddings Vibe listing starts from Rs 10 Lakh. Dates, rooms, food plates, decor and music can affect the final cost. Ask the venue for a detailed breakdown of what is included in the package.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is Desert Tulip located?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Desert Tulip is located on Jodhpur Road, along NH 15 in Jaisalmer, Rajasthan.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is Desert Tulip suitable for a big wedding in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listed overall capacity is up to 1,200 standing guests. For seated functions, capacity depends on the selected space: the Central Courtyard accommodates up to 800, Meherab Rooftop up to 450, the Ballroom up to 250 and Saanjh Terrace up to 80.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we hold a rooftop wedding in Jaisalmer in January?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'A rooftop wedding can be planned in January, but temperatures can drop after sunset. Consider arranging heaters and hot drinks, and keep the ballroom as a backup option.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which space at Desert Tulip is suitable for the pheras?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Central Courtyard is suitable for a large wedding gathering, with seating for up to 800 guests. For a smaller ceremony, the layout can be planned around the mandap and the guest count.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we book outside vendors at Desert Tulip?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Check with the hotel about its in-house services, outside vendor permissions and any additional charges before paying an advance.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other wedding venues in Jaisalmer can we compare with Desert Tulip?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Desert Tulip with Fort Rajwada, Jaisalmer Marriott Resort and Spa, and WelcomHeritage Mandir Palace before finalising your wedding venue.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Desert Tulip Wedding Venue in Jaisalmer',
       intro: 'Every family has that one list that keeps growing. Mama’s neighbours, papa’s office friends, the cousin nobody has seen in years. A Desert Tulip wedding can take them all in, which makes it a handy pick for a big wedding in Jaisalmer.',
@@ -5721,6 +13581,165 @@ export const venues = [
       title: 'Sairafort Jaisalmer Wedding Venue | Weddings Vibe',
       description: 'A lawn for the big moments and a banquet hall for the cosy ones. See how your functions could run at Sairafort Sarovar Portico with Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/sairafort-sarovar-portico-jaisalmer/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jaisalmer/sairafort-sarovar-portico-jaisalmer',
+      name: 'Sairafort Jaisalmer Wedding Venue | Weddings Vibe',
+      description: 'A lawn for the big moments and a banquet hall for the cosy ones. See how your functions could run at Sairafort Sarovar Portico with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/sairafort-sarovar-portico-jaisalmer/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/sairafort-sarovar-portico-jaisalmer/#venue',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/sairafort-sarovar-portico-jaisalmer/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaisalmer',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Sairafort Sarovar Portico',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer/sairafort-sarovar-portico-jaisalmer',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/sairafort-sarovar-portico-jaisalmer/#venue',
+      name: 'Sairafort Sarovar Portico',
+      description: 'A hotel wedding venue in Jaisalmer featuring an outdoor lawn and an indoor banquet hall, suitable for destination weddings and family celebrations.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'RIICO Industrial Area',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+      numberOfRooms: 53,
+      maximumAttendeeCapacity: 500,
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Outdoor Wedding Lawn',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Indoor Banquet Hall',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Guest Accommodation',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding Event Space',
+          value: true,
+        },
+      ],
+      priceRange: 'Wedding packages starting from INR 10,00,000',
+      currenciesAccepted: 'INR',
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/sairafort-sarovar-portico-jaisalmer/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Sarovar Portico wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Wedding listings for Sairafort Sarovar Portico start from Rs 10 Lakh. The final cost depends on the wedding date, accommodation, meals, decor and number of functions. Request an itemised quotation for accurate pricing.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is Sairafort Sarovar Portico located?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Sairafort Sarovar Portico is located in the RIICO Industrial Area in Jaisalmer, Rajasthan, approximately 4.8 km from Jaisalmer Fort.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is Sairafort Sarovar Portico suitable for a small wedding in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. The venue listing starts at approximately 70 guests and offers an outdoor lawn and an indoor banquet hall for wedding functions and family celebrations.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we plan a wedding near Jaisalmer Fort from Sairafort Sarovar Portico?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. Couples can organise their wedding at Sairafort Sarovar Portico and plan visits to Jaisalmer Fort between functions, allowing additional time for travel and sightseeing.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is Sairafort Sarovar Portico suitable for a winter wedding?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Winter is a popular season for weddings in Jaisalmer. For outdoor evening functions, couples should arrange heaters and consider scheduling quieter ceremonies earlier in the day.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we bring our own caterer or DJ to Sairafort Sarovar Portico?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "Couples should confirm the hotel's outside vendor policy before booking their own caterer or DJ, as some wedding services may be handled in-house.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other wedding venues can we compare in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Other wedding venues to compare in Jaisalmer include Mandir Palace, Desert Tulip and Fort Rajwada.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Sairafort Jaisalmer Wedding Venue by Sarovar Portico',
       intro: 'Not every wedding needs a thousand chairs. A Sairafort Jaisalmer wedding works nicely when you want a proper celebration without losing track of your own guests. Think of a small wedding in Jaisalmer with Rajasthani touches, good food and one lively lawn.',
@@ -5811,6 +13830,166 @@ export const venues = [
       title: 'Club Mahindra Jaisalmer Wedding Venue | Weddings Vibe',
       description: 'A desert-themed resort with an indoor banquet hall near Airport Road. See how your functions could run and let Weddings Vibe help you plan.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/club-mahindra-jaisalmer/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jaisalmer/club-mahindra-jaisalmer',
+      name: 'Club Mahindra Jaisalmer Wedding Venue | Weddings Vibe',
+      description: 'A desert-themed resort with an indoor banquet hall near Airport Road. See how your functions could run and let Weddings Vibe help you plan.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/club-mahindra-jaisalmer/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/club-mahindra-jaisalmer/#venue',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/club-mahindra-jaisalmer/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaisalmer',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Club Mahindra Jaisalmer',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer/club-mahindra-jaisalmer',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/club-mahindra-jaisalmer/#venue',
+      name: 'Club Mahindra Jaisalmer',
+      description: 'A desert-themed resort wedding venue on New Civil Airport Road in Thawha, Jaisalmer, featuring an indoor banquet hall and guest accommodation.',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'New Civil Airport Road, Thawha',
+        addressLocality: 'Jaisalmer',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+      numberOfRooms: 69,
+      maximumAttendeeCapacity: 300,
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Indoor Banquet Hall',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding Event Space',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Guest Accommodation',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Desert-Themed Wedding Setting',
+          value: true,
+        },
+      ],
+      priceRange: 'Wedding packages starting from INR 10,00,000',
+      currenciesAccepted: 'INR',
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/club-mahindra-jaisalmer/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Club Mahindra wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Wedding listings for Club Mahindra Jaisalmer start from Rs 10 Lakh. The final cost depends on the wedding dates, accommodation, meals, decor and number of functions. Request an itemised quotation to understand the total expenses.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is Club Mahindra Jaisalmer located?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort is listed on New Civil Airport Road in Thawha, Jaisalmer, Rajasthan. Guests should also receive the exact map location before travelling.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is Club Mahindra Jaisalmer suitable for a wedding with 400 guests?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listed banquet hall capacity is up to 300 guests in a floating arrangement or 150 guests in a seated arrangement. Couples planning for 400 guests should consider larger wedding venues.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can the entire wedding take place indoors at Club Mahindra Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listed banquet space is indoors and can be considered for wedding functions. Couples should confirm whether additional outdoor areas are available for welcome gatherings or smaller ceremonies.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How do we plan a desert theme wedding in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'A desert-themed wedding can include mustard, rust and deep red decor, traditional folk performances, safas for the baraat and desert-inspired decorative elements.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How late can wedding music play at Club Mahindra Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Couples should confirm the permitted music timings and closing hours with the resort in writing before booking a DJ or folk music performers.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other wedding venues can we compare in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Other wedding venues to compare in Jaisalmer include Sairafort Sarovar Portico, Desert Tulip and Jaisalmer Marriott Resort and Spa.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Club Mahindra Jaisalmer Wedding Venue',
       intro: 'Sand outside, music inside and everyone’s room just down the corridor. That is the easy part of a Club Mahindra Jaisalmer wedding. If you like the idea of a resort wedding in Jaisalmer that stays manageable, start here.',
@@ -5904,6 +14083,171 @@ export const venues = [
       title: 'Lal Garh Fort Wedding Venue, Jaisalmer | Weddings Vibe',
       description: 'A fort-style setting near Amar Sagar Pol with a lawn, terrace, hall and poolside. See how to plan your functions with help from Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/lal-garh-fort/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/jaisalmer/lal-garh-fort',
+      name: 'Lal Garh Fort Wedding Venue, Jaisalmer | Weddings Vibe',
+      description: 'A fort-style setting near Amar Sagar Pol with a lawn, terrace, hall and poolside. See how to plan your functions with help from Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/lal-garh-fort/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/lal-garh-fort/#venue',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/lal-garh-fort/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Jaisalmer',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Lal Garh Fort',
+          item: 'https://weddingsvibe.com/wedding-venues/jaisalmer/lal-garh-fort',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/lal-garh-fort/#venue',
+      name: 'Hotel Lal Garh Fort and Palace',
+      description: 'A heritage-style wedding venue near Amar Sagar Pol in Jaisalmer, featuring a lawn, terrace, indoor hall, poolside event space and guest accommodation.',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Near Amar Sagar Pol',
+        addressLocality: 'Jaisalmer',
+        addressRegion: 'Rajasthan',
+        addressCountry: 'IN',
+      },
+      maximumAttendeeCapacity: 500,
+      numberOfRooms: 32,
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding Lawn',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Terrace Event Space',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Indoor Banquet Hall',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Poolside Event Space',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Guest Accommodation',
+          value: true,
+        },
+      ],
+      priceRange: 'Wedding packages starting from INR 10,00,000',
+      currenciesAccepted: 'INR',
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/jaisalmer/lal-garh-fort/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Lal Garh wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Wedding listings for Lal Garh Fort start from Rs 10 Lakh. The final cost depends on the wedding dates, accommodation, meals, decor and number of functions. Request an itemised quotation for accurate pricing.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is Hotel Lal Garh Fort and Palace located?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Hotel Lal Garh Fort and Palace is listed near Amar Sagar Pol in Jaisalmer, Rajasthan. Guests should receive the exact location pin before travelling because roads in the old city can be confusing.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can 500 people attend a wedding at Lal Garh Fort?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The lawn can accommodate up to 500 guests in a floating arrangement. Seated capacity is considerably lower, so seating plans should be confirmed for each function.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is Lal Garh Fort suitable for a small fort wedding in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. Its heritage-style setting, lawn, terrace, hall and poolside spaces make it an option for intimate family celebrations and smaller destination weddings in Jaisalmer.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is the terrace at Lal Garh Fort suitable for evening wedding functions?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The terrace can be used for evening functions, but winter nights in Jaisalmer can be cold. Couples should arrange suitable heating and shawls or consider moving the event indoors.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What makes Lal Garh Fort a heritage palace wedding venue in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "Lal Garh Fort offers a fort-style backdrop, on-site guest rooms and proximity to Jaisalmer's old city, making it an option for couples looking for a heritage-inspired destination wedding.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other wedding venues can we compare in Jaisalmer?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Couples can also compare Mandir Palace, Fort Rajwada and Sairafort Sarovar Portico when exploring wedding venues in Jaisalmer.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Lal Garh Fort Wedding Venue in Jaisalmer',
       intro: 'Some couples want a fort, not a football ground. A Lal Garh Fort wedding suits those who like old-city charm and a guest list they can actually greet one by one. For a small fort wedding in Jaisalmer, this address near Amar Sagar Pol deserves a look.',
@@ -6066,375 +14410,882 @@ export const venues = [
       ctaText: 'Tell us your dates and guest count. We will check the Indira Nikunj Rishikesh wedding cost and call you with options for your Hotel Indira Nikunj wedding.',
     },
   },
+{
+  slug: 'the-westin-resort-and-spa-himalayas',
+  citySlug: 'rishikesh',
+  name: 'The Westin Resort & Spa, Himalayas',
+  location: 'Khasra No 605, Narendra Nagar, Sakalana, Rishikesh, Uttarakhand',
+  capacity: '750 - 1000 guests',
+  // FILL THIS: ask the client. 0 means "price on request".
+  startingPrice: 10,
+  startingPriceGuests: 750,
+  priceIncludes: [
+    'Expansive outdoor Grand Ballroom space',
+    'Luxury guest rooms and suites on site (120 to 141)',
+    'Mountain-view hospitality in Narendra Nagar',
+  ],
+  spaces: [
+    'Grand Ballroom (up to 750 seated, 1000 floating)',
+  ],
+  images: [
+    '/images/rishikesh/thewistern/61aec5d3-1215-427f-a59c-8a4c0f4206ac.webp',
+    '/images/rishikesh/thewistern/1b4936cb-e7b8-4b0c-999d-10d1a2a6da0e_compressed.webp',
+    '/images/rishikesh/thewistern/1b4936cb-e7b8-4b0c-999d-10d1a2a6da0e.webp',
+    '/images/rishikesh/thewistern/8eb39911-1b0b-4df5-bcf5-6aca77939783.webp',
+    '/images/rishikesh/thewistern/4083e5e3-3c67-4460-bffe-869b9588cdff_compressed.webp',
+  ],
+  meta: {
+    title: 'Westin Himalayas Wedding, Rishikesh | Weddings Vibe',
+    description: 'Plan a Westin Himalayas wedding in Narendra Nagar, with hill views, lawns, a ballroom and poolside spaces. Check your date with us.',
+  },
+  schema: {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Article',
+        '@id': 'https://weddingsvibe.com/wedding-venues/rishikesh/the-westin-resort-and-spa-himalayas#article',
+        mainEntityOfPage: {
+          '@type': 'WebPage',
+          '@id': 'https://weddingsvibe.com/wedding-venues/rishikesh/the-westin-resort-and-spa-himalayas',
+        },
+        headline: 'The Westin Himalayas Wedding Venue near Rishikesh',
+        description: 'Plan a Westin Himalayas wedding in Narendra Nagar, with hill views, lawns, a ballroom and poolside spaces. Check your date with us.',
+        author: {
+          '@type': 'Organization',
+          name: 'Weddings Vibe',
+          url: 'https://weddingsvibe.com/',
+        },
+        publisher: {
+          '@type': 'Organization',
+          name: 'Weddings Vibe',
+          url: 'https://weddingsvibe.com/',
+        },
+        articleSection: 'Wedding Venues',
+        inLanguage: 'en-IN',
+        keywords: [
+          'Westin Himalayas wedding',
+          'Westin Rishikesh wedding cost',
+          'mountain view wedding resort in Rishikesh',
+          'wedding resort in Narendra Nagar',
+          'poolside mehendi venue in Rishikesh',
+          'luxury destination wedding near Rishikesh',
+        ],
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': 'https://weddingsvibe.com/wedding-venues/rishikesh/the-westin-resort-and-spa-himalayas#breadcrumb',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Home',
+            item: 'https://weddingsvibe.com/',
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'Wedding Venues',
+            item: 'https://weddingsvibe.com/wedding-venues',
+          },
+          {
+            '@type': 'ListItem',
+            position: 3,
+            name: 'Rishikesh Wedding Venues',
+            item: 'https://weddingsvibe.com/wedding-venues/rishikesh',
+          },
+          {
+            '@type': 'ListItem',
+            position: 4,
+            name: 'The Westin Himalayas Wedding Venue',
+            item: 'https://weddingsvibe.com/wedding-venues/rishikesh/the-westin-resort-and-spa-himalayas',
+          },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/rishikesh/the-westin-resort-and-spa-himalayas#faq',
+        mainEntity: [
+          {
+            '@type': 'Question',
+            name: 'What is the Westin Rishikesh wedding cost?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'It starts from Rs 10 Lakh. Rooms, plates, decor, travel and your date change the total, so ask for an itemised quote with taxes.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Is this a mountain view wedding resort in Rishikesh?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'The resort is set in the hills of Narendra Nagar, above Rishikesh. Views differ by spot, so walk the lawn before fixing the mandap.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Where is this wedding resort in Narendra Nagar?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'It is about 45 minutes from Jolly Grant Airport in Dehradun. Share the location pin and group your pick-ups.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Can we use the pool deck as a poolside mehendi venue in Rishikesh?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'You can, if the group is small. Think cousins, aunts and a few close friends. Before inviting everyone, ask the resort how many chairs will really fit around the water.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Is it right for a luxury destination wedding near Rishikesh?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'It suits families who want guests to stay together for two or three days.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Which month suits a Westin Himalayas wedding?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'October to April is usually pleasant. Winter evenings are cold, and monsoon travel on hill roads can be slow.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Which other venues can we see?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Look at Hotel Indira Nikunj, Taj Rishikesh Resort and more Rishikesh wedding venues.',
+            },
+          },
+        ],
+      },
+    ],
+  },
+  story: {
+    title: 'The Westin Himalayas Wedding Venue near Rishikesh',
+    intro: 'You wake up to layers of green hills, and the loudest thing around is your own family. A Westin Himalayas wedding is for couples who want a mountain view wedding resort in Rishikesh, a little above the bustle of the town.',
+    facts: 'Ballroom, lawn and poolside deck · From Rs 10 Lakh',
+    heroAlt: 'Lawn wedding with hill views at The Westin Resort and Spa, Himalayas',
+    functionsTitle: 'Three days that feel like a holiday',
+    functionsIntro: 'Once guests reach the hills, they stay, eat and celebrate together. Here is how Weddings Vibe would plan your Westin Himalayas wedding so there is time to enjoy it too.',
+    functions: [
+      {
+        title: 'Welcome under the sky',
+        meta: 'Lawn',
+        text: 'Greet guests with a warm drink and light snacks as they arrive. Keep shawls in a basket, skip long speeches and let people take in the view.',
+        image: '',
+        label: 'Welcome under the sky',
+        alt: 'Welcome under the sky at The Westin Resort & Spa, Himalayas',
+      },
+      {
+        title: 'Mehendi by the water',
+        meta: 'Poolside Deck',
+        text: 'For a poolside mehendi venue in Rishikesh, pick a late morning with soft sun. Add swings, cane chairs and enough mehendi artists, and keep children supervised near the pool.',
+        image: '',
+        label: 'Mehendi by the water',
+        alt: 'Mehendi by the water at The Westin Resort & Spa, Himalayas',
+      },
+      {
+        title: 'Sangeet indoors',
+        meta: 'Grand Ballroom',
+        text: 'A pillarless room means every guest can see the stage. Give the performances one good rehearsal and send your DJ and music team the final songs early.',
+        image: '',
+        label: 'Sangeet indoors',
+        alt: 'Sangeet indoors at The Westin Resort & Spa, Himalayas',
+      },
+      {
+        title: 'Pheras with the hills behind',
+        meta: 'Lawn',
+        text: 'Ask your pandit about a late afternoon muhurat. Keep the decor low, secure it well against hill winds and light the path before sunset.',
+        image: '',
+        label: 'Pheras with the hills behind',
+        alt: 'Pheras with the hills behind at The Westin Resort & Spa, Himalayas',
+      },
+    ],
+    knowTitle: 'Sort these early',
+    know: [
+      ['Guest count', 'A luxury destination wedding near Rishikesh works best with a firm list. Confirm who is coming before you block rooms or book cars.'],
+      ['Stay and travel', 'Give elders rooms that need the least walking. The drive up to this wedding resort in Narendra Nagar has bends, so warn anyone who gets car sick.'],
+      ['Food', 'Ask for a tasting and include a Garhwali counter, so guests take home a taste of the hills. Browse our catering ideas.'],
+      ['Pictures', 'Hill light changes quickly. Fix a portrait time with your photographer and do not let the functions eat into it.'],
+    ],
+    faqTitle: 'Your questions, answered',
+    faqs: [
+      ['What is the Westin Rishikesh wedding cost?', 'It starts from Rs 10 Lakh. Rooms, plates, decor, travel and your date change the total, so ask for an itemised quote with taxes.'],
+      ['Is this a mountain view wedding resort in Rishikesh?', 'The resort is set in the hills of Narendra Nagar, above Rishikesh. Views differ by spot, so walk the lawn before fixing the mandap.'],
+      ['Where is this wedding resort in Narendra Nagar?', 'It is about 45 minutes from Jolly Grant Airport in Dehradun. Share the location pin and group your pick-ups.'],
+      ['Can we use the pool deck as a poolside mehendi venue in Rishikesh?', 'You can, if the group is small. Think cousins, aunts and a few close friends. Before inviting everyone, ask the resort how many chairs will really fit around the water.'],
+      ['Is it right for a luxury destination wedding near Rishikesh?', 'It suits families who want guests to stay together for two or three days.'],
+      ['Which month suits a Westin Himalayas wedding?', 'October to April is usually pleasant. Winter evenings are cold, and monsoon travel on hill roads can be slow.'],
+      ['Which other venues can we see?', 'Look at Hotel Indira Nikunj, Taj Rishikesh Resort and more Rishikesh wedding venues.'],
+    ],
+    ctaTitle: 'Picture your vows in the hills?',
+    ctaText: 'Tell us your dates and guest count. We will check the Westin Rishikesh wedding cost and call you with options for your Westin Himalayas wedding.',
+  },
+},
 
   {
-    slug: 'the-westin-resort-and-spa-himalayas',
-    citySlug: 'rishikesh',
-    name: 'The Westin Resort & Spa, Himalayas',
-    location: 'Khasra No 605, Narendra Nagar, Sakalana, Rishikesh, Uttarakhand',
-    capacity: '750 - 1000 guests',
-    // FILL THIS: ask the client. 0 means "price on request".
-    startingPrice: 10,
-    startingPriceGuests: 750,
-    priceIncludes: [
-      'Expansive outdoor Grand Ballroom space',
-      'Luxury guest rooms and suites on site (120 to 141)',
-      'Mountain-view hospitality in Narendra Nagar',
-    ],
-    spaces: [
-      'Grand Ballroom (up to 750 seated, 1000 floating)',
-    ],
-    images: [
-      '/images/rishikesh/thewistern/61aec5d3-1215-427f-a59c-8a4c0f4206ac.webp',
-      '/images/rishikesh/thewistern/1b4936cb-e7b8-4b0c-999d-10d1a2a6da0e_compressed.webp',
-      '/images/rishikesh/thewistern/1b4936cb-e7b8-4b0c-999d-10d1a2a6da0e.webp',
-      '/images/rishikesh/thewistern/8eb39911-1b0b-4df5-bcf5-6aca77939783.webp',
-      '/images/rishikesh/thewistern/4083e5e3-3c67-4460-bffe-869b9588cdff_compressed.webp'
-    ],
-    meta: {
-      title: 'Westin Himalayas Wedding, Rishikesh | Weddings Vibe',
-      description: 'Plan a Westin Himalayas wedding in Narendra Nagar, with hill views, lawns, a ballroom and poolside spaces. Check your date with us.',
-    },
-    story: {
-      title: 'The Westin Himalayas Wedding Venue near Rishikesh',
-      intro: 'You wake up to layers of green hills, and the loudest thing around is your own family. A Westin Himalayas wedding is for couples who want a mountain view wedding resort in Rishikesh, a little above the bustle of the town.',
-      facts: 'Ballroom, lawn and poolside deck · From Rs 10 Lakh',
-      heroAlt: 'Lawn wedding with hill views at The Westin Resort and Spa, Himalayas',
-      functionsTitle: 'Three days that feel like a holiday',
-      functionsIntro: 'Once guests reach the hills, they stay, eat and celebrate together. Here is how Weddings Vibe would plan your Westin Himalayas wedding so there is time to enjoy it too.',
-      functions: [
-        {
-          title: 'Welcome under the sky',
-          meta: 'Lawn',
-          text: 'Greet guests with a warm drink and light snacks as they arrive. Keep shawls in a basket, skip long speeches and let people take in the view.',
-          image: '',
-          label: 'Welcome under the sky',
-          alt: 'Welcome under the sky at The Westin Resort & Spa, Himalayas',
-        },
-        {
-          title: 'Mehendi by the water',
-          meta: 'Poolside Deck',
-          text: 'For a poolside mehendi venue in Rishikesh, pick a late morning with soft sun. Add swings, cane chairs and enough mehendi artists, and keep children supervised near the pool.',
-          image: '',
-          label: 'Mehendi by the water',
-          alt: 'Mehendi by the water at The Westin Resort & Spa, Himalayas',
-        },
-        {
-          title: 'Sangeet indoors',
-          meta: 'Grand Ballroom',
-          text: 'A pillarless room means every guest can see the stage. Give the performances one good rehearsal and send your DJ and music team the final songs early.',
-          image: '',
-          label: 'Sangeet indoors',
-          alt: 'Sangeet indoors at The Westin Resort & Spa, Himalayas',
-        },
-        {
-          title: 'Pheras with the hills behind',
-          meta: 'Lawn',
-          text: 'Ask your pandit about a late afternoon muhurat. Keep the decor low, secure it well against hill winds and light the path before sunset.',
-          image: '',
-          label: 'Pheras with the hills behind',
-          alt: 'Pheras with the hills behind at The Westin Resort & Spa, Himalayas',
-        },
-      ],
-      knowTitle: 'Sort these early',
-      know: [
-        ['Guest count', 'A luxury destination wedding near Rishikesh works best with a firm list. Confirm who is coming before you block rooms or book cars.'],
-        ['Stay and travel', 'Give elders rooms that need the least walking. The drive up to this wedding resort in Narendra Nagar has bends, so warn anyone who gets car sick.'],
-        ['Food', 'Ask for a tasting and include a Garhwali counter, so guests take home a taste of the hills. Browse our catering ideas.'],
-        ['Pictures', 'Hill light changes quickly. Fix a portrait time with your photographer and do not let the functions eat into it.'],
-      ],
-      faqTitle: 'Your questions, answered',
-      faqs: [
-        ['What is the Westin Rishikesh wedding cost?', 'It starts from Rs 10 Lakh. Rooms, plates, decor, travel and your date change the total, so ask for an itemised quote with taxes.'],
-        ['Is this a mountain view wedding resort in Rishikesh?', 'The resort is set in the hills of Narendra Nagar, above Rishikesh. Views differ by spot, so walk the lawn before fixing the mandap.'],
-        ['Where is this wedding resort in Narendra Nagar?', 'It is about 45 minutes from Jolly Grant Airport in Dehradun. Share the location pin and group your pick-ups.'],
-        ['Can we use the pool deck as a poolside mehendi venue in Rishikesh?', 'You can, if the group is small. Think cousins, aunts and a few close friends. Before inviting everyone, ask the resort how many chairs will really fit around the water.'],
-        ['Is it right for a luxury destination wedding near Rishikesh?', 'It suits families who want guests to stay together for two or three days.'],
-        ['Which month suits a Westin Himalayas wedding?', 'October to April is usually pleasant. Winter evenings are cold, and monsoon travel on hill roads can be slow.'],
-        ['Which other venues can we see?', 'Look at Hotel Indira Nikunj, Taj Rishikesh Resort and more Rishikesh wedding venues.'],
-      ],
-      ctaTitle: 'Picture your vows in the hills?',
-      ctaText: 'Tell us your dates and guest count. We will check the Westin Rishikesh wedding cost and call you with options for your Westin Himalayas wedding.',
-    },
+  slug: 'the-grand-shiva-resort-and-spa',
+  citySlug: 'rishikesh',
+  name: 'The Grand Shiva Resort and Spa',
+  location: 'Shivpuri-Rishikesh Highway Near GREEF Camp, Bawani, Badrinath Highway, Rishikesh, Uttarakhand',
+  capacity: '150 - 250 guests',
+  // FILL THIS: ask the client. 0 means "price on request".
+  startingPrice: 10,
+  startingPriceGuests: 150,
+  priceIncludes: [
+    'Spacious indoor banquet hall for intimate gatherings',
+    'Scenic location along the Shivpuri-Rishikesh Highway',
+    'Flexible catering and decor setup options',
+  ],
+  spaces: [
+    'Banquet Hall (up to 150 seated, 250 floating)',
+  ],
+  images: [
+    '/images/rishikesh/thegrandshiva/5d3f770a-f0e3-456b-8612-78b4c685cd20.jpg',
+    '/images/rishikesh/thegrandshiva/1c4bfffa-023e-42b5-888f-710caa6e6fa4.webp',
+    '/images/rishikesh/thegrandshiva/3b4bbd82-b561-498d-b8d4-6b77ab1b9621.webp',
+    '/images/rishikesh/thegrandshiva/8eb39911-1b0b-4df5-bcf5-6aca77939783.webp',
+    '/images/rishikesh/thegrandshiva/15bc13b2-bfe6-4073-9258-6ba95f7c3926_compressed.webp',
+    '/images/rishikesh/thegrandshiva/31d5cf53-7765-421a-8b22-44ed7caa8ed3.webp',
+    '/images/rishikesh/thegrandshiva/94e81327-5deb-47d8-8334-969081b30e0a.webp',
+    '/images/rishikesh/thegrandshiva/9845d7d0-ecda-40c0-8c8a-8460cd3b5633.webp',
+  ],
+  meta: {
+    title: 'Grand Shiva Resort Wedding, Rishikesh | Weddings Vibe',
+    description: 'Plan a Grand Shiva Resort wedding near Shivpuri, Rishikesh. A cosy banquet hall for close family and friends. Check your date.',
   },
+  schema: {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Article',
+        '@id': 'https://weddingsvibe.com/wedding-venues/rishikesh/the-grand-shiva-resort-and-spa#article',
+        mainEntityOfPage: {
+          '@type': 'WebPage',
+          '@id': 'https://weddingsvibe.com/wedding-venues/rishikesh/the-grand-shiva-resort-and-spa',
+        },
+        headline: 'The Grand Shiva Resort Wedding Venue in Rishikesh',
+        description: 'Plan a Grand Shiva Resort wedding near Shivpuri, Rishikesh. A cosy banquet hall for close family and friends. Check your date.',
+        author: {
+          '@type': 'Organization',
+          name: 'Weddings Vibe',
+          url: 'https://weddingsvibe.com/',
+        },
+        publisher: {
+          '@type': 'Organization',
+          name: 'Weddings Vibe',
+          url: 'https://weddingsvibe.com/',
+        },
+        articleSection: 'Wedding Venues',
+        inLanguage: 'en-IN',
+        keywords: [
+          'Grand Shiva Resort wedding',
+          'wedding resort in Shivpuri Rishikesh',
+          'banquet hall wedding in Shivpuri',
+          'small wedding venue in Rishikesh',
+          'intimate wedding on Badrinath Highway',
+          'Grand Shiva Resort wedding cost',
+        ],
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': 'https://weddingsvibe.com/wedding-venues/rishikesh/the-grand-shiva-resort-and-spa#breadcrumb',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Home',
+            item: 'https://weddingsvibe.com/',
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'Wedding Venues',
+            item: 'https://weddingsvibe.com/wedding-venues',
+          },
+          {
+            '@type': 'ListItem',
+            position: 3,
+            name: 'Rishikesh Wedding Venues',
+            item: 'https://weddingsvibe.com/wedding-venues/rishikesh',
+          },
+          {
+            '@type': 'ListItem',
+            position: 4,
+            name: 'The Grand Shiva Resort Wedding Venue',
+            item: 'https://weddingsvibe.com/wedding-venues/rishikesh/the-grand-shiva-resort-and-spa',
+          },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/rishikesh/the-grand-shiva-resort-and-spa#faq',
+        mainEntity: [
+          {
+            '@type': 'Question',
+            name: 'What is the Grand Shiva Resort wedding cost?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'It starts from Rs 10 Lakh. Rooms, plates, decor and your date change the total, so ask for every item on a separate line with taxes.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Where is this wedding resort in Shivpuri, Rishikesh?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'It is on the Shivpuri–Rishikesh highway near the GREEF Camp, in Bawani. Jolly Grant Airport in Dehradun is the nearest airport.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'How many people fit in a banquet hall wedding in Shivpuri here?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'The hall takes up to 150 seated, or 250 if people are standing and moving around.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Is it a small wedding venue in Rishikesh for 150 guests?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Yes. Ask to see the seating plan with the mandap or stage in place, because both take up room.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Is it suitable for an intimate wedding on Badrinath Highway?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'It suits families who like a close gathering away from the busier parts of town.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Which month suits a Grand Shiva Resort wedding?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'October to April is usually comfortable. In the monsoon, highway travel can be delayed, so keep extra time.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Which other venues can we see?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Look at Hotel Indira Nikunj, The Westin Resort and more Rishikesh wedding venues.',
+            },
+          },
+        ],
+      },
+    ],
+  },
+  story: {
+    title: 'The Grand Shiva Resort Wedding Venue in Rishikesh',
+    intro: 'Some couples don’t want five hundred faces. They want their own people, hot food and time to talk. A Grand Shiva Resort wedding is made for that, at a wedding resort in Shivpuri, Rishikesh, out on the highway towards Badrinath.',
+    facts: 'Banquet hall for up to 150 seated · From Rs 10 Lakh',
+    heroAlt: 'Banquet hall set for a wedding at The Grand Shiva Resort, Shivpuri',
+    functionsTitle: 'One hall, four moods',
+    functionsIntro: 'Using one hall for everything is easier than it sounds. You just need to plan the changeovers. Here is how Weddings Vibe would set up your Grand Shiva Resort wedding.',
+    functions: [
+      {
+        title: 'Welcome and tilak',
+        meta: 'Banquet Hall, day one afternoon',
+        text: 'Set round tables so relatives can catch up over pakoras and ginger tea. Keep one quiet corner with chairs for elders who have had a long drive.',
+        image: '',
+        label: 'Welcome and tilak',
+        alt: 'Welcome and tilak at The Grand Shiva Resort and Spa',
+      },
+      {
+        title: 'Haldi and mehendi',
+        meta: 'Banquet Hall, day one evening',
+        text: 'Clear the centre, lay out mattresses and bolsters, and add marigold strings. Book [mehendi artists](https://weddingsvibe.com/services/mehendi-artists) early, and protect the floor before the haldi bowl comes out.',
+        image: '',
+        label: 'Haldi and mehendi',
+        alt: 'Haldi and mehendi at The Grand Shiva Resort and Spa',
+      },
+      {
+        title: 'Sangeet',
+        meta: 'Banquet Hall, after dinner setup',
+        text: 'A banquet hall wedding in Shivpuri feels warm when the dance floor is close to the tables. Nani can clap from her seat. Give your [DJ and music](https://weddingsvibe.com/services/dj-music) team a short, clear playlist.',
+        image: '',
+        label: 'Sangeet',
+        alt: 'Sangeet at The Grand Shiva Resort and Spa',
+      },
+      {
+        title: 'Pheras',
+        meta: 'Banquet Hall, wedding day',
+        text: 'Place the mandap where every chair can see it. Choose decor with fresh flowers and warm light, and ask the hotel about rules for the sacred fire.',
+        image: '',
+        label: 'Pheras',
+        alt: 'Pheras at The Grand Shiva Resort and Spa',
+      },
+    ],
+    knowTitle: 'Sort these early',
+    know: [
+      ['Guest count', 'This is a small wedding venue in Rishikesh for 150 guests seated. Write your list before you fall in love with the place, not after.'],
+      ['Stay and travel', 'For an intimate wedding on Badrinath Highway, send cars in groups. Ask about rooms on site and nearby, and avoid late-night drives on the hill road.'],
+      ['Food', 'Pick fewer dishes and do them well. Keep a hot counter for rotis, and browse our [catering ideas](https://weddingsvibe.com/services/catering).'],
+      ['Pictures', 'Step out in daylight for a few portraits with the hills. Your [photographer](https://weddingsvibe.com/services/photography-film) can tell you which hour works.'],
+    ],
+    faqTitle: 'Your questions, answered',
+    faqs: [
+      ['What is the Grand Shiva Resort wedding cost?', 'It starts from Rs 10 Lakh. Rooms, plates, decor and your date change the total, so ask for every item on a separate line with taxes.'],
+      ['Where is this wedding resort in Shivpuri, Rishikesh?', 'It is on the Shivpuri–Rishikesh highway near the GREEF Camp, in Bawani. Jolly Grant Airport in Dehradun is the nearest airport.'],
+      ['How many people fit in a banquet hall wedding in Shivpuri here?', 'The hall takes up to 150 seated, or 250 if people are standing and moving around.'],
+      ['Is it a small wedding venue in Rishikesh for 150 guests?', 'Yes. Ask to see the seating plan with the mandap or stage in place, because both take up room.'],
+      ['Is it suitable for an intimate wedding on Badrinath Highway?', 'It suits families who like a close gathering away from the busier parts of town.'],
+      ['Which month suits a Grand Shiva Resort wedding?', 'October to April is usually comfortable. In the monsoon, highway travel can be delayed, so keep extra time.'],
+      ['Which other venues can we see?', 'Look at [Hotel Indira Nikunj](https://weddingsvibe.com/wedding-venues/rishikesh/hotel-indira-nikunj), [The Westin Resort](https://weddingsvibe.com/wedding-venues/rishikesh/the-westin-resort-and-spa-himalayas) and more [Rishikesh wedding venues](https://weddingsvibe.com/wedding-venues/rishikesh).'],
+    ],
+    ctaTitle: 'Keeping it close and simple?',
+    ctaText: 'Tell us your dates and guest count. We will check the Grand Shiva Resort wedding cost and call you about your Grand Shiva Resort wedding.',
+  },
+},
 
-  // {
-  //   slug: 'the-grand-shiva-resort-and-spa',
-  //   citySlug: 'rishikesh',
-  //   name: 'The Grand Shiva Resort and Spa',
-  //   location: 'Shivpuri-Rishikesh Highway Near GREEF Camp, Bawani, Badrinath Highway, Rishikesh, Uttarakhand',
-  //   capacity: '150 - 250 guests',
-  //   // FILL THIS: ask the client. 0 means "price on request".
-  //   startingPrice: 10,
-  //   startingPriceGuests: 150,
-  //   priceIncludes: [
-  //     'Spacious indoor banquet hall for intimate gatherings',
-  //     'Scenic location along the Shivpuri-Rishikesh Highway',
-  //     'Flexible catering and decor setup options',
-  //   ],
-  //   spaces: [
-  //     'Banquet Hall (up to 150 seated, 250 floating)',
-  //   ],
-  //   images: [
-  //     '/images/rishikesh/thegrandshiva/5d3f770a-f0e3-456b-8612-78b4c685cd20.jpg',
-  //     '/images/rishikesh/thegrandshiva/1c4bfffa-023e-42b5-888f-710caa6e6fa4.webp',
-  //     '/images/rishikesh/thegrandshiva/3b4bbd82-b561-498d-b8d4-6b77ab1b9621.webp',
-  //     '/images/rishikesh/thegrandshiva/8eb39911-1b0b-4df5-bcf5-6aca77939783.webp',
-  //     '/images/rishikesh/thegrandshiva/15bc13b2-bfe6-4073-9258-6ba95f7c3926_compressed.webp',
-  //     '/images/rishikesh/thegrandshiva/31d5cf53-7765-421a-8b22-44ed7caa8ed3.webp',
-  //     '/images/rishikesh/thegrandshiva/94e81327-5deb-47d8-8334-969081b30e0a.webp',
-  //     '/images/rishikesh/thegrandshiva/9845d7d0-ecda-40c0-8c8a-8460cd3b5633.webp',
-  //   ],
-  //   meta: {
-  //     title: 'Grand Shiva Resort Wedding, Rishikesh | Weddings Vibe',
-  //     description: 'Plan a Grand Shiva Resort wedding near Shivpuri, Rishikesh. A cosy banquet hall for close family and friends. Check your date.',
-  //   },
-  //   story: {
-  //     title: 'The Grand Shiva Resort Wedding Venue in Rishikesh',
-  //     intro: 'Some couples don’t want five hundred faces. They want their own people, hot food and time to talk. A Grand Shiva Resort wedding is made for that, at a wedding resort in Shivpuri, Rishikesh, out on the highway towards Badrinath.',
-  //     facts: 'Banquet hall for up to 150 seated · From Rs 10 Lakh',
-  //     heroAlt: 'Banquet hall set for a wedding at The Grand Shiva Resort, Shivpuri',
-  //     functionsTitle: 'One hall, four moods',
-  //     functionsIntro: 'Using one hall for everything is easier than it sounds. You just need to plan the changeovers. Here is how Weddings Vibe would set up your Grand Shiva Resort wedding.',
-  //     functions: [
-  //       {
-  //         title: 'Welcome and tilak',
-  //         meta: 'Banquet Hall, day one afternoon',
-  //         text: 'Set round tables so relatives can catch up over pakoras and ginger tea. Keep one quiet corner with chairs for elders who have had a long drive.',
-  //         image: '',
-  //         label: 'Welcome and tilak',
-  //         alt: 'Welcome and tilak at The Grand Shiva Resort and Spa',
-  //       },
-  //       {
-  //         title: 'Haldi and mehendi',
-  //         meta: 'Banquet Hall, day one evening',
-  //         text: 'Clear the centre, lay out mattresses and bolsters, and add marigold strings. Book mehendi artists early, and protect the floor before the haldi bowl comes out.',
-  //         image: '',
-  //         label: 'Haldi and mehendi',
-  //         alt: 'Haldi and mehendi at The Grand Shiva Resort and Spa',
-  //       },
-  //       {
-  //         title: 'Sangeet',
-  //         meta: 'Banquet Hall, after dinner setup',
-  //         text: 'A banquet hall wedding in Shivpuri feels warm when the dance floor is close to the tables. Nani can clap from her seat. Give your DJ and music team a short, clear playlist.',
-  //         image: '',
-  //         label: 'Sangeet',
-  //         alt: 'Sangeet at The Grand Shiva Resort and Spa',
-  //       },
-  //       {
-  //         title: 'Pheras',
-  //         meta: 'Banquet Hall, wedding day',
-  //         text: 'Place the mandap where every chair can see it. Choose decor with fresh flowers and warm light, and ask the hotel about rules for the sacred fire.',
-  //         image: '',
-  //         label: 'Pheras',
-  //         alt: 'Pheras at The Grand Shiva Resort and Spa',
-  //       },
-  //     ],
-  //     knowTitle: 'Sort these early',
-  //     know: [
-  //       ['Guest count', 'This is a small wedding venue in Rishikesh for 150 guests seated. Write your list before you fall in love with the place, not after.'],
-  //       ['Stay and travel', 'For an intimate wedding on Badrinath Highway, send cars in groups. Ask about rooms on site and nearby, and avoid late-night drives on the hill road.'],
-  //       ['Food', 'Pick fewer dishes and do them well. Keep a hot counter for rotis, and browse our catering ideas.'],
-  //       ['Pictures', 'Step out in daylight for a few portraits with the hills. Your photographer can tell you which hour works.'],
-  //     ],
-  //     faqTitle: 'Your questions, answered',
-  //     faqs: [
-  //       ['What is the Grand Shiva Resort wedding cost?', 'It starts from Rs 10 Lakh. Rooms, plates, decor and your date change the total, so ask for every item on a separate line with taxes.'],
-  //       ['Where is this wedding resort in Shivpuri, Rishikesh?', 'It is on the Shivpuri–Rishikesh highway near the GREEF Camp, in Bawani. Jolly Grant Airport in Dehradun is the nearest airport.'],
-  //       ['How many people fit in a banquet hall wedding in Shivpuri here?', 'The hall takes up to 150 seated, or 250 if people are standing and moving around.'],
-  //       ['Is it a small wedding venue in Rishikesh for 150 guests?', 'Yes. Ask to see the seating plan with the mandap or stage in place, because both take up room.'],
-  //       ['Is it suitable for an intimate wedding on Badrinath Highway?', 'It suits families who like a close gathering away from the busier parts of town.'],
-  //       ['Which month suits a Grand Shiva Resort wedding?', 'October to April is usually comfortable. In the monsoon, highway travel can be delayed, so keep extra time.'],
-  //       ['Which other venues can we see?', 'Look at Hotel Indira Nikunj, The Westin Resort and more Rishikesh wedding venues.'],
-  //     ],
-  //     ctaTitle: 'Keeping it close and simple?',
-  //     ctaText: 'Tell us your dates and guest count. We will check the Grand Shiva Resort wedding cost and call you about your Grand Shiva Resort wedding.',
-  //   },
-  // },
+ {
+  slug: 'justa-rasa-retreat-and-spa-rishikesh',
+  citySlug: 'rishikesh',
+  name: 'JuSTa Rasa Retreat & Spa, Rishikesh',
+  location: 'Mohan Chatti, Rishikesh, Uttarakhand',
+  capacity: '80 - 200 guests',
+  // FILL THIS: ask the client. 0 means "price on request".
+  startingPrice: 10,
+  startingPriceGuests: 80,
+  priceIncludes: [
+    'Indoor banquet hall, poolside deck, and open lawn',
+    'Boutique guest rooms on site (54 rooms)',
+    'Serene Mohan Chatti valley setting',
+  ],
+  spaces: [
+    'Banquet Hall (up to 170 seated, 200 floating)',
+    'Lawn (up to 80 seated, 150 floating)',
+    'Poolside (up to 80 seated, 100 floating)',
+  ],
+  images: [
+    '/images/rishikesh/justtara/609692cf-5090-4615-a1f1-abd291bb40c3.webp',
+    '/images/rishikesh/justtara/98d36f45-4cc3-429d-9c71-123c512fccfe.webp',
+    '/images/rishikesh/justtara/23410c7a-2bfc-49cb-ba47-3bc6b3564600_compressed.webp',
+    '/images/rishikesh/justtara/609692cf-5090-4615-a1f1-abd291bb40c3_compressed.webp',
+  ],
+  meta: {
+    title: 'juSTa Rasa Rishikesh Wedding | Weddings Vibe',
+    description: 'Plan a juSTa Rasa Rishikesh wedding in the Mohan Chatti valley, with a lawn, poolside and banquet hall. Check your date with us.',
+  },
+  schema: {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Article',
+        '@id': 'https://weddingsvibe.com/wedding-venues/rishikesh/justa-rasa-retreat#article',
+        mainEntityOfPage: {
+          '@type': 'WebPage',
+          '@id': 'https://weddingsvibe.com/wedding-venues/rishikesh/justa-rasa-retreat',
+        },
+        headline: 'jüSTa Rasa Retreat Wedding Venue in Rishikesh',
+        description: 'Plan a juSTa Rasa Rishikesh wedding in the Mohan Chatti valley, with a lawn, poolside and banquet hall. Check your date with us.',
+        author: {
+          '@type': 'Organization',
+          name: 'Weddings Vibe',
+          url: 'https://weddingsvibe.com/',
+        },
+        publisher: {
+          '@type': 'Organization',
+          name: 'Weddings Vibe',
+          url: 'https://weddingsvibe.com/',
+        },
+        articleSection: 'Wedding Venues',
+        inLanguage: 'en-IN',
+        keywords: [
+          'juSTa Rasa Rishikesh wedding',
+          'juSTa Rasa wedding cost',
+          'wedding resort in Mohan Chatti Rishikesh',
+          'poolside haldi venue in Rishikesh',
+          'valley lawn wedding in Rishikesh',
+          'small destination wedding in Rishikesh with stay',
+        ],
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': 'https://weddingsvibe.com/wedding-venues/rishikesh/justa-rasa-retreat#breadcrumb',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Home',
+            item: 'https://weddingsvibe.com/',
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'Wedding Venues',
+            item: 'https://weddingsvibe.com/wedding-venues',
+          },
+          {
+            '@type': 'ListItem',
+            position: 3,
+            name: 'Rishikesh Wedding Venues',
+            item: 'https://weddingsvibe.com/wedding-venues/rishikesh',
+          },
+          {
+            '@type': 'ListItem',
+            position: 4,
+            name: 'jüSTa Rasa Retreat Wedding Venue',
+            item: 'https://weddingsvibe.com/wedding-venues/rishikesh/justa-rasa-retreat',
+          },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/rishikesh/justa-rasa-retreat#faq',
+        mainEntity: [
+          {
+            '@type': 'Question',
+            name: 'What is the juSTa Rasa wedding cost?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'It starts from Rs 10 Lakh. Rooms, plates, decor and your date change the total, so ask for an itemised quote with taxes.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Where is this wedding resort in Mohan Chatti, Rishikesh?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'It is in Mohan Chatti, a valley area outside central Rishikesh. Jolly Grant Airport in Dehradun is the nearest airport.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Can we hold a poolside haldi venue in Rishikesh function here?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Yes, the resort has a poolside space for about 80 seated or 100 standing. Ask about rules for colour and haldi near the pool.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Is a valley lawn wedding in Rishikesh possible for 150 people?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Only with floating guests. The lawn takes about 150 standing, but 80 seated.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Is it right for a small destination wedding in Rishikesh with stay?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'It suits a close group well, since rooms and functions are on one property.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Which month suits a juSTa Rasa Rishikesh wedding?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'October to April is usually pleasant. Winter nights get cold, and monsoon functions need an indoor plan.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Which other venues can we see?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Look at The Grand Shiva Resort, Hotel Indira Nikunj and more Rishikesh wedding venues.',
+            },
+          },
+        ],
+      },
+    ],
+  },
+  story: {
+    title: 'jüSTa Rasa Retreat Wedding Venue in Rishikesh',
+    intro: 'Hills on every side, slow mornings and cousins chatting by the pool. A juSTa Rasa Rishikesh wedding suits families who want a wedding resort in Mohan Chatti, Rishikesh, where nobody is in a hurry to leave.',
+    facts: 'Lawn, poolside and banquet hall · 54 rooms · From Rs 10 Lakh',
+    heroAlt: 'Poolside and lawn at jüSTa Rasa Retreat, Mohan Chatti, Rishikesh',
+    functionsTitle: 'Two days, three spaces, no rushing',
+    functionsIntro: 'When everyone stays in the same place, even the gaps between functions become memories. Here is how Weddings Vibe would plan your juSTa Rasa Rishikesh wedding.',
+    functions: [
+      {
+        title: 'Welcome and sundowner',
+        meta: 'Lawn',
+        text: 'Let guests drift in after their journey. Put out lemon tea and hot snacks, play old film songs softly and leave the introductions to your most talkative aunt.',
+        image: '',
+        label: 'Welcome and sundowner',
+        alt: 'Welcome and sundowner at JuSTa Rasa Retreat & Spa, Rishikesh',
+      },
+      {
+        title: 'Haldi by the water',
+        meta: 'Poolside',
+        text: 'A poolside haldi venue in Rishikesh makes for happy, messy photos. Use old towels and non-slip mats, keep little ones away from the edge and have warm water ready.',
+        image: '',
+        label: 'Haldi by the water',
+        alt: 'Haldi by the water at JuSTa Rasa Retreat & Spa, Rishikesh',
+      },
+      {
+        title: 'Sangeet and dinner',
+        meta: 'Banquet Hall',
+        text: 'Bring the dancing indoors when the valley cools down. Mix the family performances with open dance time, and give your [DJ and music](https://weddingsvibe.com/services/dj-music) team the order in advance.',
+        image: '',
+        label: 'Sangeet and dinner',
+        alt: 'Sangeet and dinner at JuSTa Rasa Retreat & Spa, Rishikesh',
+      },
+      {
+        title: 'Pheras in the valley',
+        meta: 'Lawn, or the hall for a bigger list',
+        text: 'For a valley lawn wedding in Rishikesh, keep it close: the lawn seats about 80. Simple decor with marigold and white drapes lets the hills do the rest.',
+        image: '',
+        label: 'Pheras in the valley',
+        alt: 'Pheras in the valley at JuSTa Rasa Retreat & Spa, Rishikesh',
+      },
+    ],
+    knowTitle: 'Sort these early',
+    know: [
+      ['Guest count', 'The lawn and poolside each seat about 80, and the hall about 170. Note which guests are coming to which function.'],
+      ['Rooms', 'This is where a small destination wedding in Rishikesh with stay gets easy. Allot the 54 rooms early and keep one for wedding-day dressing.'],
+      ['Food', 'Hill evenings make people hungry. Add a soup counter and something local like mandua roti, and see our [catering ideas](https://weddingsvibe.com/services/catering).'],
+      ['Travel and pictures', 'Mohan Chatti is outside the main town, so book shared cabs. Ask your [photographer](https://weddingsvibe.com/services/photography-film) to arrive a day early and find the good light.'],
+    ],
+    faqTitle: 'Your questions, answered',
+    faqs: [
+      ['What is the juSTa Rasa wedding cost?', 'It starts from Rs 10 Lakh. Rooms, plates, decor and your date change the total, so ask for an itemised quote with taxes.'],
+      ['Where is this wedding resort in Mohan Chatti, Rishikesh?', 'It is in Mohan Chatti, a valley area outside central Rishikesh. Jolly Grant Airport in Dehradun is the nearest airport.'],
+      ['Can we hold a poolside haldi venue in Rishikesh function here?', 'Yes, the resort has a poolside space for about 80 seated or 100 standing. Ask about rules for colour and haldi near the pool.'],
+      ['Is a valley lawn wedding in Rishikesh possible for 150 people?', 'Only with floating guests. The lawn takes about 150 standing, but 80 seated.'],
+      ['Is it right for a small destination wedding in Rishikesh with stay?', 'It suits a close group well, since rooms and functions are on one property.'],
+      ['Which month suits a juSTa Rasa Rishikesh wedding?', 'October to April is usually pleasant. Winter nights get cold, and monsoon functions need an indoor plan.'],
+      ['Which other venues can we see?', 'Look at [The Grand Shiva Resort](https://weddingsvibe.com/wedding-venues/rishikesh/the-grand-shiva-resort-and-spa), [Hotel Indira Nikunj](https://weddingsvibe.com/wedding-venues/rishikesh/hotel-indira-nikunj) and more [Rishikesh wedding venues](https://weddingsvibe.com/wedding-venues/rishikesh).'],
+    ],
+    ctaTitle: 'Want a wedding among the hills?',
+    ctaText: 'Tell us your dates and guest count. We will check the juSTa Rasa wedding cost and call you about your juSTa Rasa Rishikesh wedding.',
+  },
+},
 
-  // {
-  //   slug: 'justa-rasa-retreat-and-spa-rishikesh',
-  //   citySlug: 'rishikesh',
-  //   name: 'JuSTa Rasa Retreat & Spa, Rishikesh',
-  //   location: 'Mohan Chatti, Rishikesh, Uttarakhand',
-  //   capacity: '80 - 200 guests',
-  //   // FILL THIS: ask the client. 0 means "price on request".
-  //   startingPrice: 10,
-  //   startingPriceGuests: 80,
-  //   priceIncludes: [
-  //     'Indoor banquet hall, poolside deck, and open lawn',
-  //     'Boutique guest rooms on site (54 rooms)',
-  //     'Serene Mohan Chatti valley setting',
-  //   ],
-  //   spaces: [
-  //     'Banquet Hall (up to 170 seated, 200 floating)',
-  //     'Lawn (up to 80 seated, 150 floating)',
-  //     'Poolside (up to 80 seated, 100 floating)',
-  //   ],
-  //   images: [
-  //     '/images/rishikesh/justtara/609692cf-5090-4615-a1f1-abd291bb40c3.webp',
-  //     '/images/rishikesh/justtara/98d36f45-4cc3-429d-9c71-123c512fccfe.webp',
-  //     '/images/rishikesh/justtara/23410c7a-2bfc-49cb-ba47-3bc6b3564600_compressed.webp',
-  //     '/images/rishikesh/justtara/609692cf-5090-4615-a1f1-abd291bb40c3_compressed.webp'
-  //   ],
-  //   meta: {
-  //     title: 'juSTa Rasa Rishikesh Wedding | Weddings Vibe',
-  //     description: 'Plan a juSTa Rasa Rishikesh wedding in the Mohan Chatti valley, with a lawn, poolside and banquet hall. Check your date with us.',
-  //   },
-  //   story: {
-  //     title: 'jüSTa Rasa Retreat Wedding Venue in Rishikesh',
-  //     intro: 'Hills on every side, slow mornings and cousins chatting by the pool. A juSTa Rasa Rishikesh wedding suits families who want a wedding resort in Mohan Chatti, Rishikesh, where nobody is in a hurry to leave.',
-  //     facts: 'Lawn, poolside and banquet hall · 54 rooms · From Rs 10 Lakh',
-  //     heroAlt: 'Poolside and lawn at jüSTa Rasa Retreat, Mohan Chatti, Rishikesh',
-  //     functionsTitle: 'Two days, three spaces, no rushing',
-  //     functionsIntro: 'When everyone stays in the same place, even the gaps between functions become memories. Here is how Weddings Vibe would plan your juSTa Rasa Rishikesh wedding.',
-  //     functions: [
-  //       {
-  //         title: 'Welcome and sundowner',
-  //         meta: 'Lawn',
-  //         text: 'Let guests drift in after their journey. Put out lemon tea and hot snacks, play old film songs softly and leave the introductions to your most talkative aunt.',
-  //         image: '',
-  //         label: 'Welcome and sundowner',
-  //         alt: 'Welcome and sundowner at JuSTa Rasa Retreat & Spa, Rishikesh',
-  //       },
-  //       {
-  //         title: 'Haldi by the water',
-  //         meta: 'Poolside',
-  //         text: 'A poolside haldi venue in Rishikesh makes for happy, messy photos. Use old towels and non-slip mats, keep little ones away from the edge and have warm water ready.',
-  //         image: '',
-  //         label: 'Haldi by the water',
-  //         alt: 'Haldi by the water at JuSTa Rasa Retreat & Spa, Rishikesh',
-  //       },
-  //       {
-  //         title: 'Sangeet and dinner',
-  //         meta: 'Banquet Hall',
-  //         text: 'Bring the dancing indoors when the valley cools down. Mix the family performances with open dance time, and give your DJ and music team the order in advance.',
-  //         image: '',
-  //         label: 'Sangeet and dinner',
-  //         alt: 'Sangeet and dinner at JuSTa Rasa Retreat & Spa, Rishikesh',
-  //       },
-  //       {
-  //         title: 'Pheras in the valley',
-  //         meta: 'Lawn, or the hall for a bigger list',
-  //         text: 'For a valley lawn wedding in Rishikesh, keep it close: the lawn seats about 80. Simple decor with marigold and white drapes lets the hills do the rest.',
-  //         image: '',
-  //         label: 'Pheras in the valley',
-  //         alt: 'Pheras in the valley at JuSTa Rasa Retreat & Spa, Rishikesh',
-  //       },
-  //     ],
-  //     knowTitle: 'Sort these early',
-  //     know: [
-  //       ['Guest count', 'The lawn and poolside each seat about 80, and the hall about 170. Note which guests are coming to which function.'],
-  //       ['Rooms', 'This is where a small destination wedding in Rishikesh with stay gets easy. Allot the 54 rooms early and keep one for wedding-day dressing.'],
-  //       ['Food', 'Hill evenings make people hungry. Add a soup counter and something local like mandua roti, and see our catering ideas.'],
-  //       ['Travel and pictures', 'Mohan Chatti is outside the main town, so book shared cabs. Ask your photographer to arrive a day early and find the good light.'],
-  //     ],
-  //     faqTitle: 'Your questions, answered',
-  //     faqs: [
-  //       ['What is the juSTa Rasa wedding cost?', 'It starts from Rs 10 Lakh. Rooms, plates, decor and your date change the total, so ask for an itemised quote with taxes.'],
-  //       ['Where is this wedding resort in Mohan Chatti, Rishikesh?', 'It is in Mohan Chatti, a valley area outside central Rishikesh. Jolly Grant Airport in Dehradun is the nearest airport.'],
-  //       ['Can we hold a poolside haldi venue in Rishikesh function here?', 'Yes, the resort has a poolside space for about 80 seated or 100 standing. Ask about rules for colour and haldi near the pool.'],
-  //       ['Is a valley lawn wedding in Rishikesh possible for 150 people?', 'Only with floating guests. The lawn takes about 150 standing, but 80 seated.'],
-  //       ['Is it right for a small destination wedding in Rishikesh with stay?', 'It suits a close group well, since rooms and functions are on one property.'],
-  //       ['Which month suits a juSTa Rasa Rishikesh wedding?', 'October to April is usually pleasant. Winter nights get cold, and monsoon functions need an indoor plan.'],
-  //       ['Which other venues can we see?', 'Look at The Grand Shiva Resort, Hotel Indira Nikunj and more Rishikesh wedding venues.'],
-  //     ],
-  //     ctaTitle: 'Want a wedding among the hills?',
-  //     ctaText: 'Tell us your dates and guest count. We will check the juSTa Rasa wedding cost and call you about your juSTa Rasa Rishikesh wedding.',
-  //   },
-  // },
-
-  // {
-  //   slug: 'taj-rishikesh-resort-and-spa-uttarakhand',
-  //   citySlug: 'rishikesh',
-  //   name: 'Taj Rishikesh Resort & Spa, Uttarakhand',
-  //   location: 'Singthali, Near Pebble Beach, Byasi, Rishikesh, Uttarakhand',
-  //   capacity: '100 - 250 guests',
-  //   // FILL THIS: ask the client. 0 means "price on request".
-  //   startingPrice: 10,
-  //   startingPriceGuests: 100,
-  //   priceIncludes: [
-  //     'Riverside outdoor lawn and elegant indoor banquet hall',
-  //     'Luxury rooms and villas on site (75 to 79)',
-  //     'Signature Taj hospitality near Byasi',
-  //   ],
-  //   spaces: [
-  //     'Banquet Hall (up to 100 seated, 250 floating)',
-  //     'Lawn Area (up to 150 seated, 200 floating)',
-  //   ],
-  //   images: [
-  //     '/images/rishikesh/tajrishikesh/84920c5e-b87c-4d90-91c6-c903623c323e.webp',
-  //     '/images/rishikesh/tajrishikesh/07ffe439-4c67-4d0a-b048-e5fb24499b6f.webp',
-  //     '/images/rishikesh/tajrishikesh/99fcaf1b-a30a-4131-b968-4a57478d8399.jpg',
-  //     '/images/rishikesh/tajrishikesh/84920c5e-b87c-4d90-91c6-c903623c323e_compressed.webp',
-  //     '/images/rishikesh/tajrishikesh/d5dc9983-f6db-4751-9390-7066c46250e6.webp'
-  //   ],
-  //   meta: {
-  //     title: 'Taj Rishikesh Wedding by the Ganga | Weddings Vibe',
-  //     description: 'Plan a Taj Rishikesh wedding at Singthali, with a riverside lawn and indoor banquet hall. Check your date with Weddings Vibe.',
-  //   },
-  //   story: {
-  //     title: 'Taj Rishikesh Resort Wedding Venue by the Ganga',
-  //     intro: 'The river keeps moving, the hills turn blue at dusk and your pandit begins the mantras. A Taj Rishikesh wedding is for couples who want a riverside wedding venue in Rishikesh, with a small guest list and nothing rushed.',
-  //     facts: 'Riverside lawn and banquet hall · From Rs 10 Lakh',
-  //     heroAlt: 'Riverside wedding lawn at Taj Rishikesh Resort and Spa, Singthali',
-  //     functionsTitle: 'Let the river set the pace',
-  //     functionsIntro: 'This is not a place for a packed timetable. Two or three unhurried functions work beautifully. Here is how Weddings Vibe would plan your Taj Rishikesh wedding.',
-  //     functions: [
-  //       {
-  //         title: 'Welcome dinner',
-  //         meta: 'Banquet Hall',
-  //         text: 'Guests arrive tired from the hill road, so keep the first evening simple. Serve soup, soft rotis and a sweet, then let people turn in early.',
-  //         image: '',
-  //         label: 'Welcome dinner',
-  //         alt: 'Welcome dinner at Taj Rishikesh Resort & Spa, Uttarakhand',
-  //       },
-  //       {
-  //         title: 'Haldi and mehendi',
-  //         meta: 'Lawn Area, morning',
-  //         text: 'Use the gentle daytime sun. Set low seats and marigolds, book mehendi artists in advance and keep sunscreen and hats on a side table.',
-  //         image: '',
-  //         label: 'Haldi and mehendi',
-  //         alt: 'Haldi and mehendi at Taj Rishikesh Resort & Spa, Uttarakhand',
-  //       },
-  //       {
-  //         title: 'Sangeet',
-  //         meta: 'Banquet Hall',
-  //         text: 'A smaller room makes family performances feel personal. Skip the giant stage, keep space to dance and share the song list with your DJ and music team.',
-  //         image: '',
-  //         label: 'Sangeet',
-  //         alt: 'Sangeet at Taj Rishikesh Resort & Spa, Uttarakhand',
-  //       },
-  //       {
-  //         title: 'Pheras by the river',
-  //         meta: 'Lawn Area',
-  //         text: 'For a Ganga riverside lawn wedding, time the pheras before the light fades. Choose decor that is light and well anchored, so the river stays in view.',
-  //         image: '',
-  //         label: 'Pheras by the river',
-  //         alt: 'Pheras by the river at Taj Rishikesh Resort & Spa, Uttarakhand',
-  //       },
-  //     ],
-  //     knowTitle: 'Sort these early',
-  //     know: [
-  //       ['Guest count', 'The lawn seats up to 150 and the hall up to 100. A list within these numbers keeps everyone comfortable.'],
-  //       ['Stay and travel', 'Ask which rooms and villas can be blocked together. The drive to this luxury wedding resort in Byasi takes time, so plan arrivals in daylight.'],
-  //       ['Food', 'Keep the menu warm and local, with a pahadi dish or two. Confirm the resort’s food and drink rules, and see our catering ideas.'],
-  //       ['Pictures', 'Planning a wedding near Pebble Beach, Rishikesh means lovely backdrops. Ask your photographer and the resort which spots are safe for shoots.'],
-  //     ],
-  //     faqTitle: 'Your questions, answered',
-  //     faqs: [
-  //       ['What is the Taj Rishikesh wedding cost?', 'It starts from Rs 10 Lakh. Rooms, plates, decor, travel and your date change the total, so ask for an itemised quote with taxes.'],
-  //       ['Is it a riverside wedding venue in Rishikesh?', 'Yes, the resort has an outdoor lawn by the river. Ask about safety arrangements if children are attending.'],
-  //       ['Can we have a Ganga riverside lawn wedding with 200 guests?', 'Only as a standing gathering. The lawn takes up to 200 standing and 150 seated.'],
-  //       ['Where is this luxury wedding resort in Byasi?', 'It is at Singthali, near Pebble Beach, Byasi. Jolly Grant Airport in Dehradun is the nearest airport.'],
-  //       ['What should we know about a wedding near Pebble Beach, Rishikesh?', 'It is away from town, so arrange transport, medicines and any special items before guests arrive.'],
-  //       ['Which month suits a Taj Rishikesh wedding?', 'October to April is usually pleasant. Riverside evenings are cold in winter, and the monsoon calls for an indoor plan.'],
-  //       ['Which other venues can we see?', 'Look at The Westin Resort, jüSTa Rasa Retreat and more Rishikesh wedding venues.'],
-  //     ],
-  //     ctaTitle: 'Dreaming of vows by the Ganga?',
-  //     ctaText: 'Tell us your dates and guest count. We will check the Taj Rishikesh wedding cost and call you with options for your Taj Rishikesh wedding.',
-  //   },
-  // },
+  {
+  slug: 'taj-rishikesh-resort-and-spa-uttarakhand',
+  citySlug: 'rishikesh',
+  name: 'Taj Rishikesh Resort & Spa, Uttarakhand',
+  location: 'Singthali, Near Pebble Beach, Byasi, Rishikesh, Uttarakhand',
+  capacity: '100 - 250 guests',
+  // FILL THIS: ask the client. 0 means "price on request".
+  startingPrice: 10,
+  startingPriceGuests: 100,
+  priceIncludes: [
+    'Riverside outdoor lawn and elegant indoor banquet hall',
+    'Luxury rooms and villas on site (75 to 79)',
+    'Signature Taj hospitality near Byasi',
+  ],
+  spaces: [
+    'Banquet Hall (up to 100 seated, 250 floating)',
+    'Lawn Area (up to 150 seated, 200 floating)',
+  ],
+  images: [
+    '/images/rishikesh/tajrishikesh/84920c5e-b87c-4d90-91c6-c903623c323e.webp',
+    '/images/rishikesh/tajrishikesh/07ffe439-4c67-4d0a-b048-e5fb24499b6f.webp',
+    '/images/rishikesh/tajrishikesh/99fcaf1b-a30a-4131-b968-4a57478d8399.jpg',
+    '/images/rishikesh/tajrishikesh/84920c5e-b87c-4d90-91c6-c903623c323e_compressed.webp',
+    '/images/rishikesh/tajrishikesh/d5dc9983-f6db-4751-9390-7066c46250e6.webp',
+  ],
+  meta: {
+    title: 'Taj Rishikesh Wedding by the Ganga | Weddings Vibe',
+    description: 'Plan a Taj Rishikesh wedding at Singthali, with a riverside lawn and indoor banquet hall. Check your date with Weddings Vibe.',
+  },
+  schema: {
+    '@context': 'https://schema.org',
+    '@graph': [
+      {
+        '@type': 'Article',
+        '@id': 'https://weddingsvibe.com/wedding-venues/rishikesh/taj-rishikesh-resort-and-spa-uttarakhand#article',
+        mainEntityOfPage: {
+          '@type': 'WebPage',
+          '@id': 'https://weddingsvibe.com/wedding-venues/rishikesh/taj-rishikesh-resort-and-spa-uttarakhand',
+        },
+        headline: 'Taj Rishikesh Resort Wedding Venue by the Ganga',
+        description: 'Plan a Taj Rishikesh wedding at Singthali, with a riverside lawn and indoor banquet hall. Check your date with Weddings Vibe.',
+        author: {
+          '@type': 'Organization',
+          name: 'Weddings Vibe',
+          url: 'https://weddingsvibe.com/',
+        },
+        publisher: {
+          '@type': 'Organization',
+          name: 'Weddings Vibe',
+          url: 'https://weddingsvibe.com/',
+        },
+        articleSection: 'Wedding Venues',
+        inLanguage: 'en-IN',
+        keywords: [
+          'Taj Rishikesh wedding',
+          'riverside wedding venue in Rishikesh',
+          'Ganga riverside lawn wedding',
+          'luxury wedding resort in Byasi',
+          'wedding near Pebble Beach Rishikesh',
+          'Taj Rishikesh wedding cost',
+        ],
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': 'https://weddingsvibe.com/wedding-venues/rishikesh/taj-rishikesh-resort-and-spa-uttarakhand#breadcrumb',
+        itemListElement: [
+          {
+            '@type': 'ListItem',
+            position: 1,
+            name: 'Home',
+            item: 'https://weddingsvibe.com/',
+          },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'Wedding Venues',
+            item: 'https://weddingsvibe.com/wedding-venues',
+          },
+          {
+            '@type': 'ListItem',
+            position: 3,
+            name: 'Rishikesh Wedding Venues',
+            item: 'https://weddingsvibe.com/wedding-venues/rishikesh',
+          },
+          {
+            '@type': 'ListItem',
+            position: 4,
+            name: 'Taj Rishikesh Resort Wedding Venue',
+            item: 'https://weddingsvibe.com/wedding-venues/rishikesh/taj-rishikesh-resort-and-spa-uttarakhand',
+          },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': 'https://weddingsvibe.com/wedding-venues/rishikesh/taj-rishikesh-resort-and-spa-uttarakhand#faq',
+        mainEntity: [
+          {
+            '@type': 'Question',
+            name: 'What is the Taj Rishikesh wedding cost?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'It starts from Rs 10 Lakh. Rooms, plates, decor, travel and your date change the total, so ask for an itemised quote with taxes.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Is it a riverside wedding venue in Rishikesh?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Yes, the resort has an outdoor lawn by the river. Ask about safety arrangements if children are attending.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Can we have a Ganga riverside lawn wedding with 200 guests?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Only as a standing gathering. The lawn takes up to 200 standing and 150 seated.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Where is this luxury wedding resort in Byasi?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'It is at Singthali, near Pebble Beach, Byasi. Jolly Grant Airport in Dehradun is the nearest airport.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'What should we know about a wedding near Pebble Beach, Rishikesh?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'It is away from town, so arrange transport, medicines and any special items before guests arrive.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Which month suits a Taj Rishikesh wedding?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'October to April is usually pleasant. Riverside evenings are cold in winter, and the monsoon calls for an indoor plan.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Which other venues can we see?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Look at The Westin Resort, jüSTa Rasa Retreat and more Rishikesh wedding venues.',
+            },
+          },
+        ],
+      },
+    ],
+  },
+  story: {
+    title: 'Taj Rishikesh Resort Wedding Venue by the Ganga',
+    intro: 'The river keeps moving, the hills turn blue at dusk and your pandit begins the mantras. A Taj Rishikesh wedding is for couples who want a riverside wedding venue in Rishikesh, with a small guest list and nothing rushed.',
+    facts: 'Riverside lawn and banquet hall · From Rs 10 Lakh',
+    heroAlt: 'Riverside wedding lawn at Taj Rishikesh Resort and Spa, Singthali',
+    functionsTitle: 'Let the river set the pace',
+    functionsIntro: 'This is not a place for a packed timetable. Two or three unhurried functions work beautifully. Here is how Weddings Vibe would plan your Taj Rishikesh wedding.',
+    functions: [
+      {
+        title: 'Welcome dinner',
+        meta: 'Banquet Hall',
+        text: 'Guests arrive tired from the hill road, so keep the first evening simple. Serve soup, soft rotis and a sweet, then let people turn in early.',
+        image: '',
+        label: 'Welcome dinner',
+        alt: 'Welcome dinner at Taj Rishikesh Resort & Spa, Uttarakhand',
+      },
+      {
+        title: 'Haldi and mehendi',
+        meta: 'Lawn Area, morning',
+        text: 'Use the gentle daytime sun. Set low seats and marigolds, book [mehendi artists](https://weddingsvibe.com/services/mehendi-artists) in advance and keep sunscreen and hats on a side table.',
+        image: '',
+        label: 'Haldi and mehendi',
+        alt: 'Haldi and mehendi at Taj Rishikesh Resort & Spa, Uttarakhand',
+      },
+      {
+        title: 'Sangeet',
+        meta: 'Banquet Hall',
+        text: 'A smaller room makes family performances feel personal. Skip the giant stage, keep space to dance and share the song list with your [DJ and music](https://weddingsvibe.com/services/dj-music) team.',
+        image: '',
+        label: 'Sangeet',
+        alt: 'Sangeet at Taj Rishikesh Resort & Spa, Uttarakhand',
+      },
+      {
+        title: 'Pheras by the river',
+        meta: 'Lawn Area',
+        text: 'For a Ganga riverside lawn wedding, time the pheras before the light fades. Choose decor that is light and well anchored, so the river stays in view.',
+        image: '',
+        label: 'Pheras by the river',
+        alt: 'Pheras by the river at Taj Rishikesh Resort & Spa, Uttarakhand',
+      },
+    ],
+    knowTitle: 'Sort these early',
+    know: [
+      ['Guest count', 'The lawn seats up to 150 and the hall up to 100. A list within these numbers keeps everyone comfortable.'],
+      ['Stay and travel', 'Ask which rooms and villas can be blocked together. The drive to this luxury wedding resort in Byasi takes time, so plan arrivals in daylight.'],
+      ['Food', 'Keep the menu warm and local, with a pahadi dish or two. Confirm the resort’s food and drink rules, and see our [catering ideas](https://weddingsvibe.com/services/catering).'],
+      ['Pictures', 'Planning a wedding near Pebble Beach, Rishikesh means lovely backdrops. Ask your [photographer](https://weddingsvibe.com/services/photography-film) and the resort which spots are safe for shoots.'],
+    ],
+    faqTitle: 'Your questions, answered',
+    faqs: [
+      ['What is the Taj Rishikesh wedding cost?', 'It starts from Rs 10 Lakh. Rooms, plates, decor, travel and your date change the total, so ask for an itemised quote with taxes.'],
+      ['Is it a riverside wedding venue in Rishikesh?', 'Yes, the resort has an outdoor lawn by the river. Ask about safety arrangements if children are attending.'],
+      ['Can we have a Ganga riverside lawn wedding with 200 guests?', 'Only as a standing gathering. The lawn takes up to 200 standing and 150 seated.'],
+      ['Where is this luxury wedding resort in Byasi?', 'It is at Singthali, near Pebble Beach, Byasi. Jolly Grant Airport in Dehradun is the nearest airport.'],
+      ['What should we know about a wedding near Pebble Beach, Rishikesh?', 'It is away from town, so arrange transport, medicines and any special items before guests arrive.'],
+      ['Which month suits a Taj Rishikesh wedding?', 'October to April is usually pleasant. Riverside evenings are cold in winter, and the monsoon calls for an indoor plan.'],
+      ['Which other venues can we see?', 'Look at [The Westin Resort](https://weddingsvibe.com/wedding-venues/rishikesh/the-westin-resort-and-spa-himalayas), [jüSTa Rasa Retreat](https://weddingsvibe.com/wedding-venues/rishikesh/justa-rasa-retreat) and more [Rishikesh wedding venues](https://weddingsvibe.com/wedding-venues/rishikesh).'],
+    ],
+    ctaTitle: 'Dreaming of vows by the Ganga?',
+    ctaText: 'Tell us your dates and guest count. We will check the Taj Rishikesh wedding cost and call you with options for your Taj Rishikesh wedding.',
+  },
+},
 
 
 
@@ -6475,6 +15326,169 @@ export const venues = [
       title: 'Novotel Goa Dona Sylvia Wedding | Weddings Vibe',
       description: 'Plan a Novotel Goa Dona Sylvia wedding by Cavelossim beach with lawns, halls and rooms. Check your date with Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/novotel-goa-dona-sylvia/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/goa/novotel-goa-dona-sylvia',
+      name: 'Novotel Goa Dona Sylvia Wedding | Weddings Vibe',
+      description: 'Plan a Novotel Goa Dona Sylvia wedding by Cavelossim beach with lawns, halls and rooms. Check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/novotel-goa-dona-sylvia/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/novotel-goa-dona-sylvia/#venue',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/novotel-goa-dona-sylvia/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Goa',
+          item: 'https://weddingsvibe.com/wedding-venues/goa',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Novotel Goa Dona Sylvia',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/novotel-goa-dona-sylvia/#venue',
+      name: 'Novotel Goa Dona Sylvia Resort',
+      description: 'Novotel Goa Dona Sylvia is a beach wedding resort in Cavelossim, South Goa, near the Arabian Sea. The property offers landscaped lawns, indoor halls, accommodation in rooms, villas and suites, and spaces for wedding celebrations.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Cavelossim',
+        addressRegion: 'Goa',
+        addressCountry: 'IN',
+      },
+      numberOfRooms: 181,
+      maximumAttendeeCapacity: 1500,
+      priceRange: 'Wedding packages starting from INR 10,00,000',
+      currenciesAccepted: 'INR',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Seaside Lawn',
+          value: 'Outdoor wedding function space near the beach',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Clubhouse Lawn',
+          value: 'Outdoor space for wedding celebrations',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Mobor Hall',
+          value: 'Indoor event space for wedding functions',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Guest Accommodation',
+          value: '181 rooms, villas and suites',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'In-house Catering',
+          value: 'Catering services listed as in-house',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/novotel-goa-dona-sylvia/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Dona Sylvia wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The final Dona Sylvia wedding cost depends on the season, accommodation, food plates, number of functions and decor. Request a written quotation that includes applicable taxes and package details.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Dona Sylvia wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Published capacity figures vary by listing and event space. Share your guest count with the resort and request confirmation of the suitable lawn or indoor hall, including the layout for seating, mandap and buffet.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is Novotel Goa Dona Sylvia suitable for a South Goa destination wedding with rooms for everyone?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort has 181 rooms, villas and suites. It can accommodate many wedding guests on site, subject to room availability for your dates.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How far is Novotel Goa Dona Sylvia from Madgaon railway station?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Madgaon railway station is approximately 15 km away, with a road journey of around 30 minutes depending on traffic.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is a beach wedding resort in Cavelossim different from North Goa?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Cavelossim in South Goa is generally known for a quieter setting than many busy North Goa areas, making it an option for families seeking a more relaxed destination wedding.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can the pheras be held directly on the sand?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Ask the resort about beach ceremony permissions and local requirements before planning pheras directly on the sand. A seaside lawn ceremony may be a simpler alternative.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What other wedding venues can we explore in Goa?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can explore more Goa wedding venues through the Weddings Vibe Goa wedding venues collection.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Novotel Goa Dona Sylvia Wedding Venue',
       intro: 'Somebody will lose a sandal in the sand, and nobody will mind. A Novotel Goa Dona Sylvia wedding brings your family to a beach wedding resort in Cavelossim, where the Arabian Sea is a short walk from the lawns.',
@@ -6563,6 +15577,178 @@ export const venues = [
       title: 'Caravela Beach Resort Wedding | Weddings Vibe',
       description: 'Plan a Caravela Beach Resort wedding in Varca with a beach lawn, ballroom and 201 rooms. Check your date with Weddings Vibe.',
     },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/caravela-beach-resort/#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/goa/caravela-beach-resort',
+      name: 'Caravela Beach Resort Wedding | Weddings Vibe',
+      description: 'Plan a Caravela Beach Resort wedding in Varca with a beach lawn, ballroom and 201 rooms. Check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/caravela-beach-resort/#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/caravela-beach-resort/#venue',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/caravela-beach-resort/#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Goa',
+          item: 'https://weddingsvibe.com/wedding-venues/goa',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Caravela Beach Resort',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/caravela-beach-resort/#venue',
+      name: 'Caravela Beach Resort',
+      description: 'Caravela Beach Resort is a beachfront wedding resort in Varca, South Goa, spread across approximately 23 acres. It offers six event spaces, including Coconut Grove, Varca Ballroom and Beach Lawn, along with accommodation in rooms, suites and villas.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Varca',
+        addressRegion: 'Goa',
+        addressCountry: 'IN',
+      },
+      numberOfRooms: 201,
+      priceRange: 'Price on request',
+      currenciesAccepted: 'INR',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Beach Lawn',
+          value: 'Outdoor wedding space with capacity for approximately 600 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Varca Ballroom',
+          value: 'Indoor wedding and event space with capacity for approximately 350 guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Coconut Grove',
+          value: 'Outdoor garden space suitable for welcome gatherings and haldi functions',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Guest Accommodation',
+          value: '201 rooms, suites and villas',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Event Spaces',
+          value: 'Six event spaces for wedding functions and celebrations',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Resort Area',
+          value: 'Approximately 23 acres',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Beach Access',
+          value: 'Beachfront resort with access to Varca beach',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/caravela-beach-resort/#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Caravela Goa wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The wedding cost depends on the season, room nights, food plates, event spaces and decor. Request an itemised quotation that includes applicable taxes and minimum booking guarantees.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Caravela Goa wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Beach Lawn is listed with a capacity of approximately 600 guests, while the Varca Ballroom can accommodate approximately 350 guests. Actual seated capacity may be lower depending on the event layout.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Why choose a beachfront wedding resort in Varca?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Varca offers a comparatively calm South Goa beach setting. Caravela Beach Resort also provides access to the beach, outdoor lawns and indoor event spaces for wedding celebrations.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How does a residential beach wedding in South Goa help?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'A residential wedding allows guests to stay at the resort between functions. This can be convenient for families with elderly guests and those attending multiple celebrations.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Does Caravela Beach Resort have a wedding ballroom and beach lawn?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. The resort lists indoor halls, including Varca Ballroom, as well as outdoor event spaces such as the Beach Lawn.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How far is Caravela Beach Resort from Madgaon railway station?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Madgaon Junction is approximately 10 km from the resort. Travel time depends on traffic and road conditions.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other wedding venues in Goa can we compare with Caravela Beach Resort?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Caravela Beach Resort with Novotel Goa Dona Sylvia and explore more options in the Weddings Vibe Goa wedding venues collection.',
+          },
+        },
+      ],
+    },
+  ],
+},
     story: {
       title: 'Caravela Beach Resort Wedding Venue',
       intro: 'One resort, several moods, and no buses between them. A Caravela Beach Resort wedding lets your guests walk from breakfast to the baraat at a beachfront wedding resort in Varca.',
@@ -6627,734 +15813,2042 @@ export const venues = [
     },
   },
 
-  // {
-  //   slug: 'kenilworth-resort-and-spa',
-  //   citySlug: 'goa',
-  //   name: 'Kenilworth Resort & Spa',
-  //   location: 'Utorda, South Goa',
-  //   capacity: '120 - 1500 guests',
-  //   startingPrice: 10,
-  //   startingPriceGuests: 600,
-  //   priceIncludes: [
-  //     'Venue rental for one day',
-  //     'Lawn, poolside and beach spaces',
-  //     'Guest rooms on site (35 to 100)',
-  //     'On-site parking (about 40 cars)',
-  //   ],
-  //   spaces: [
-  //     'Lawn (up to 600 seated)',
-  //     'Sea Mist beach venue (up to 300 seated)',
-  //     'Aquatica poolside (up to 200 seated)',
-  //     'Indoor hall (up to 120 seated)',
-  //   ],
-  //   images: [
-  //     '/images/Kenilworth%20Resort%20%26%20Spa/304c4c40-024b-4a8d-8ed3-8d0a2b43c355.jpg',
-  //     '/images/Kenilworth%20Resort%20%26%20Spa/45881068-a1a3-46ca-a7b0-5a71bdfc943a.png',
-  //     '/images/Kenilworth%20Resort%20%26%20Spa/5795978d-83a4-4f6d-bfe1-99d1fd1a80d1_compressed.webp',
-  //     '/images/Kenilworth%20Resort%20%26%20Spa/ce13b379-f727-4138-8e20-bf3f9fa19ff8.png',
-  //     '/images/Kenilworth%20Resort%20%26%20Spa/d016ac80-480d-48d3-b029-360dcd7d28c2.jpg',
-  //     '/images/Kenilworth%20Resort%20%26%20Spa/d2284f50-248b-4047-9c9f-ac05cc7b4648.jpg',
-  //     '/images/Kenilworth%20Resort%20%26%20Spa/e7470abf-df19-4778-acdf-acae3be47dd9.webp',
-  //   ],
-  //   meta: {
-  //     title: 'Kenilworth Resort Goa Wedding | Weddings Vibe',
-  //     description: 'Plan a Kenilworth Resort Goa wedding in Utorda with lawns, poolside and a hall near the beach. Check your date with Weddings Vibe.',
-  //   },
-  //   story: {
-  //     title: 'Kenilworth Resort Goa Wedding Venue',
-  //     intro: 'Arched corridors, tiled roofs and a breeze that smells of the sea. A Kenilworth Resort Goa wedding dresses your celebration in old Goan charm, at a Portuguese style wedding resort in Utorda.',
-  //     facts: '120 to 1500 guests, Lawns, poolside and indoor hall · Beach a short walk away · From Rs 10 Lakh',
-  //     heroAlt: '',
-  //     functionsTitle: 'Serve your wedding in courses',
-  //     functionsIntro: 'Think of the weekend as a long Goan lunch, where nothing is rushed. This is the menu Weddings Vibe would draft for a Kenilworth Resort Goa wedding. Reorder the courses to suit your muhurat.',
-  //     functions: [
-  //       {
-  //         title: 'Starter: a slow mehendi',
-  //         meta: 'Garden corner',
-  //         text: 'Give guests a soft landing after their flights. Set out cane chairs, cold kokum drinks and a few bowls of local snacks, then let the mehendi artists begin with the bride. Children can run about while the elders doze.',
-  //         image: '',
-  //         label: 'Starter: a slow mehendi',
-  //         alt: 'Starter: a slow mehendi at Kenilworth Resort & Spa',
-  //       },
-  //       {
-  //         title: 'Main course: pheras on the lawn',
-  //         meta: 'Main lawn · listed for about 600 seated',
-  //         text: 'This is the South Goa lawn wedding near the beach that most families imagine. Choose an evening hour, keep decor in white and sea green, and ask your photographer to step back for a few wide frames with the palms.',
-  //         image: '',
-  //         label: 'Main course: pheras on the lawn',
-  //         alt: 'Main course: pheras on the lawn at Kenilworth Resort & Spa',
-  //       },
-  //       {
-  //         title: 'Dessert: one last dance',
-  //         meta: 'Poolside',
-  //         text: 'A poolside sangeet in Goa feels like a holiday and a celebration together. Agree on the stage distance from the water, and let your DJ and music team know when the sound has to stop.',
-  //         image: '',
-  //         label: 'Dessert: one last dance',
-  //         alt: 'Dessert: one last dance at Kenilworth Resort & Spa',
-  //       },
-  //     ],
-  //     knowTitle: 'Ask for the bill of details',
-  //     know: [
-  //       ['Guest count', 'The Kenilworth Goa wedding capacity shifts between lawn, poolside and hall, so ask for one figure per function.'],
-  //       ['Stay', 'Hold rooms early for winter dates and list nearby hotels for extra guests.'],
-  //       ['Kitchen', 'In-house catering is listed. Request a tasting and look at our catering ideas.'],
-  //       ['Decorators', 'Ask for the approved vendor list before you promise anyone the work.'],
-  //       ['Table talk', 'What is the Kenilworth Goa wedding cost?'],
-  //       ['It changes with the month, room nights, plate count, decor and entertainment. Ask for an itemised quote and the cancellation terms.', 'What is the Kenilworth Goa wedding capacity?'],
-  //       ['Listings show about 120 seated in the hall and far more on the main lawn. Check both with the resort.', 'Is it a Portuguese style wedding resort in Utorda?'],
-  //       ['Yes, the architecture draws on Goa\'s Portuguese past, which photographs well.', 'How close is a South Goa lawn wedding near the beach here?'],
-  //       ['Utorda beach is less than a kilometre away, an easy stroll between functions.', 'Can a poolside sangeet in Goa run late?'],
-  //       ['Late music is restricted at many venues. Get the exact cut-off in writing.', 'What else can we compare?'],
-  //       ['See Caravela Beach Resort, Novotel Goa Dona Sylvia and more Goa wedding venues.', 'Enquiry form'],
-  //       ['Table for your whole family?', 'Send your dates and guest count. We will find out the Kenilworth Goa wedding cost and call you.'],
-  //     ],
-  //     faqTitle: '',
-  //     faqs: [
+  {
+    slug: 'kenilworth-resort-and-spa',
+    citySlug: 'goa',
+    name: 'Kenilworth Resort & Spa',
+    location: 'Utorda, South Goa',
+    capacity: '120 - 1500 guests',
+    startingPrice: 10,
+    startingPriceGuests: 600,
+    priceIncludes: [
+      'Venue rental for one day',
+      'Lawn, poolside and beach spaces',
+      'Guest rooms on site (35 to 100)',
+      'On-site parking (about 40 cars)',
+    ],
+    spaces: [
+      'Lawn (up to 600 seated)',
+      'Sea Mist beach venue (up to 300 seated)',
+      'Aquatica poolside (up to 200 seated)',
+      'Indoor hall (up to 120 seated)',
+    ],
+    images: [
+      '/images/Kenilworth%20Resort%20%26%20Spa/304c4c40-024b-4a8d-8ed3-8d0a2b43c355.jpg',
+      '/images/Kenilworth%20Resort%20%26%20Spa/45881068-a1a3-46ca-a7b0-5a71bdfc943a.png',
+      '/images/Kenilworth%20Resort%20%26%20Spa/5795978d-83a4-4f6d-bfe1-99d1fd1a80d1_compressed.webp',
+      '/images/Kenilworth%20Resort%20%26%20Spa/ce13b379-f727-4138-8e20-bf3f9fa19ff8.png',
+      '/images/Kenilworth%20Resort%20%26%20Spa/d016ac80-480d-48d3-b029-360dcd7d28c2.jpg',
+      '/images/Kenilworth%20Resort%20%26%20Spa/d2284f50-248b-4047-9c9f-ac05cc7b4648.jpg',
+      '/images/Kenilworth%20Resort%20%26%20Spa/e7470abf-df19-4778-acdf-acae3be47dd9.webp',
+    ],
+    meta: {
+      title: 'Kenilworth Resort Goa Wedding | Weddings Vibe',
+      description: 'Plan a Kenilworth Resort Goa wedding in Utorda with lawns, poolside and a hall near the beach. Check your date with Weddings Vibe.',
+    },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/kenilworth-resort-goa#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/goa/kenilworth-resort-goa',
+      name: 'Kenilworth Resort Goa Wedding | Weddings Vibe',
+      description: 'Plan a Kenilworth Resort Goa wedding in Utorda with lawns, poolside and a hall near the beach. Check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/kenilworth-resort-goa#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/kenilworth-resort-goa#venue',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/kenilworth-resort-goa#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Goa',
+          item: 'https://weddingsvibe.com/wedding-venues/goa',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Kenilworth Resort Goa',
+          item: 'https://weddingsvibe.com/wedding-venues/goa/kenilworth-resort-goa',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/kenilworth-resort-goa#venue',
+      name: 'Kenilworth Resort Goa',
+      description: 'Kenilworth Resort Goa is a Portuguese-style wedding resort in Utorda, South Goa, offering lawns, a poolside venue and an indoor hall for wedding celebrations. Utorda Beach is less than a kilometre away.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Utorda',
+        addressRegion: 'Goa',
+        addressCountry: 'IN',
+      },
+      maximumAttendeeCapacity: 1500,
+      priceRange: 'Starting from INR 10,00,000',
+      currenciesAccepted: 'INR',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Main Lawn',
+          value: 'Listed for approximately 600 seated guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Indoor Hall',
+          value: 'Listed for approximately 120 seated guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Poolside Venue',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Garden Area',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'In-house Catering',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Beach Proximity',
+          value: 'Utorda Beach is less than 1 kilometre away',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/kenilworth-resort-goa#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Kenilworth Goa wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The cost changes with the month, room nights, plate count, decor and entertainment. Ask for an itemised quote and the cancellation terms.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Kenilworth Goa wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings show about 120 seated guests in the hall and a larger capacity on the main lawn, which is listed for approximately 600 seated guests. Confirm the capacity of each event space with the resort.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a Portuguese style wedding resort in Utorda?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "Yes. The resort's architecture draws on Goa's Portuguese past, providing a distinctive setting for wedding celebrations and photographs.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How close is a South Goa lawn wedding near the beach here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Utorda Beach is less than a kilometre away, making it an easy walk between wedding functions.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can a poolside sangeet in Goa run late?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Late music is restricted at many venues. Confirm the exact music cut-off time with the resort in writing before planning your poolside sangeet.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What else can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Kenilworth Resort Goa with Caravela Beach Resort, Novotel Goa Dona Sylvia and other Goa wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
+    story: {
+      title: 'Kenilworth Resort Goa Wedding Venue',
+      intro: 'Arched corridors, tiled roofs and a breeze that smells of the sea. A Kenilworth Resort Goa wedding dresses your celebration in old Goan charm, at a Portuguese style wedding resort in Utorda.',
+      facts: '120 to 1500 guests, Lawns, poolside and indoor hall · Beach a short walk away · From Rs 10 Lakh',
+      heroAlt: '',
+      functionsTitle: 'Serve your wedding in courses',
+      functionsIntro: 'Think of the weekend as a long Goan lunch, where nothing is rushed. This is the menu Weddings Vibe would draft for a Kenilworth Resort Goa wedding. Reorder the courses to suit your muhurat.',
+      functions: [
+        {
+          title: 'Starter: a slow mehendi',
+          meta: 'Garden corner',
+          text: 'Give guests a soft landing after their flights. Set out cane chairs, cold kokum drinks and a few bowls of local snacks, then let the mehendi artists begin with the bride. Children can run about while the elders doze.',
+          image: '',
+          label: 'Starter: a slow mehendi',
+          alt: 'Starter: a slow mehendi at Kenilworth Resort & Spa',
+        },
+        {
+          title: 'Main course: pheras on the lawn',
+          meta: 'Main lawn · listed for about 600 seated',
+          text: 'This is the South Goa lawn wedding near the beach that most families imagine. Choose an evening hour, keep decor in white and sea green, and ask your photographer to step back for a few wide frames with the palms.',
+          image: '',
+          label: 'Main course: pheras on the lawn',
+          alt: 'Main course: pheras on the lawn at Kenilworth Resort & Spa',
+        },
+        {
+          title: 'Dessert: one last dance',
+          meta: 'Poolside',
+          text: 'A poolside sangeet in Goa feels like a holiday and a celebration together. Agree on the stage distance from the water, and let your DJ and music team know when the sound has to stop.',
+          image: '',
+          label: 'Dessert: one last dance',
+          alt: 'Dessert: one last dance at Kenilworth Resort & Spa',
+        },
+      ],
+      knowTitle: 'Ask for the bill of details',
+      know: [
+        ['Guest count', 'The Kenilworth Goa wedding capacity shifts between lawn, poolside and hall, so ask for one figure per function.'],
+        ['Stay', 'Hold rooms early for winter dates and list nearby hotels for extra guests.'],
+        ['Kitchen', 'In-house catering is listed. Request a tasting and look at our catering ideas.'],
+        ['Decorators', 'Ask for the approved vendor list before you promise anyone the work.'],
+        ['Table talk', 'What is the Kenilworth Goa wedding cost?'],
+        ['It changes with the month, room nights, plate count, decor and entertainment. Ask for an itemised quote and the cancellation terms.', 'What is the Kenilworth Goa wedding capacity?'],
+        ['Listings show about 120 seated in the hall and far more on the main lawn. Check both with the resort.', 'Is it a Portuguese style wedding resort in Utorda?'],
+        ['Yes, the architecture draws on Goa\'s Portuguese past, which photographs well.', 'How close is a South Goa lawn wedding near the beach here?'],
+        ['Utorda beach is less than a kilometre away, an easy stroll between functions.', 'Can a poolside sangeet in Goa run late?'],
+        ['Late music is restricted at many venues. Get the exact cut-off in writing.', 'What else can we compare?'],
+        ['See Caravela Beach Resort, Novotel Goa Dona Sylvia and more Goa wedding venues.', 'Enquiry form'],
+        ['Table for your whole family?', 'Send your dates and guest count. We will find out the Kenilworth Goa wedding cost and call you.'],
+      ],
+      faqTitle: '',
+      faqs: [
 
-  //     ],
-  //     ctaTitle: '',
-  //     ctaText: '',
-  //   },
-  // },
+      ],
+      ctaTitle: '',
+      ctaText: '',
+    },
+  },
 
-  // {
-  //   slug: 'resort-rio',
-  //   citySlug: 'goa',
-  //   name: 'Resort Rio',
-  //   location: 'Arpora, near Baga Beach, North Goa',
-  //   capacity: '30 - 1600 guests',
-  //   startingPrice: 10,
-  //   startingPriceGuests: 600,
-  //   priceIncludes: [
-  //     'Venue rental for one day',
-  //     'Choice of lawn, banquet and convention halls',
-  //     'Guest rooms on site (50 to 400)',
-  //     'On-site parking (about 100 cars)',
-  //   ],
-  //   spaces: [
-  //     'Rio Convention (up to 600 seated)',
-  //     'Lawn (up to 250 seated)',
-  //     'Resort Rio Hall (up to 230 seated)',
-  //     'Banquet hall (up to 220 seated)',
-  //     'Lobby hall (up to 30 seated)',
-  //   ],
-  //   images: [
-  //     '/images/Resort%20Rio/1c3347a8-373a-45ff-84c8-9c7d8845fb0d.webp',
-  //     '/images/Resort%20Rio/2d70d575-93a1-4f05-b94a-565598fe651c.webp',
-  //     '/images/Resort%20Rio/61231892-7d42-4669-9207-281ed7d37132.webp',
-  //     '/images/Resort%20Rio/7b349d95-af6a-480d-8f75-7f4e36b47e36.webp',
-  //     '/images/Resort%20Rio/a0efbbc4-1572-4fa5-96e8-7cec8d6c9ac9.webp',
-  //     '/images/Resort%20Rio/e7470abf-df19-4778-acdf-acae3be47dd9.webp',
-  //   ],
-  //   meta: {
-  //     title: 'Resort Rio Goa Wedding | Weddings Vibe',
-  //     description: 'Plan a Resort Rio Goa wedding in Arpora with lawns, halls and plenty of rooms near Baga. Check your date with Weddings Vibe.',
-  //   },
-  //   story: {
-  //     title: 'Resort Rio Goa Wedding Venue',
-  //     intro: 'For the family with three hundred cousins and one group chat that never sleeps. A Resort Rio Goa wedding keeps the whole noisy, lovely crowd together at a big wedding resort in Arpora.',
-  //     facts: '30 to 1600 guests, 300+ rooms · Lawns and banquet halls · From Rs 10 Lakh',
-  //     heroAlt: '',
-  //     functionsTitle: 'Your wedding, told in three scenes',
-  //     functionsIntro: 'A North Goa wedding near Baga comes with energy built in. Here is the script Weddings Vibe would draft for your Resort Rio Goa wedding. Edit any scene to suit your family. Keep one free hour between scenes, so guests can rest, change and eat without someone calling their names.',
-  //     functions: [
-  //       {
-  //         title: 'Scene one: everyone arrives',
-  //         meta: 'Welcome near the pool',
-  //         text: 'Suitcases, hugs and somebody asking about lunch. Set up one help desk with room keys, airport details and a printed schedule. Ask your photographer to catch the first reunions, because they never repeat.',
-  //         image: '',
-  //         label: 'Scene one: everyone arrives',
-  //         alt: 'Scene one: everyone arrives at Resort Rio',
-  //       },
-  //       {
-  //         title: 'Scene two: the dance floor',
-  //         meta: 'Banquet hall',
-  //         text: 'Lights down, speakers up and the uncle who swore he would not dance. Share performance files early with your DJ and music team, and let mehendi artists finish in the afternoon.',
-  //         image: '',
-  //         label: 'Scene two: the dance floor',
-  //         alt: 'Scene two: the dance floor at Resort Rio',
-  //       },
-  //       {
-  //         title: 'Scene three: the vows',
-  //         meta: 'Resort lawn',
-  //         text: 'The noise settles and the fire is lit. Choose decor with warm colours, fix light pieces against the breeze and seat elders close to the mandap. A small basket with water, tissues and safety pins near the front row will be used more than you think.',
-  //         image: '',
-  //         label: 'Scene three: the vows',
-  //         alt: 'Scene three: the vows at Resort Rio',
-  //       },
-  //     ],
-  //     knowTitle: 'Behind the scenes',
-  //     know: [
-  //       ['Headcount', 'The Resort Rio wedding capacity differs by lawn and hall, so book each function against its own number.'],
-  //       ['Rooms', 'As a Goa wedding venue with 300 rooms or more, it can hold a large guest list, but confirm availability for your exact nights.'],
-  //       ['Buffet', 'Big crowds need many counters. See our catering ideas before the tasting.'],
-  //       ['Volume', 'Ask when music must stop and what happens to rituals after that.'],
-  //     ],
-  //     faqTitle: 'Questions from the group chat',
-  //     faqs: [
-  //       ['What is the Resort Rio wedding cost?', 'Rooms, nights, plates, venues and styling build the total. Ask for a written quote with taxes and minimum guarantees.'],
-  //       ['What is the Resort Rio wedding capacity?', 'Listings show several hundred guests for the larger spaces, with different figures from source to source. Confirm your setup with the resort.'],
-  //       ['Is it a big wedding resort in Arpora or a small one?', 'It is large, with several indoor and outdoor venues and family suites.'],
-  //       ['Why choose a North Goa wedding near Baga?', 'Guests get markets, food and beaches nearby between functions.'],
-  //       ['Is there really a Goa wedding venue with 300 rooms here?', 'The resort\'s own brochure mentions more than 300 rooms.'],
-  //       ['What else can we compare?', 'See Kenilworth Resort, Caravela Beach Resort and more Goa wedding venues.'],
-  //     ],
-  //     ctaTitle: '',
-  //     ctaText: 'Ready to roll the first scene?',
-  //   },
-  // },
+  {
+    slug: 'resort-rio',
+    citySlug: 'goa',
+    name: 'Resort Rio',
+    location: 'Arpora, near Baga Beach, North Goa',
+    capacity: '30 - 1600 guests',
+    startingPrice: 10,
+    startingPriceGuests: 600,
+    priceIncludes: [
+      'Venue rental for one day',
+      'Choice of lawn, banquet and convention halls',
+      'Guest rooms on site (50 to 400)',
+      'On-site parking (about 100 cars)',
+    ],
+    spaces: [
+      'Rio Convention (up to 600 seated)',
+      'Lawn (up to 250 seated)',
+      'Resort Rio Hall (up to 230 seated)',
+      'Banquet hall (up to 220 seated)',
+      'Lobby hall (up to 30 seated)',
+    ],
+    images: [
+      '/images/Resort%20Rio/1c3347a8-373a-45ff-84c8-9c7d8845fb0d.webp',
+      '/images/Resort%20Rio/2d70d575-93a1-4f05-b94a-565598fe651c.webp',
+      '/images/Resort%20Rio/61231892-7d42-4669-9207-281ed7d37132.webp',
+      '/images/Resort%20Rio/7b349d95-af6a-480d-8f75-7f4e36b47e36.webp',
+      '/images/Resort%20Rio/a0efbbc4-1572-4fa5-96e8-7cec8d6c9ac9.webp',
+      '/images/Resort%20Rio/e7470abf-df19-4778-acdf-acae3be47dd9.webp',
+    ],
+    meta: {
+      title: 'Resort Rio Goa Wedding | Weddings Vibe',
+      description: 'Plan a Resort Rio Goa wedding in Arpora with lawns, halls and plenty of rooms near Baga. Check your date with Weddings Vibe.',
+    },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/resort-rio-goa#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/goa/resort-rio-goa',
+      name: 'Resort Rio Goa Wedding | Weddings Vibe',
+      description: 'Plan a Resort Rio Goa wedding in Arpora with lawns, halls and plenty of rooms near Baga. Check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/resort-rio-goa#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/resort-rio-goa#venue',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/resort-rio-goa#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Goa',
+          item: 'https://weddingsvibe.com/wedding-venues/goa',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Resort Rio Goa',
+          item: 'https://weddingsvibe.com/wedding-venues/goa/resort-rio-goa',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/resort-rio-goa#venue',
+      name: 'Resort Rio Goa',
+      description: 'A large wedding resort in Arpora, North Goa, with lawns, banquet halls, poolside space and more than 300 rooms for wedding guests.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Arpora',
+        addressRegion: 'Goa',
+        addressCountry: 'IN',
+      },
+      maximumAttendeeCapacity: 1600,
+      priceRange: 'Starting from INR 10,00,000',
+      currenciesAccepted: 'INR',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Resort Lawns',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Banquet Halls',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Guest Accommodation',
+          value: 'More than 300 rooms, as stated on the page',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Poolside Area',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding Guest Capacity',
+          value: 'The page lists a range of 30 to 1,600 guests. Capacity varies by event space and setup and should be confirmed with the resort.',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/resort-rio-goa#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Resort Rio wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Rooms, nights, plates, venues and styling build the total. Ask for a written quote with taxes and minimum guarantees.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Resort Rio wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings show several hundred guests for the larger spaces, with different figures from source to source. Confirm your setup with the resort.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a big wedding resort in Arpora or a small one?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It is a large resort with several indoor and outdoor venues and family suites.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Why choose a North Goa wedding near Baga?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Guests can visit nearby markets, restaurants and beaches between wedding functions.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there really a Goa wedding venue with 300 rooms here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "The resort's own brochure mentions more than 300 rooms. Confirm the current room inventory and availability for your wedding dates.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What else can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Resort Rio with Kenilworth Resort, Caravela Beach Resort and other Goa wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
+    story: {
+      title: 'Resort Rio Goa Wedding Venue',
+      intro: 'For the family with three hundred cousins and one group chat that never sleeps. A Resort Rio Goa wedding keeps the whole noisy, lovely crowd together at a big wedding resort in Arpora.',
+      facts: '30 to 1600 guests, 300+ rooms · Lawns and banquet halls · From Rs 10 Lakh',
+      heroAlt: '',
+      functionsTitle: 'Your wedding, told in three scenes',
+      functionsIntro: 'A North Goa wedding near Baga comes with energy built in. Here is the script Weddings Vibe would draft for your Resort Rio Goa wedding. Edit any scene to suit your family. Keep one free hour between scenes, so guests can rest, change and eat without someone calling their names.',
+      functions: [
+        {
+          title: 'Scene one: everyone arrives',
+          meta: 'Welcome near the pool',
+          text: 'Suitcases, hugs and somebody asking about lunch. Set up one help desk with room keys, airport details and a printed schedule. Ask your photographer to catch the first reunions, because they never repeat.',
+          image: '',
+          label: 'Scene one: everyone arrives',
+          alt: 'Scene one: everyone arrives at Resort Rio',
+        },
+        {
+          title: 'Scene two: the dance floor',
+          meta: 'Banquet hall',
+          text: 'Lights down, speakers up and the uncle who swore he would not dance. Share performance files early with your DJ and music team, and let mehendi artists finish in the afternoon.',
+          image: '',
+          label: 'Scene two: the dance floor',
+          alt: 'Scene two: the dance floor at Resort Rio',
+        },
+        {
+          title: 'Scene three: the vows',
+          meta: 'Resort lawn',
+          text: 'The noise settles and the fire is lit. Choose decor with warm colours, fix light pieces against the breeze and seat elders close to the mandap. A small basket with water, tissues and safety pins near the front row will be used more than you think.',
+          image: '',
+          label: 'Scene three: the vows',
+          alt: 'Scene three: the vows at Resort Rio',
+        },
+      ],
+      knowTitle: 'Behind the scenes',
+      know: [
+        ['Headcount', 'The Resort Rio wedding capacity differs by lawn and hall, so book each function against its own number.'],
+        ['Rooms', 'As a Goa wedding venue with 300 rooms or more, it can hold a large guest list, but confirm availability for your exact nights.'],
+        ['Buffet', 'Big crowds need many counters. See our catering ideas before the tasting.'],
+        ['Volume', 'Ask when music must stop and what happens to rituals after that.'],
+      ],
+      faqTitle: 'Questions from the group chat',
+      faqs: [
+        ['What is the Resort Rio wedding cost?', 'Rooms, nights, plates, venues and styling build the total. Ask for a written quote with taxes and minimum guarantees.'],
+        ['What is the Resort Rio wedding capacity?', 'Listings show several hundred guests for the larger spaces, with different figures from source to source. Confirm your setup with the resort.'],
+        ['Is it a big wedding resort in Arpora or a small one?', 'It is large, with several indoor and outdoor venues and family suites.'],
+        ['Why choose a North Goa wedding near Baga?', 'Guests get markets, food and beaches nearby between functions.'],
+        ['Is there really a Goa wedding venue with 300 rooms here?', 'The resort\'s own brochure mentions more than 300 rooms.'],
+        ['What else can we compare?', 'See Kenilworth Resort, Caravela Beach Resort and more Goa wedding venues.'],
+      ],
+      ctaTitle: '',
+      ctaText: 'Ready to roll the first scene?',
+    },
+  },
 
-  // {
-  //   slug: 'la-calypso',
-  //   citySlug: 'goa',
-  //   name: 'La Calypso',
-  //   location: 'Baga Road, Calangute, North Goa',
-  //   capacity: '50 - 900 guests',
-  //   // FILL THIS: no rental price was available. Ask the client. 0 means "price on request".
-  //   startingPrice: 10,
-  //   startingPriceGuests: 600,
-  //   priceIncludes: [
-  //     'Lawn, poolside and indoor spaces',
-  //     'Guest rooms on site (15 to 30)',
-  //     'On-site parking (about 20 cars)',
-  //   ],
-  //   spaces: [
-  //     'Lawn (up to 600 seated)',
-  //     'Poolside lawn (up to 150 seated)',
-  //     'Indoor hall (up to 50 seated)',
-  //   ],
-  //   images: [
-  //     '/images/La%20Calypso/304c4c40-024b-4a8d-8ed3-8d0a2b43c355.jpg',
-  //     '/images/La%20Calypso/35206bad-4cd4-47ab-a36b-788e75d00cd1.jpg',
-  //     '/images/La%20Calypso/5daa1963-2abc-4491-8977-0a01883da89e.jpg',
-  //     '/images/La%20Calypso/731e8a5f-2980-4272-bf41-281a5a8c1a4c.jpg',
-  //     '/images/La%20Calypso/9db41730-b3bb-4bc8-b772-8e67113e0d5f.jpg',
-  //     '/images/La%20Calypso/e83cf28d-0753-45ab-83d2-18e6ef9f1db4.jpg',
-  //   ],
-  //   meta: {
-  //     title: 'La Calypso Goa Wedding Venue | Weddings Vibe',
-  //     description: 'Plan a La Calypso Goa wedding with a lawn, poolside and hall near Baga beach. Check your date and guest count with Weddings Vibe.',
-  //   },
-  //   story: {
-  //     title: 'La Calypso Goa Wedding Venue',
-  //     intro: 'Flip flops at breakfast, sherwani by sunset. A La Calypso Goa wedding sits right on the lively Calangute and Baga stretch, at a cosy wedding resort in Baga.',
-  //     facts: '50 to 900 guests, Lawn, poolside and indoor hall · Baga beach close by · From Rs 10 Lakh',
-  //     heroAlt: '',
-  //     functionsTitle: 'Three postcards from your wedding',
-  //     functionsIntro: 'Not every couple wants a giant estate. For a small beach side wedding in North Goa, Weddings Vibe would keep the plan light and walkable. Picture your La Calypso Goa wedding as three postcards you send home, and change any of them to suit your family.',
-  //     functions: [
-  //       {
-  //         title: 'Wish you were here: the welcome',
-  //         meta: 'Poolside',
-  //         text: 'Your friends land, drop their bags and head straight for the water. Greet them with kokum coolers and a printed plan with room numbers, timings and one helpful phone number. Ask your photographer to shoot candidly, with no lining up.',
-  //         image: '',
-  //         label: 'Wish you were here: the welcome',
-  //         alt: 'Wish you were here: the welcome at La Calypso',
-  //       },
-  //       {
-  //         title: 'Having a lovely time: mehendi and music',
-  //         meta: 'Indoor hall · about 50 seated or 100 floating',
-  //         text: 'Keep the inner circle close for henna while it is hot outside. Book mehendi artists by headcount, and let your DJ and music team move the bigger party outdoors only if the resort\'s sound rules allow it.',
-  //         image: '',
-  //         label: 'Having a lovely time: mehendi and music',
-  //         alt: 'Having a lovely time: mehendi and music at La Calypso',
-  //       },
-  //       {
-  //         title: 'Just married: pheras on the lawn',
-  //         meta: 'Outdoor lawn · listed for about 600 seated',
-  //         text: 'This wedding lawn near Baga Beach is where the whole family gathers. Choose an early evening muhurat if you can, and keep decor bright, simple and tied down against the breeze.',
-  //         image: '',
-  //         label: 'Just married: pheras on the lawn',
-  //         alt: 'Just married: pheras on the lawn at La Calypso',
-  //       },
-  //     ],
-  //     knowTitle: 'Fine print worth reading',
-  //     know: [
-  //       ['People', 'The La Calypso wedding capacity depends on the space, chairs and buffet layout, so ask for it in writing.'],
-  //       ['Beds', 'A boutique size property fills quickly. Block rooms early and shortlist stays nearby.'],
-  //       ['Plates', 'Taste the veg and non-veg menus and see our catering ideas.'],
-  //       ['Neighbourhood', 'Baga is busy in season, so plan extra time for cars and the baraat route.'],
-  //       ['Before you post the invite', 'What is the La Calypso wedding cost?'],
-  //       ['Dates, rooms, plates, decor and entertainment decide it. Ask for an itemised quote with taxes and cancellation terms.', 'What is the La Calypso wedding capacity?'],
-  //       ['Listings suggest the lawn takes several hundred guests and the hall is much smaller. Confirm both before booking.', 'Is there a wedding lawn near Baga Beach here?'],
-  //       ['Yes, the property is on the Calangute and Baga road, a short hop from the sand.', 'Who should pick a cosy wedding resort in Baga?'],
-  //       ['Families who enjoy markets, cafes and beach walks between functions.', 'When is best for a small beach side wedding in North Goa?'],
-  //       ['November to February is pleasant. Monsoon months need an indoor backup, and peak winter dates go early.', 'What else can we compare?'],
-  //       ['See Resort Rio, Kenilworth Resort and more Goa wedding venues.', 'Enquiry form'],
-  //       ['Send us your first postcard', 'Tell us your dates and guest count. We will check the La Calypso wedding cost for your plan and call you.'],
-  //     ],
-  //     faqTitle: '',
-  //     faqs: [
+  {
+    slug: 'la-calypso',
+    citySlug: 'goa',
+    name: 'La Calypso',
+    location: 'Baga Road, Calangute, North Goa',
+    capacity: '50 - 900 guests',
+    // FILL THIS: no rental price was available. Ask the client. 0 means "price on request".
+    startingPrice: 10,
+    startingPriceGuests: 600,
+    priceIncludes: [
+      'Lawn, poolside and indoor spaces',
+      'Guest rooms on site (15 to 30)',
+      'On-site parking (about 20 cars)',
+    ],
+    spaces: [
+      'Lawn (up to 600 seated)',
+      'Poolside lawn (up to 150 seated)',
+      'Indoor hall (up to 50 seated)',
+    ],
+    images: [
+      '/images/La%20Calypso/304c4c40-024b-4a8d-8ed3-8d0a2b43c355.jpg',
+      '/images/La%20Calypso/35206bad-4cd4-47ab-a36b-788e75d00cd1.jpg',
+      '/images/La%20Calypso/5daa1963-2abc-4491-8977-0a01883da89e.jpg',
+      '/images/La%20Calypso/731e8a5f-2980-4272-bf41-281a5a8c1a4c.jpg',
+      '/images/La%20Calypso/9db41730-b3bb-4bc8-b772-8e67113e0d5f.jpg',
+      '/images/La%20Calypso/e83cf28d-0753-45ab-83d2-18e6ef9f1db4.jpg',
+    ],
+    meta: {
+      title: 'La Calypso Goa Wedding Venue | Weddings Vibe',
+      description: 'Plan a La Calypso Goa wedding with a lawn, poolside and hall near Baga beach. Check your date and guest count with Weddings Vibe.',
+    },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/la-calypso-goa#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/goa/la-calypso-goa',
+      name: 'La Calypso Goa Wedding Venue | Weddings Vibe',
+      description: 'Plan a La Calypso Goa wedding near Calangute and Baga with a lawn, poolside space and indoor hall. Check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/la-calypso-goa#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/la-calypso-goa#venue',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/la-calypso-goa#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Goa',
+          item: 'https://weddingsvibe.com/wedding-venues/goa',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'La Calypso Goa',
+          item: 'https://weddingsvibe.com/wedding-venues/goa/la-calypso-goa',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/la-calypso-goa#venue',
+      name: 'La Calypso Goa',
+      description: 'La Calypso Goa is a wedding resort near the Calangute and Baga stretch in North Goa, featuring an outdoor lawn, poolside area and indoor hall for wedding celebrations.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Baga',
+        addressRegion: 'Goa',
+        addressCountry: 'IN',
+      },
+      maximumAttendeeCapacity: 900,
+      priceRange: 'Starting from INR 10,00,000',
+      currenciesAccepted: 'INR',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Outdoor Wedding Lawn',
+          value: 'Listed for approximately 600 seated guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Indoor Hall',
+          value: 'Approximately 50 seated or 100 floating guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Poolside Area',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Beach Proximity',
+          value: 'Located near Baga Beach',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding Guest Capacity',
+          value: 'The page lists a range of 50 to 900 guests. Confirm the overall capacity and individual space limits with the venue.',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/la-calypso-goa#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the La Calypso wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The cost depends on dates, rooms, food plates, decor and entertainment. Ask for an itemised quote with taxes and cancellation terms.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the La Calypso wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings suggest the lawn accommodates several hundred guests, while the indoor hall is much smaller. The hall is listed for approximately 50 seated or 100 floating guests, and the lawn for approximately 600 seated guests. Confirm the capacities and arrangements with the venue.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is there a wedding lawn near Baga Beach here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. The property is on the Calangute and Baga road, a short distance from the beach.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Who should pick a cosy wedding resort in Baga?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'It may suit families who enjoy nearby markets, cafes and beach walks between wedding functions.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'When is best for a small beach side wedding in North Goa?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'November to February is generally pleasant for outdoor wedding functions. Monsoon months require an indoor backup, and popular winter dates should be booked early.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What else can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare La Calypso Goa with Resort Rio, Kenilworth Resort and other Goa wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
+    story: {
+      title: 'La Calypso Goa Wedding Venue',
+      intro: 'Flip flops at breakfast, sherwani by sunset. A La Calypso Goa wedding sits right on the lively Calangute and Baga stretch, at a cosy wedding resort in Baga.',
+      facts: '50 to 900 guests, Lawn, poolside and indoor hall · Baga beach close by · From Rs 10 Lakh',
+      heroAlt: '',
+      functionsTitle: 'Three postcards from your wedding',
+      functionsIntro: 'Not every couple wants a giant estate. For a small beach side wedding in North Goa, Weddings Vibe would keep the plan light and walkable. Picture your La Calypso Goa wedding as three postcards you send home, and change any of them to suit your family.',
+      functions: [
+        {
+          title: 'Wish you were here: the welcome',
+          meta: 'Poolside',
+          text: 'Your friends land, drop their bags and head straight for the water. Greet them with kokum coolers and a printed plan with room numbers, timings and one helpful phone number. Ask your photographer to shoot candidly, with no lining up.',
+          image: '',
+          label: 'Wish you were here: the welcome',
+          alt: 'Wish you were here: the welcome at La Calypso',
+        },
+        {
+          title: 'Having a lovely time: mehendi and music',
+          meta: 'Indoor hall · about 50 seated or 100 floating',
+          text: 'Keep the inner circle close for henna while it is hot outside. Book mehendi artists by headcount, and let your DJ and music team move the bigger party outdoors only if the resort\'s sound rules allow it.',
+          image: '',
+          label: 'Having a lovely time: mehendi and music',
+          alt: 'Having a lovely time: mehendi and music at La Calypso',
+        },
+        {
+          title: 'Just married: pheras on the lawn',
+          meta: 'Outdoor lawn · listed for about 600 seated',
+          text: 'This wedding lawn near Baga Beach is where the whole family gathers. Choose an early evening muhurat if you can, and keep decor bright, simple and tied down against the breeze.',
+          image: '',
+          label: 'Just married: pheras on the lawn',
+          alt: 'Just married: pheras on the lawn at La Calypso',
+        },
+      ],
+      knowTitle: 'Fine print worth reading',
+      know: [
+        ['People', 'The La Calypso wedding capacity depends on the space, chairs and buffet layout, so ask for it in writing.'],
+        ['Beds', 'A boutique size property fills quickly. Block rooms early and shortlist stays nearby.'],
+        ['Plates', 'Taste the veg and non-veg menus and see our catering ideas.'],
+        ['Neighbourhood', 'Baga is busy in season, so plan extra time for cars and the baraat route.'],
+        ['Before you post the invite', 'What is the La Calypso wedding cost?'],
+        ['Dates, rooms, plates, decor and entertainment decide it. Ask for an itemised quote with taxes and cancellation terms.', 'What is the La Calypso wedding capacity?'],
+        ['Listings suggest the lawn takes several hundred guests and the hall is much smaller. Confirm both before booking.', 'Is there a wedding lawn near Baga Beach here?'],
+        ['Yes, the property is on the Calangute and Baga road, a short hop from the sand.', 'Who should pick a cosy wedding resort in Baga?'],
+        ['Families who enjoy markets, cafes and beach walks between functions.', 'When is best for a small beach side wedding in North Goa?'],
+        ['November to February is pleasant. Monsoon months need an indoor backup, and peak winter dates go early.', 'What else can we compare?'],
+        ['See Resort Rio, Kenilworth Resort and more Goa wedding venues.', 'Enquiry form'],
+        ['Send us your first postcard', 'Tell us your dates and guest count. We will check the La Calypso wedding cost for your plan and call you.'],
+      ],
+      faqTitle: '',
+      faqs: [
 
-  //     ],
-  //     ctaTitle: '',
-  //     ctaText: '',
-  //   },
-  // },
+      ],
+      ctaTitle: '',
+      ctaText: '',
+    },
+  },
 
-  // {
-  //   slug: 'royal-orchid-beach-resort-and-spa',
-  //   citySlug: 'goa',
-  //   name: 'Royal Orchid Beach Resort & Spa',
-  //   location: 'Utorda Beach Road, South Goa',
-  //   capacity: '80 - 1000 guests',
-  //   startingPrice: 10,
-  //   startingPriceGuests: 800,
-  //   priceIncludes: [
-  //     'Venue rental for one day',
-  //     'Main lawn, BBQ lawn and indoor hall',
-  //     'Guest rooms on site (50 to 73)',
-  //     'On-site parking (about 75 cars)',
-  //   ],
-  //   spaces: [
-  //     'Main Lawn (up to 800 seated)',
-  //     'BBQ Lawn (up to 500 seated)',
-  //     'Season I indoor hall (up to 80 seated)',
-  //   ],
-  //   images: [
-  //     '/images/Royal%20Orchid%20Beach%20Resort%20%26%20Spa%20-%20Goa/387937d5-465c-48cd-ba46-12d431d33a73.jpg',
-  //     '/images/Royal%20Orchid%20Beach%20Resort%20%26%20Spa%20-%20Goa/4525eb96-264d-4a72-a582-2e707017c761.jpg',
-  //     '/images/Royal%20Orchid%20Beach%20Resort%20%26%20Spa%20-%20Goa/5d7128d3-acb9-4a85-a81e-e6beff652a56.jpg',
-  //     '/images/Royal%20Orchid%20Beach%20Resort%20%26%20Spa%20-%20Goa/b3386903-dd00-431a-962e-8cb9fdf6acb1.jpg',
-  //     '/images/Royal%20Orchid%20Beach%20Resort%20%26%20Spa%20-%20Goa/cc4de305-b0b7-4276-8f9b-9d96b5354800.jpg',
-  //     '/images/Royal%20Orchid%20Beach%20Resort%20%26%20Spa%20-%20Goa/da80e4a5-e626-4da2-80d3-6dfbd6052f5c.webp',
-  //     '/images/Royal%20Orchid%20Beach%20Resort%20%26%20Spa%20-%20Goa/f3f6671b-9f0b-4bfb-999f-eb75e6c5451e.jpg',
-  //   ],
-  //   meta: {
-  //     title: 'Royal Orchid Goa Wedding | Weddings Vibe',
-  //     description: 'Plan a Royal Orchid Goa wedding in Utorda with garden lawns, spa and beach close by. Check your date with Weddings Vibe.',
-  //   },
-  //   story: {
-  //     title: 'Royal Orchid Goa Wedding Venue',
-  //     intro: 'Nani wants a quiet chair, the kids want a pool and your friends want the beach. A Royal Orchid Goa wedding can keep all three happy, with a garden beach wedding in Utorda.',
-  //     facts: '80 to 1000 guests, Garden lawns · Spa and pool · Beach close by · From Rs 10 Lakh',
-  //     heroAlt: '',
-  //     functionsTitle: 'Plan it for the people coming',
-  //     functionsIntro: 'A family friendly wedding resort in South Goa should suit every age. Instead of a function list, Weddings Vibe would build your Royal Orchid Goa wedding around who is attending. Shift anything that does not fit your muhurat or customs.',
-  //     functions: [
-  //       {
-  //         title: 'For the little ones: haldi on the grass',
-  //         meta: 'Garden lawn',
-  //         text: 'A morning haldi lets children run, splash and get sticky without anyone fussing. Use skin-safe colours and wipe the walkway often, because wet feet and smooth floors do not mix. Keep a shaded corner, spare clothes and an adult on pool duty. Your photographer will love the chaos.',
-  //         image: '',
-  //         label: 'For the little ones: haldi on the grass',
-  //         alt: 'For the little ones: haldi on the grass at Royal Orchid Beach Resort & Spa',
-  //       },
-  //       {
-  //         title: 'For the friends: a night that moves',
-  //         meta: 'Smaller lawn',
-  //         text: 'Put the younger crowd in charge of the sangeet running order. Share it early with the DJ and music team, and get the mehendi artists to finish before rehearsals.',
-  //         image: '',
-  //         label: 'For the friends: a night that moves',
-  //         alt: 'For the friends: a night that moves at Royal Orchid Beach Resort & Spa',
-  //       },
-  //       {
-  //         title: 'For the elders: pheras with comfort',
-  //         meta: 'Main lawn · listed for about 400 seated',
-  //         text: 'Choose a cooler evening hour, keep chairs with backs near the mandap and a clear path without steps where possible. Soft decor in white and green suits the palms.',
-  //         image: '',
-  //         label: 'For the elders: pheras with comfort',
-  //         alt: 'For the elders: pheras with comfort at Royal Orchid Beach Resort & Spa',
-  //       },
-  //     ],
-  //     knowTitle: 'Practical things, sorted',
-  //     know: [
-  //       ['Numbers', 'Ask for the Royal Orchid Goa wedding capacity of the exact lawn, with stage and dinner included.'],
-  //       ['Rooms', 'Share a list of who needs ground floor rooms, and look at nearby stays for the overflow.'],
-  //       ['Meals', 'Plan mild dishes for elders and children alongside Goan favourites. See our catering ideas.'],
-  //       ['Arrivals', 'For a Goa destination wedding near Dabolim Airport, group pickups by flight time.'],
-  //       ['Family asks', 'What is the Royal Orchid Goa wedding cost?'],
-  //       ['It depends on dates, rooms, plates, decor and music. Ask for an itemised quote with taxes and cancellation terms.', 'What is the Royal Orchid Goa wedding capacity?'],
-  //       ['Listings suggest several hundred guests on the main lawn, though figures vary widely. Confirm it with the resort.', 'Is it a family friendly wedding resort in South Goa?'],
-  //       ['The resort lists a pool, spa and play area, which helps keep guests busy between functions.', 'How close is the beach for a garden beach wedding in Utorda?'],
-  //       ['Utorda beach is only a few minutes\' walk from the property.', 'Is it a Goa destination wedding near Dabolim Airport?'],
-  //       ['Yes, the airport is about 18 km away by road.', 'What else can we compare?'],
-  //       ['See Kenilworth Resort, La Calypso and more Goa wedding venues.', 'Enquiry form'],
-  //       ['Who is on your guest list?', 'Send your dates and headcount. We will check the Royal Orchid Goa wedding cost and call you.'],
-  //     ],
-  //     faqTitle: '',
-  //     faqs: [
+  {
+    slug: 'royal-orchid-beach-resort-and-spa',
+    citySlug: 'goa',
+    name: 'Royal Orchid Beach Resort & Spa',
+    location: 'Utorda Beach Road, South Goa',
+    capacity: '80 - 1000 guests',
+    startingPrice: 10,
+    startingPriceGuests: 800,
+    priceIncludes: [
+      'Venue rental for one day',
+      'Main lawn, BBQ lawn and indoor hall',
+      'Guest rooms on site (50 to 73)',
+      'On-site parking (about 75 cars)',
+    ],
+    spaces: [
+      'Main Lawn (up to 800 seated)',
+      'BBQ Lawn (up to 500 seated)',
+      'Season I indoor hall (up to 80 seated)',
+    ],
+    images: [
+      '/images/Royal%20Orchid%20Beach%20Resort%20%26%20Spa%20-%20Goa/387937d5-465c-48cd-ba46-12d431d33a73.jpg',
+      '/images/Royal%20Orchid%20Beach%20Resort%20%26%20Spa%20-%20Goa/4525eb96-264d-4a72-a582-2e707017c761.jpg',
+      '/images/Royal%20Orchid%20Beach%20Resort%20%26%20Spa%20-%20Goa/5d7128d3-acb9-4a85-a81e-e6beff652a56.jpg',
+      '/images/Royal%20Orchid%20Beach%20Resort%20%26%20Spa%20-%20Goa/b3386903-dd00-431a-962e-8cb9fdf6acb1.jpg',
+      '/images/Royal%20Orchid%20Beach%20Resort%20%26%20Spa%20-%20Goa/cc4de305-b0b7-4276-8f9b-9d96b5354800.jpg',
+      '/images/Royal%20Orchid%20Beach%20Resort%20%26%20Spa%20-%20Goa/da80e4a5-e626-4da2-80d3-6dfbd6052f5c.webp',
+      '/images/Royal%20Orchid%20Beach%20Resort%20%26%20Spa%20-%20Goa/f3f6671b-9f0b-4bfb-999f-eb75e6c5451e.jpg',
+    ],
+    meta: {
+      title: 'Royal Orchid Goa Wedding | Weddings Vibe',
+      description: 'Plan a Royal Orchid Goa wedding in Utorda with garden lawns, spa and beach close by. Check your date with Weddings Vibe.',
+    },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/royal-orchid-goa#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/goa/royal-orchid-goa',
+      name: 'Royal Orchid Goa Wedding | Weddings Vibe',
+      description: 'Plan a Royal Orchid Goa wedding in Utorda with garden lawns, spa and beach close by. Check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      about: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/royal-orchid-goa#venue',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/royal-orchid-goa#breadcrumb',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/royal-orchid-goa#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Goa',
+          item: 'https://weddingsvibe.com/wedding-venues/goa',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Royal Orchid Goa Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/goa/royal-orchid-goa',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/royal-orchid-goa#venue',
+      name: 'Royal Orchid Beach Resort & Spa, Goa',
+      description: 'Royal Orchid Goa is a family-friendly wedding resort in Utorda, South Goa, featuring garden lawns, a swimming pool, spa facilities and nearby beach access.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Utorda',
+        addressRegion: 'Goa',
+        addressCountry: 'IN',
+      },
+      maximumAttendeeCapacity: 1000,
+      priceRange: 'Starting from INR 10,00,000',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Main Garden Lawn',
+          value: 'Listed for approximately 400 seated guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Garden Lawns',
+          value: 'Wedding and outdoor event spaces',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Swimming Pool',
+          value: 'Pool facilities available',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Spa',
+          value: 'Spa facilities available',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: "Children's Play Area",
+          value: 'Play area available',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Beach Access',
+          value: "Utorda Beach is a few minutes' walk away",
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Airport Distance',
+          value: 'Approximately 18 km from Dabolim Airport by road',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding Guest Range',
+          value: 'Approximately 80 to 1000 guests, subject to venue and event setup',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/royal-orchid-goa#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Royal Orchid Goa wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The final cost depends on dates, rooms, meals, decor and music. Request an itemised quote that includes taxes and cancellation terms.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the Royal Orchid Goa wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Listings suggest that the main lawn can accommodate several hundred guests, with approximately 400 seated mentioned. Capacity figures vary, so confirm the exact lawn capacity with the resort, including stage and dining arrangements.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a family friendly wedding resort in South Goa?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort lists a swimming pool, spa and play area, offering facilities that can help guests of different ages enjoy their stay between wedding functions.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How close is the beach for a garden beach wedding in Utorda?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: "Utorda Beach is only a few minutes' walk from the property, making it a convenient nearby beach option for wedding guests.",
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a Goa destination wedding near Dabolim Airport?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. The resort is approximately 18 km from Dabolim Airport by road. Travel time can vary depending on traffic.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What else can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Kenilworth Resort, La Calypso and other Goa wedding venues before finalising your wedding location.',
+          },
+        },
+      ],
+    },
+  ],
+},
+    story: {
+      title: 'Royal Orchid Goa Wedding Venue',
+      intro: 'Nani wants a quiet chair, the kids want a pool and your friends want the beach. A Royal Orchid Goa wedding can keep all three happy, with a garden beach wedding in Utorda.',
+      facts: '80 to 1000 guests, Garden lawns · Spa and pool · Beach close by · From Rs 10 Lakh',
+      heroAlt: '',
+      functionsTitle: 'Plan it for the people coming',
+      functionsIntro: 'A family friendly wedding resort in South Goa should suit every age. Instead of a function list, Weddings Vibe would build your Royal Orchid Goa wedding around who is attending. Shift anything that does not fit your muhurat or customs.',
+      functions: [
+        {
+          title: 'For the little ones: haldi on the grass',
+          meta: 'Garden lawn',
+          text: 'A morning haldi lets children run, splash and get sticky without anyone fussing. Use skin-safe colours and wipe the walkway often, because wet feet and smooth floors do not mix. Keep a shaded corner, spare clothes and an adult on pool duty. Your photographer will love the chaos.',
+          image: '',
+          label: 'For the little ones: haldi on the grass',
+          alt: 'For the little ones: haldi on the grass at Royal Orchid Beach Resort & Spa',
+        },
+        {
+          title: 'For the friends: a night that moves',
+          meta: 'Smaller lawn',
+          text: 'Put the younger crowd in charge of the sangeet running order. Share it early with the DJ and music team, and get the mehendi artists to finish before rehearsals.',
+          image: '',
+          label: 'For the friends: a night that moves',
+          alt: 'For the friends: a night that moves at Royal Orchid Beach Resort & Spa',
+        },
+        {
+          title: 'For the elders: pheras with comfort',
+          meta: 'Main lawn · listed for about 400 seated',
+          text: 'Choose a cooler evening hour, keep chairs with backs near the mandap and a clear path without steps where possible. Soft decor in white and green suits the palms.',
+          image: '',
+          label: 'For the elders: pheras with comfort',
+          alt: 'For the elders: pheras with comfort at Royal Orchid Beach Resort & Spa',
+        },
+      ],
+      knowTitle: 'Practical things, sorted',
+      know: [
+        ['Numbers', 'Ask for the Royal Orchid Goa wedding capacity of the exact lawn, with stage and dinner included.'],
+        ['Rooms', 'Share a list of who needs ground floor rooms, and look at nearby stays for the overflow.'],
+        ['Meals', 'Plan mild dishes for elders and children alongside Goan favourites. See our catering ideas.'],
+        ['Arrivals', 'For a Goa destination wedding near Dabolim Airport, group pickups by flight time.'],
+        ['Family asks', 'What is the Royal Orchid Goa wedding cost?'],
+        ['It depends on dates, rooms, plates, decor and music. Ask for an itemised quote with taxes and cancellation terms.', 'What is the Royal Orchid Goa wedding capacity?'],
+        ['Listings suggest several hundred guests on the main lawn, though figures vary widely. Confirm it with the resort.', 'Is it a family friendly wedding resort in South Goa?'],
+        ['The resort lists a pool, spa and play area, which helps keep guests busy between functions.', 'How close is the beach for a garden beach wedding in Utorda?'],
+        ['Utorda beach is only a few minutes\' walk from the property.', 'Is it a Goa destination wedding near Dabolim Airport?'],
+        ['Yes, the airport is about 18 km away by road.', 'What else can we compare?'],
+        ['See Kenilworth Resort, La Calypso and more Goa wedding venues.', 'Enquiry form'],
+        ['Who is on your guest list?', 'Send your dates and headcount. We will check the Royal Orchid Goa wedding cost and call you.'],
+      ],
+      faqTitle: '',
+      faqs: [
 
-  //     ],
-  //     ctaTitle: '',
-  //     ctaText: '',
-  //   },
-  // },
+      ],
+      ctaTitle: '',
+      ctaText: '',
+    },
+  },
 
-  // {
-  //   slug: 'itc-grand-goa',
-  //   citySlug: 'goa',
-  //   name: 'ITC Grand Goa, a Luxury Collection Resort & Spa',
-  //   location: 'Arossim Beach Road, South Goa',
-  //   capacity: '120 - 500 guests',
-  //   startingPrice: 10,
-  //   startingPriceGuests: 300,
-  //   priceIncludes: [
-  //     'Venue rental for one day',
-  //     'Lawn and banquet hall access',
-  //     'Guest rooms on site (100 to 246)',
-  //   ],
-  //   spaces: [
-  //     'Banquet Hall (up to 300 seated)',
-  //     'Lawn (up to 120 seated)',
-  //   ],
-  //   images: [
-  //     '/images/ITC%20Grand%20Goa%2C%20a%20Luxury%20Collection%20Resort%20%26%20Spa%2C%20Goa/0e6b16b2-d627-4048-a8df-57d1351ef8a5.webp',
-  //     '/images/ITC%20Grand%20Goa%2C%20a%20Luxury%20Collection%20Resort%20%26%20Spa%2C%20Goa/0e8138b8-2cd2-4ced-980d-37fecb0fe1a1.webp',
-  //     '/images/ITC%20Grand%20Goa%2C%20a%20Luxury%20Collection%20Resort%20%26%20Spa%2C%20Goa/250bc5f2-f90f-4b10-af11-ce119ed5657f.webp',
-  //     '/images/ITC%20Grand%20Goa%2C%20a%20Luxury%20Collection%20Resort%20%26%20Spa%2C%20Goa/2cec0e6a-7bbd-493e-a645-30c651481791.jpg',
-  //     '/images/ITC%20Grand%20Goa%2C%20a%20Luxury%20Collection%20Resort%20%26%20Spa%2C%20Goa/ce31db7e-a555-45e3-9ffb-04d2921b4855.webp',
-  //     '/images/ITC%20Grand%20Goa%2C%20a%20Luxury%20Collection%20Resort%20%26%20Spa%2C%20Goa/eebd4bf5-29c0-4c59-aedb-b5480c10b1de.png',
-  //   ],
-  //   meta: {
-  //     title: 'ITC Grand Goa Wedding | Weddings Vibe',
-  //     description: 'Plan an ITC Grand Goa wedding at Arossim with gardens, lagoons, beach access and rooms. Check your date with Weddings Vibe.',
-  //   },
-  //   story: {
-  //     title: 'ITC Grand Goa Wedding Venue',
-  //     intro: 'Your guests may get lost between the palms, and honestly, they will enjoy it. An ITC Grand Goa wedding unfolds across 45 acres at a South Goa wedding resort with lagoons and a path to Arossim Beach.',
-  //     facts: '246 rooms and suites · Indoor and beachside spaces · From Rs 10 Lakh',
-  //     heroAlt: '',
-  //     functionsTitle: 'A large estate needs a good map',
-  //     functionsIntro: 'The beauty of space is that functions never feel stacked on top of each other. The catch is walking time. Here is how Weddings Vibe would plan an ITC Grand Goa wedding so nobody is late or lost. Move the pieces around your muhurat.',
-  //     functions: [
-  //       {
-  //         title: 'The garden hello',
-  //         meta: 'Lawn near the rooms',
-  //         text: 'Welcome guests close to where they sleep. Hand out a small map with function names, walking times and one contact for buggy requests. A local band or soft flute sets the mood without blocking conversation.',
-  //         image: '',
-  //         label: 'The garden hello',
-  //         alt: 'The garden hello at ITC Grand Goa, a Luxury Collection Resort & Spa',
-  //       },
-  //       {
-  //         title: 'The indoor encore',
-  //         meta: 'Ballroom',
-  //         text: 'Move the sangeet inside for reliable lights and cool air. A beachside lawn and ballroom wedding lets you switch mood without changing address. Your DJ and music team can build the set, while mehendi artists take the quieter afternoon.',
-  //         image: '',
-  //         label: 'The indoor encore',
-  //         alt: 'The indoor encore at ITC Grand Goa, a Luxury Collection Resort & Spa',
-  //       },
-  //       {
-  //         title: 'The sea-facing vows',
-  //         meta: 'Beachside lawn',
-  //         text: 'For a luxury beach wedding in Arossim, time the pheras so the light is gentle on faces. Keep decor low where the view is best, and ask your photographer to plan one quiet walk with the couple.',
-  //         image: '',
-  //         label: 'The sea-facing vows',
-  //         alt: 'The sea-facing vows at ITC Grand Goa, a Luxury Collection Resort & Spa',
-  //       },
-  //       {
-  //         title: 'Worth settling early',
-  //         meta: 'Space',
-  //         text: 'The ITC Grand Goa wedding capacity changes from lawn to hall, so take a floor plan for each function.',
-  //         image: '',
-  //         label: 'Worth settling early',
-  //         alt: 'Worth settling early at ITC Grand Goa, a Luxury Collection Resort & Spa',
-  //       },
-  //     ],
-  //     knowTitle: 'Rooms',
-  //     know: [
-  //       ['Place elders near the venues and share a room chart before arrivals.', 'Dining'],
-  //       ['Listings mention in-house catering. Plan a tasting and read our catering ideas.', 'Season'],
-  //       ['November to February is popular, so enquire early and keep a wet weather option.', 'Before you book'],
-  //       ['What is the ITC Grand Goa wedding cost?', 'It is a premium budget shaped by rooms, nights, plates, spaces and styling. Ask for an itemised proposal with taxes.'],
-  //       ['What is the ITC Grand Goa wedding capacity?', 'Published figures range from about 500 to 750 for the larger spaces. The resort can confirm what fits your seating.'],
-  //       ['Is it right for a luxury beach wedding in Arossim?', 'Yes, if you want gardens, service and direct beach access in one place.'],
-  //       ['What is special about a South Goa wedding resort with lagoons?', 'Water and greenery give quiet corners for portraits and slow family breakfasts.'],
-  //       ['Can we do a beachside lawn and ballroom wedding here?', 'The resort has both indoor and outdoor venues. Reserve the indoor backup in writing.'],
-  //       ['What else can we compare?', 'See Royal Orchid Beach Resort, Caravela Beach Resort and more Goa wedding venues.'],
-  //       ['Enquiry form', 'Shall we draw your map?'],
-  //     ],
-  //     faqTitle: 'Send your dates and guest count. We will find out the ITC Grand Goa wedding cost for your plan and call you.',
-  //     faqs: [
+  {
+    slug: 'itc-grand-goa',
+    citySlug: 'goa',
+    name: 'ITC Grand Goa, a Luxury Collection Resort & Spa',
+    location: 'Arossim Beach Road, South Goa',
+    capacity: '120 - 500 guests',
+    startingPrice: 10,
+    startingPriceGuests: 300,
+    priceIncludes: [
+      'Venue rental for one day',
+      'Lawn and banquet hall access',
+      'Guest rooms on site (100 to 246)',
+    ],
+    spaces: [
+      'Banquet Hall (up to 300 seated)',
+      'Lawn (up to 120 seated)',
+    ],
+    images: [
+      '/images/ITC%20Grand%20Goa%2C%20a%20Luxury%20Collection%20Resort%20%26%20Spa%2C%20Goa/0e6b16b2-d627-4048-a8df-57d1351ef8a5.webp',
+      '/images/ITC%20Grand%20Goa%2C%20a%20Luxury%20Collection%20Resort%20%26%20Spa%2C%20Goa/0e8138b8-2cd2-4ced-980d-37fecb0fe1a1.webp',
+      '/images/ITC%20Grand%20Goa%2C%20a%20Luxury%20Collection%20Resort%20%26%20Spa%2C%20Goa/250bc5f2-f90f-4b10-af11-ce119ed5657f.webp',
+      '/images/ITC%20Grand%20Goa%2C%20a%20Luxury%20Collection%20Resort%20%26%20Spa%2C%20Goa/2cec0e6a-7bbd-493e-a645-30c651481791.jpg',
+      '/images/ITC%20Grand%20Goa%2C%20a%20Luxury%20Collection%20Resort%20%26%20Spa%2C%20Goa/ce31db7e-a555-45e3-9ffb-04d2921b4855.webp',
+      '/images/ITC%20Grand%20Goa%2C%20a%20Luxury%20Collection%20Resort%20%26%20Spa%2C%20Goa/eebd4bf5-29c0-4c59-aedb-b5480c10b1de.png',
+    ],
+    meta: {
+      title: 'ITC Grand Goa Wedding | Weddings Vibe',
+      description: 'Plan an ITC Grand Goa wedding at Arossim with gardens, lagoons, beach access and rooms. Check your date with Weddings Vibe.',
+    },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/itc-grand-goa#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/goa/itc-grand-goa',
+      name: 'ITC Grand Goa Wedding | Weddings Vibe',
+      description: 'Plan an ITC Grand Goa wedding at Arossim with gardens, lagoons, beach access and rooms. Check your date with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/itc-grand-goa#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/itc-grand-goa#venue',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/itc-grand-goa#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Goa',
+          item: 'https://weddingsvibe.com/wedding-venues/goa',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'ITC Grand Goa',
+          item: 'https://weddingsvibe.com/wedding-venues/goa/itc-grand-goa',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/itc-grand-goa#venue',
+      name: 'ITC Grand Goa',
+      description: 'ITC Grand Goa is a luxury wedding resort in Arossim, South Goa, spread across approximately 45 acres with gardens, lagoons, indoor event spaces, beachside areas and access to Arossim Beach.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Arossim',
+        addressRegion: 'Goa',
+        addressCountry: 'IN',
+      },
+      numberOfRooms: 246,
+      priceRange: 'Starting from INR 10,00,000',
+      currenciesAccepted: 'INR',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Gardens and Lawns',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Beachside Event Space',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Ballroom',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Lagoons',
+          value: true,
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Guest Accommodation',
+          value: '246 rooms and suites',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Beach Access',
+          value: 'Access to Arossim Beach',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding Capacity',
+          value: 'Published capacity figures range from approximately 500 to 750 guests for larger event spaces. Confirm the capacity for each function and seating arrangement.',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Property Area',
+          value: 'Approximately 45 acres',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/itc-grand-goa#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the ITC Grand Goa wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The cost depends on rooms, number of nights, food plates, event spaces and styling. Ask for an itemised proposal that includes applicable taxes.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is the ITC Grand Goa wedding capacity?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Published figures range from approximately 500 to 750 guests for the larger spaces. The resort can confirm the capacity for your preferred seating arrangement and event space.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it right for a luxury beach wedding in Arossim?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. ITC Grand Goa offers gardens, hospitality services and beach access in one location, making it an option for couples planning a luxury wedding in Arossim.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What is special about a South Goa wedding resort with lagoons?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The lagoons and greenery provide scenic spaces for photographs, quiet moments and relaxed family gatherings during the wedding stay.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we do a beachside lawn and ballroom wedding here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort has both indoor and outdoor event spaces. Couples can plan different functions across these spaces and should reserve the indoor backup in writing.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What else can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare ITC Grand Goa with Royal Orchid Beach Resort, Caravela Beach Resort and other Goa wedding venues.',
+          },
+        },
+      ],
+    },
+  ],
+},
+    story: {
+      title: 'ITC Grand Goa Wedding Venue',
+      intro: 'Your guests may get lost between the palms, and honestly, they will enjoy it. An ITC Grand Goa wedding unfolds across 45 acres at a South Goa wedding resort with lagoons and a path to Arossim Beach.',
+      facts: '246 rooms and suites · Indoor and beachside spaces · From Rs 10 Lakh',
+      heroAlt: '',
+      functionsTitle: 'A large estate needs a good map',
+      functionsIntro: 'The beauty of space is that functions never feel stacked on top of each other. The catch is walking time. Here is how Weddings Vibe would plan an ITC Grand Goa wedding so nobody is late or lost. Move the pieces around your muhurat.',
+      functions: [
+        {
+          title: 'The garden hello',
+          meta: 'Lawn near the rooms',
+          text: 'Welcome guests close to where they sleep. Hand out a small map with function names, walking times and one contact for buggy requests. A local band or soft flute sets the mood without blocking conversation.',
+          image: '',
+          label: 'The garden hello',
+          alt: 'The garden hello at ITC Grand Goa, a Luxury Collection Resort & Spa',
+        },
+        {
+          title: 'The indoor encore',
+          meta: 'Ballroom',
+          text: 'Move the sangeet inside for reliable lights and cool air. A beachside lawn and ballroom wedding lets you switch mood without changing address. Your DJ and music team can build the set, while mehendi artists take the quieter afternoon.',
+          image: '',
+          label: 'The indoor encore',
+          alt: 'The indoor encore at ITC Grand Goa, a Luxury Collection Resort & Spa',
+        },
+        {
+          title: 'The sea-facing vows',
+          meta: 'Beachside lawn',
+          text: 'For a luxury beach wedding in Arossim, time the pheras so the light is gentle on faces. Keep decor low where the view is best, and ask your photographer to plan one quiet walk with the couple.',
+          image: '',
+          label: 'The sea-facing vows',
+          alt: 'The sea-facing vows at ITC Grand Goa, a Luxury Collection Resort & Spa',
+        },
+        {
+          title: 'Worth settling early',
+          meta: 'Space',
+          text: 'The ITC Grand Goa wedding capacity changes from lawn to hall, so take a floor plan for each function.',
+          image: '',
+          label: 'Worth settling early',
+          alt: 'Worth settling early at ITC Grand Goa, a Luxury Collection Resort & Spa',
+        },
+      ],
+      knowTitle: 'Rooms',
+      know: [
+        ['Place elders near the venues and share a room chart before arrivals.', 'Dining'],
+        ['Listings mention in-house catering. Plan a tasting and read our catering ideas.', 'Season'],
+        ['November to February is popular, so enquire early and keep a wet weather option.', 'Before you book'],
+        ['What is the ITC Grand Goa wedding cost?', 'It is a premium budget shaped by rooms, nights, plates, spaces and styling. Ask for an itemised proposal with taxes.'],
+        ['What is the ITC Grand Goa wedding capacity?', 'Published figures range from about 500 to 750 for the larger spaces. The resort can confirm what fits your seating.'],
+        ['Is it right for a luxury beach wedding in Arossim?', 'Yes, if you want gardens, service and direct beach access in one place.'],
+        ['What is special about a South Goa wedding resort with lagoons?', 'Water and greenery give quiet corners for portraits and slow family breakfasts.'],
+        ['Can we do a beachside lawn and ballroom wedding here?', 'The resort has both indoor and outdoor venues. Reserve the indoor backup in writing.'],
+        ['What else can we compare?', 'See Royal Orchid Beach Resort, Caravela Beach Resort and more Goa wedding venues.'],
+        ['Enquiry form', 'Shall we draw your map?'],
+      ],
+      faqTitle: 'Send your dates and guest count. We will find out the ITC Grand Goa wedding cost for your plan and call you.',
+      faqs: [
 
-  //     ],
-  //     ctaTitle: '',
-  //     ctaText: '',
-  //   },
-  // },
+      ],
+      ctaTitle: '',
+      ctaText: '',
+    },
+  },
 
-  // {
-  //   slug: 'taj-exotica-resort-and-spa',
-  //   citySlug: 'goa',
-  //   name: 'Taj Exotica Resort & Spa',
-  //   location: 'Calwaddo, Benaulim, South Goa',
-  //   capacity: '180 - 600 guests',
-  //   startingPrice: 10,
-  //   startingPriceGuests: 240,
-  //   priceIncludes: [
-  //     'Venue rental for one day',
-  //     'Lawn and indoor hall access',
-  //     'Guest rooms on site (70 to 140)',
-  //   ],
-  //   spaces: [
-  //     'Lawn (up to 240 seated)',
-  //     'Indoor hall (up to 180 seated)',
-  //   ],
-  //   images: [
-  //     '/images/Taj%20Exotica%20Resort%20%26%20Spa/05d114a3-25c5-4872-99eb-6fbb2a8ff914.webp',
-  //     '/images/Taj%20Exotica%20Resort%20%26%20Spa/098fb3b9-d100-4662-91d6-d12188eac197.webp',
-  //     '/images/Taj%20Exotica%20Resort%20%26%20Spa/1947124e-1735-473f-a7b5-f799bb31a8cf_compressed.webp',
-  //     '/images/Taj%20Exotica%20Resort%20%26%20Spa/37a6ccf1-ff12-4919-99cd-cffe0c3572a9.webp',
-  //     '/images/Taj%20Exotica%20Resort%20%26%20Spa/6b9fdbd4-72cc-4103-b756-5db570d1d397_compressed.webp',
-  //   ],
-  //   meta: {
-  //     title: 'Taj Exotica Goa Wedding Venue, Benaulim | Weddings Vibe',
-  //     description: 'Sea breeze, green lawns and a ballroom for the big night. See how your functions could run at Taj Exotica in Benaulim with help from Weddings Vibe.',
-  //   },
-  //   story: {
-  //     title: 'Taj Exotica Goa Wedding Venue in Benaulim',
-  //     intro: 'Someone will turn up to the haldi in flip-flops, and that is fine. A Taj Exotica Goa wedding has that unhurried South Goa mood, with palms overhead and the sea not far from your mandap. If you have been dreaming of a beach wedding in South Goa, this is one address to see in person.',
-  //     facts: '180 to 600 guests · Benaulim · From Rs 10 Lakh',
-  //     heroAlt: 'Wedding lawn near the beach at Taj Exotica Resort and Spa, Benaulim, Goa',
-  //     functionsTitle: 'Sand, grass and one big ballroom',
-  //     functionsIntro: 'Goa weather likes to make its own plans, so it helps to have both open lawns and a closed room. Here is how Weddings Vibe would arrange your Taj Exotica Goa wedding.',
-  //     functions: [
-  //       {
-  //         title: 'Welcome by the sea',
-  //         meta: 'Beach Lawns',
-  //         text: 'Greet guests with coconut water and shell garlands while the sky turns pink. Keep speeches short, because everyone will be looking at the sunset anyway.',
-  //         image: '',
-  //         label: 'Welcome by the sea',
-  //         alt: 'Welcome by the sea at Taj Exotica Resort & Spa',
-  //       },
-  //       {
-  //         title: 'Haldi and mehendi on the grass',
-  //         meta: 'Rain Forest Lawn',
-  //         text: 'A lawn wedding in Benaulim starts well with shade and floor cushions. Our mehendi artists can set up under the trees while the turmeric bowls do the rounds.',
-  //         image: '',
-  //         label: 'Haldi and mehendi on the grass',
-  //         alt: 'Haldi and mehendi on the grass at Taj Exotica Resort & Spa',
-  //       },
-  //       {
-  //         title: 'Sangeet under chandeliers',
-  //         meta: 'Sala Grande ballroom',
-  //         text: 'For a ballroom wedding in Goa, a pillarless room is a treat. Nobody has to peep around a column during your cousin’s solo. Give the DJ and music team a running order and a hard stop time.',
-  //         image: '',
-  //         label: 'Sangeet under chandeliers',
-  //         alt: 'Sangeet under chandeliers at Taj Exotica Resort & Spa',
-  //       },
-  //       {
-  //         title: 'Pheras near the waves',
-  //         meta: 'Lobster Village Lawns',
-  //         text: 'Choose a muhurat with some daylight if you can. Ask your decor team for a low mandap with white flowers, so the view does half the work.',
-  //         image: '',
-  //         label: 'Pheras near the waves',
-  //         alt: 'Pheras near the waves at Taj Exotica Resort & Spa',
-  //       },
-  //     ],
-  //     knowTitle: 'Sort these early',
-  //     know: [
-  //       ['Dates', 'Goa fills up fast in the cooler months. Keep two or three dates ready before you call.'],
-  //       ['Stay', 'A destination wedding in South Goa runs smoothly when close family stays on site. Ask how many rooms can be blocked and what the minimum is.'],
-  //       ['Food', 'Taste the menu, including a Goan counter for the adventurous uncles. Check the hotel’s catering rules before comparing catering options.'],
-  //       ['Pictures', 'Tell your photographer about the sunset slot early. It does not wait for late baraatis.'],
-  //     ],
-  //     faqTitle: 'Your questions, answered',
-  //     faqs: [
-  //       ['What is the Taj Exotica wedding cost?', 'Our listing starts from Rs 10 Lakh. Rooms, meals, dates and decor can change the total a great deal, so ask for a written, itemised quote.'],
-  //       ['Where is the resort?', 'It is at Calwaddo in Benaulim, South Goa. Share the pin and plan airport pick-ups well before guests fly in.'],
-  //       ['Is a beach wedding in South Goa possible here?', 'The resort lists lawns with direct beach access. Ask which areas are open for pheras, and what the rules are for sound and fireworks.'],
-  //       ['What if it rains or gets too windy?', 'Move indoors. A ballroom wedding in Goa is a sensible backup, so hold the space when you book the lawn.'],
-  //       ['Which months suit a lawn wedding in Benaulim?', 'November to February is usually the pleasant stretch. Monsoon months need an indoor plan.'],
-  //       ['How do we plan a destination wedding in South Goa for older guests?', 'Keep functions close together, arrange buggies if the resort offers them, and leave an afternoon free for rest.'],
-  //       ['Which other venues can we compare?', 'See ITC Grand Goa, Alila Diwa Goa and Caravela Beach Resort before you finalise your Taj Exotica Goa wedding.'],
-  //     ],
-  //     ctaTitle: 'Ready to swap the banquet hall for sea air?',
-  //     ctaText: 'Tell us your month and a rough guest count. We will check the Taj Exotica wedding cost and call you about your Taj Exotica Goa wedding.',
-  //   },
-  // },
+  {
+    slug: 'taj-exotica-resort-and-spa',
+    citySlug: 'goa',
+    name: 'Taj Exotica Resort & Spa',
+    location: 'Calwaddo, Benaulim, South Goa',
+    capacity: '180 - 600 guests',
+    startingPrice: 10,
+    startingPriceGuests: 240,
+    priceIncludes: [
+      'Venue rental for one day',
+      'Lawn and indoor hall access',
+      'Guest rooms on site (70 to 140)',
+    ],
+    spaces: [
+      'Lawn (up to 240 seated)',
+      'Indoor hall (up to 180 seated)',
+    ],
+    images: [
+      '/images/Taj%20Exotica%20Resort%20%26%20Spa/05d114a3-25c5-4872-99eb-6fbb2a8ff914.webp',
+      '/images/Taj%20Exotica%20Resort%20%26%20Spa/098fb3b9-d100-4662-91d6-d12188eac197.webp',
+      '/images/Taj%20Exotica%20Resort%20%26%20Spa/1947124e-1735-473f-a7b5-f799bb31a8cf_compressed.webp',
+      '/images/Taj%20Exotica%20Resort%20%26%20Spa/37a6ccf1-ff12-4919-99cd-cffe0c3572a9.webp',
+      '/images/Taj%20Exotica%20Resort%20%26%20Spa/6b9fdbd4-72cc-4103-b756-5db570d1d397_compressed.webp',
+    ],
+    meta: {
+      title: 'Taj Exotica Goa Wedding Venue, Benaulim | Weddings Vibe',
+      description: 'Sea breeze, green lawns and a ballroom for the big night. See how your functions could run at Taj Exotica in Benaulim with help from Weddings Vibe.',
+    },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/taj-exotica-goa#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/goa/taj-exotica-goa',
+      name: 'Taj Exotica Goa Wedding Venue, Benaulim | Weddings Vibe',
+      description: 'Sea breeze, green lawns and a ballroom for the big night. See how your functions could run at Taj Exotica in Benaulim with help from Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/taj-exotica-goa#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/taj-exotica-goa#venue',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/taj-exotica-goa#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Goa',
+          item: 'https://weddingsvibe.com/wedding-venues/goa',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Taj Exotica Goa',
+          item: 'https://weddingsvibe.com/wedding-venues/goa/taj-exotica-goa',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/taj-exotica-goa#venue',
+      name: 'Taj Exotica Resort & Spa, Goa',
+      description: 'Taj Exotica Resort & Spa, Goa is a luxury wedding resort in Calwaddo, Benaulim, South Goa, offering beachside lawns, Rain Forest Lawn, Sala Grande ballroom and Lobster Village Lawns for wedding celebrations.',
+      address: {
+        '@type': 'PostalAddress',
+        streetAddress: 'Calwaddo',
+        addressLocality: 'Benaulim',
+        addressRegion: 'Goa',
+        addressCountry: 'IN',
+      },
+      maximumAttendeeCapacity: 600,
+      priceRange: 'Starting from INR 10,00,000',
+      currenciesAccepted: 'INR',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Beach Lawns',
+          value: 'Beachside wedding event space with direct beach access',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Rain Forest Lawn',
+          value: 'Outdoor lawn for wedding functions',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Sala Grande Ballroom',
+          value: 'Pillarless indoor ballroom for wedding celebrations',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Lobster Village Lawns',
+          value: 'Outdoor lawn space for wedding ceremonies',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Beach Access',
+          value: 'Direct beach access',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding Guest Capacity',
+          value: 'Listed guest range of approximately 180 to 600 guests. Confirm the capacity of each event space and seating arrangement with the resort.',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/taj-exotica-goa#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Taj Exotica wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listing starts from Rs 10 lakh. Rooms, meals, dates and decor can change the total, so ask for a written, itemised quote.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is the resort?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Taj Exotica Resort & Spa, Goa is located at Calwaddo in Benaulim, South Goa. Share the location pin with guests and plan airport pick-ups in advance.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is a beach wedding in South Goa possible here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The resort lists lawns with direct beach access. Ask the venue which areas are available for wedding pheras and confirm its rules for sound and fireworks.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What if it rains or gets too windy?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The indoor ballroom can serve as a weather backup. Confirm and reserve the indoor space when booking the outdoor lawn.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which months suit a lawn wedding in Benaulim?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'November to February is usually a pleasant period for outdoor wedding functions in Goa. Monsoon months require an indoor backup plan.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'How do we plan a destination wedding in South Goa for older guests?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Keep functions close together, arrange buggies if the resort offers them and leave an afternoon free for rest.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Taj Exotica Goa with ITC Grand Goa, Alila Diwa Goa and Caravela Beach Resort before finalising your wedding venue.',
+          },
+        },
+      ],
+    },
+  ],
+},
+    story: {
+      title: 'Taj Exotica Goa Wedding Venue in Benaulim',
+      intro: 'Someone will turn up to the haldi in flip-flops, and that is fine. A Taj Exotica Goa wedding has that unhurried South Goa mood, with palms overhead and the sea not far from your mandap. If you have been dreaming of a beach wedding in South Goa, this is one address to see in person.',
+      facts: '180 to 600 guests · Benaulim · From Rs 10 Lakh',
+      heroAlt: 'Wedding lawn near the beach at Taj Exotica Resort and Spa, Benaulim, Goa',
+      functionsTitle: 'Sand, grass and one big ballroom',
+      functionsIntro: 'Goa weather likes to make its own plans, so it helps to have both open lawns and a closed room. Here is how Weddings Vibe would arrange your Taj Exotica Goa wedding.',
+      functions: [
+        {
+          title: 'Welcome by the sea',
+          meta: 'Beach Lawns',
+          text: 'Greet guests with coconut water and shell garlands while the sky turns pink. Keep speeches short, because everyone will be looking at the sunset anyway.',
+          image: '',
+          label: 'Welcome by the sea',
+          alt: 'Welcome by the sea at Taj Exotica Resort & Spa',
+        },
+        {
+          title: 'Haldi and mehendi on the grass',
+          meta: 'Rain Forest Lawn',
+          text: 'A lawn wedding in Benaulim starts well with shade and floor cushions. Our mehendi artists can set up under the trees while the turmeric bowls do the rounds.',
+          image: '',
+          label: 'Haldi and mehendi on the grass',
+          alt: 'Haldi and mehendi on the grass at Taj Exotica Resort & Spa',
+        },
+        {
+          title: 'Sangeet under chandeliers',
+          meta: 'Sala Grande ballroom',
+          text: 'For a ballroom wedding in Goa, a pillarless room is a treat. Nobody has to peep around a column during your cousin’s solo. Give the DJ and music team a running order and a hard stop time.',
+          image: '',
+          label: 'Sangeet under chandeliers',
+          alt: 'Sangeet under chandeliers at Taj Exotica Resort & Spa',
+        },
+        {
+          title: 'Pheras near the waves',
+          meta: 'Lobster Village Lawns',
+          text: 'Choose a muhurat with some daylight if you can. Ask your decor team for a low mandap with white flowers, so the view does half the work.',
+          image: '',
+          label: 'Pheras near the waves',
+          alt: 'Pheras near the waves at Taj Exotica Resort & Spa',
+        },
+      ],
+      knowTitle: 'Sort these early',
+      know: [
+        ['Dates', 'Goa fills up fast in the cooler months. Keep two or three dates ready before you call.'],
+        ['Stay', 'A destination wedding in South Goa runs smoothly when close family stays on site. Ask how many rooms can be blocked and what the minimum is.'],
+        ['Food', 'Taste the menu, including a Goan counter for the adventurous uncles. Check the hotel’s catering rules before comparing catering options.'],
+        ['Pictures', 'Tell your photographer about the sunset slot early. It does not wait for late baraatis.'],
+      ],
+      faqTitle: 'Your questions, answered',
+      faqs: [
+        ['What is the Taj Exotica wedding cost?', 'Our listing starts from Rs 10 Lakh. Rooms, meals, dates and decor can change the total a great deal, so ask for a written, itemised quote.'],
+        ['Where is the resort?', 'It is at Calwaddo in Benaulim, South Goa. Share the pin and plan airport pick-ups well before guests fly in.'],
+        ['Is a beach wedding in South Goa possible here?', 'The resort lists lawns with direct beach access. Ask which areas are open for pheras, and what the rules are for sound and fireworks.'],
+        ['What if it rains or gets too windy?', 'Move indoors. A ballroom wedding in Goa is a sensible backup, so hold the space when you book the lawn.'],
+        ['Which months suit a lawn wedding in Benaulim?', 'November to February is usually the pleasant stretch. Monsoon months need an indoor plan.'],
+        ['How do we plan a destination wedding in South Goa for older guests?', 'Keep functions close together, arrange buggies if the resort offers them, and leave an afternoon free for rest.'],
+        ['Which other venues can we compare?', 'See ITC Grand Goa, Alila Diwa Goa and Caravela Beach Resort before you finalise your Taj Exotica Goa wedding.'],
+      ],
+      ctaTitle: 'Ready to swap the banquet hall for sea air?',
+      ctaText: 'Tell us your month and a rough guest count. We will check the Taj Exotica wedding cost and call you about your Taj Exotica Goa wedding.',
+    },
+  },
 
-  // {
-  //   slug: 'grand-hyatt-goa',
-  //   citySlug: 'goa',
-  //   name: 'Grand Hyatt Goa',
-  //   location: 'Bambolim, near Goa University, North Goa',
-  //   capacity: '30 - 600 guests',
-  //   // FILL THIS: no rental price was available. Ask the client. 0 means "price on request".
-  //   startingPrice: 10,
-  //   startingPriceGuests: 400,
-  //   priceIncludes: [
-  //     'Lawn, terrace and ballroom spaces',
-  //     'Guest rooms on site (30 to 313)',
-  //     'On-site parking (about 100 cars)',
-  //   ],
-  //   spaces: [
-  //     'Lawn (up to 400 seated)',
-  //     'Atrium (up to 400 seated)',
-  //     'Terrace (up to 350 seated)',
-  //     'Grand Ballroom (up to 260 seated)',
-  //     'Salao hall (up to 120 seated)',
-  //     'Boardrooms (up to 30 seated)',
-  //   ],
-  //   images: [
-  //     '/images/Grand%20Hyatt/07ee6065-27f1-41ed-9d8b-cd98f3ca4cb2.jpg',
-  //     '/images/Grand%20Hyatt/10082980-7ffe-4a49-83be-cd03aa8bd9fd_compressed.webp',
-  //     '/images/Grand%20Hyatt/3e6236ba-77d3-43b2-8056-2b2ebf8c1721.webp',
-  //     '/images/Grand%20Hyatt/3ff39f61-fb52-4f2a-827a-18d059775efc.webp',
-  //     '/images/Grand%20Hyatt/40d11df3-134a-4498-b379-b321be4a7235.webp',
-  //     '/images/Grand%20Hyatt/dcc37457-aee0-487d-bab3-7982161d36f7.webp',
-  //   ],
-  //   meta: {
-  //     title: 'Grand Hyatt Goa Wedding Venue, Bambolim | Weddings Vibe',
-  //     description: 'Bay-side lawns, a covered terrace and a grand ballroom in Bambolim. See how your functions could run at Grand Hyatt Goa with Weddings Vibe.',
-  //   },
-  //   story: {
-  //     title: 'Grand Hyatt Goa Wedding Venue in Bambolim',
-  //     intro: 'Some families want Goa without giving up the big, dressed-up evening. A Grand Hyatt Goa wedding lets you have both: breezy hours by the bay and a ballroom night in your heaviest lehenga. For a destination wedding in North Goa with room to grow, put it on your list.',
-  //     facts: '30 to 600 guests · Bambolim · From Rs 10 Lakh',
-  //     heroAlt: 'Bay-side wedding lawn at Grand Hyatt Goa in Bambolim',
-  //     functionsTitle: 'A different room for every mood',
-  //     functionsIntro: 'The nice thing about this wedding venue in Bambolim is that you are not stuck with one backdrop. Move from terrace to lawn to ballroom, and your guests feel something new each time. This is how Weddings Vibe would plan your Grand Hyatt Goa wedding.',
-  //     functions: [
-  //       {
-  //         title: 'A welcome dinner for the inner circle',
-  //         meta: 'Salao 4 and 5',
-  //         text: 'Start quietly with close family. Good food, a few toasts and that one story about the bride’s school days.',
-  //         image: '',
-  //         label: 'A welcome dinner for the inner circle',
-  //         alt: 'A welcome dinner for the inner circle at Grand Hyatt Goa',
-  //       },
-  //       {
-  //         title: 'Mehendi on the terrace',
-  //         meta: 'Jharoka',
-  //         text: 'A covered terrace is kind to fresh henna. Book our mehendi artists for the morning and keep the chai coming.',
-  //         image: '',
-  //         label: 'Mehendi on the terrace',
-  //         alt: 'Mehendi on the terrace at Grand Hyatt Goa',
-  //       },
-  //       {
-  //         title: 'Sangeet in the Grand Ballroom',
-  //         meta: 'Grand Ballroom',
-  //         text: 'Here is your ballroom wedding in North Goa moment: lights down, stage up and no worry about a passing shower. Tell the DJ and music team who is dancing to what, and in which order.',
-  //         image: '',
-  //         label: 'Sangeet in the Grand Ballroom',
-  //         alt: 'Sangeet in the Grand Ballroom at Grand Hyatt Goa',
-  //       },
-  //       {
-  //         title: 'Pheras on the lawns',
-  //         meta: 'Lawns',
-  //         text: 'A lawn wedding by Bambolim Bay deserves an open view. Ask your decor team not to wall it off with heavy panels. Marigold, cane chairs and soft lamps will do.',
-  //         image: '',
-  //         label: 'Pheras on the lawns',
-  //         alt: 'Pheras on the lawns at Grand Hyatt Goa',
-  //       },
-  //     ],
-  //     knowTitle: 'Sort these early',
-  //     know: [
-  //       ['Guest count', 'Each space holds a different number. Match your list to the function before you send invitations.'],
-  //       ['Rooms', 'Ask how many rooms you can block, and whether the rate changes for extra nights. Early arrivals always happen.'],
-  //       ['Food', 'Plan a Goan spread next to your family favourites. Find out the hotel’s rules first, then look at catering ideas.'],
-  //       ['Transport and photos', 'Parking is listed for about 100 cars. Share your function timings with the drivers and your photographer.'],
-  //     ],
-  //     faqTitle: 'Your questions, answered',
-  //     faqs: [
-  //       ['What is the Grand Hyatt wedding cost?', 'Our listing starts from Rs 10 Lakh. Your dates, rooms, plates and decor decide the final bill, so ask for it line by line.'],
-  //       ['Where is it?', 'This wedding venue in Bambolim is near Goa University, in North Goa. Send the map pin to guests with their pick-up details.'],
-  //       ['Can we have a lawn wedding by Bambolim Bay?', 'The hotel has outdoor lawns beside the bay. Check how many can be seated, what time sound must stop and where to move if it rains.'],
-  //       ['Is the ballroom big enough for the reception?', 'Our listing shows up to 260 seated. For a larger sit-down dinner, ask about joining spaces or using the lawn.'],
-  //       ['When should we book a ballroom wedding in North Goa?', 'As early as you can, especially for November to February. Hold a second date in case the first is gone.'],
-  //       ['Is it a good choice for a destination wedding in North Goa?', 'Yes, if your families want hotel comfort with easy outdoor time. Plan airport transfers early, because the drive takes a while.'],
-  //       ['Which other venues can we compare?', 'See Taj Exotica, ITC Grand Goa and Alila Diwa Goa before you confirm your Grand Hyatt Goa wedding.'],
-  //     ],
-  //     ctaTitle: 'Terrace, lawn or ballroom first?',
-  //     ctaText: 'Tell us your month and roughly how many are coming. We will check the Grand Hyatt wedding cost and call you about your Grand Hyatt Goa wedding.',
-  //   },
-  // },
+  {
+    slug: 'grand-hyatt-goa',
+    citySlug: 'goa',
+    name: 'Grand Hyatt Goa',
+    location: 'Bambolim, near Goa University, North Goa',
+    capacity: '30 - 600 guests',
+    // FILL THIS: no rental price was available. Ask the client. 0 means "price on request".
+    startingPrice: 10,
+    startingPriceGuests: 400,
+    priceIncludes: [
+      'Lawn, terrace and ballroom spaces',
+      'Guest rooms on site (30 to 313)',
+      'On-site parking (about 100 cars)',
+    ],
+    spaces: [
+      'Lawn (up to 400 seated)',
+      'Atrium (up to 400 seated)',
+      'Terrace (up to 350 seated)',
+      'Grand Ballroom (up to 260 seated)',
+      'Salao hall (up to 120 seated)',
+      'Boardrooms (up to 30 seated)',
+    ],
+    images: [
+      '/images/Grand%20Hyatt/07ee6065-27f1-41ed-9d8b-cd98f3ca4cb2.jpg',
+      '/images/Grand%20Hyatt/10082980-7ffe-4a49-83be-cd03aa8bd9fd_compressed.webp',
+      '/images/Grand%20Hyatt/3e6236ba-77d3-43b2-8056-2b2ebf8c1721.webp',
+      '/images/Grand%20Hyatt/3ff39f61-fb52-4f2a-827a-18d059775efc.webp',
+      '/images/Grand%20Hyatt/40d11df3-134a-4498-b379-b321be4a7235.webp',
+      '/images/Grand%20Hyatt/dcc37457-aee0-487d-bab3-7982161d36f7.webp',
+    ],
+    meta: {
+      title: 'Grand Hyatt Goa Wedding Venue, Bambolim | Weddings Vibe',
+      description: 'Bay-side lawns, a covered terrace and a grand ballroom in Bambolim. See how your functions could run at Grand Hyatt Goa with Weddings Vibe.',
+    },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/grand-hyatt-goa#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/goa/grand-hyatt-goa',
+      name: 'Grand Hyatt Goa Wedding Venue, Bambolim | Weddings Vibe',
+      description: 'Bay-side lawns, a covered terrace and a grand ballroom in Bambolim. See how your functions could run at Grand Hyatt Goa with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/grand-hyatt-goa#breadcrumb',
+      },
+      mainEntity: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/grand-hyatt-goa#venue',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/grand-hyatt-goa#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Goa',
+          item: 'https://weddingsvibe.com/wedding-venues/goa',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Grand Hyatt Goa',
+          item: 'https://weddingsvibe.com/wedding-venues/goa/grand-hyatt-goa',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/grand-hyatt-goa#venue',
+      name: 'Grand Hyatt Goa',
+      description: 'Grand Hyatt Goa is a luxury wedding venue in Bambolim, Goa, featuring bay-side lawns, a covered terrace, indoor event spaces and a grand ballroom for wedding celebrations.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Bambolim',
+        addressRegion: 'Goa',
+        addressCountry: 'IN',
+      },
+      maximumAttendeeCapacity: 600,
+      priceRange: 'Starting from INR 10,00,000',
+      currenciesAccepted: 'INR',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Grand Ballroom',
+          value: 'Listed for approximately 260 seated guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Jharoka',
+          value: 'Covered terrace event space',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Salao 4 and 5',
+          value: 'Indoor event spaces for wedding functions',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Bay-side Lawns',
+          value: 'Outdoor wedding event spaces beside Bambolim Bay',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Parking',
+          value: 'Listed parking capacity of approximately 100 cars',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding Guest Capacity',
+          value: 'The page lists an overall guest range of approximately 30 to 600. Confirm the capacity of each event space and seating arrangement with the hotel.',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/grand-hyatt-goa#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Grand Hyatt wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The listing starts from Rs 10 lakh. The final cost depends on dates, rooms, food plates and decor. Ask the hotel for an itemised quotation.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is it?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Grand Hyatt Goa is located in Bambolim, near Goa University, Goa. Share the location pin with guests along with their pick-up details.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we have a lawn wedding by Bambolim Bay?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The hotel has outdoor lawns beside Bambolim Bay. Confirm the seated guest capacity, sound restrictions and indoor backup arrangements with the hotel.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is the ballroom big enough for the reception?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Grand Ballroom is listed for up to approximately 260 seated guests. For a larger seated reception, ask about combining spaces or using an outdoor lawn.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'When should we book a ballroom wedding in North Goa?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Book as early as possible, especially for November to February. Keeping a second date available can help if your preferred date is unavailable.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it a good choice for a destination wedding in North Goa?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes, it can suit families looking for hotel comfort along with outdoor event spaces. Plan airport transfers early and share travel details with guests.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Grand Hyatt Goa with Taj Exotica, ITC Grand Goa and Alila Diwa Goa before confirming your wedding venue.',
+          },
+        },
+      ],
+    },
+  ],
+},
+    story: {
+      title: 'Grand Hyatt Goa Wedding Venue in Bambolim',
+      intro: 'Some families want Goa without giving up the big, dressed-up evening. A Grand Hyatt Goa wedding lets you have both: breezy hours by the bay and a ballroom night in your heaviest lehenga. For a destination wedding in North Goa with room to grow, put it on your list.',
+      facts: '30 to 600 guests · Bambolim · From Rs 10 Lakh',
+      heroAlt: 'Bay-side wedding lawn at Grand Hyatt Goa in Bambolim',
+      functionsTitle: 'A different room for every mood',
+      functionsIntro: 'The nice thing about this wedding venue in Bambolim is that you are not stuck with one backdrop. Move from terrace to lawn to ballroom, and your guests feel something new each time. This is how Weddings Vibe would plan your Grand Hyatt Goa wedding.',
+      functions: [
+        {
+          title: 'A welcome dinner for the inner circle',
+          meta: 'Salao 4 and 5',
+          text: 'Start quietly with close family. Good food, a few toasts and that one story about the bride’s school days.',
+          image: '',
+          label: 'A welcome dinner for the inner circle',
+          alt: 'A welcome dinner for the inner circle at Grand Hyatt Goa',
+        },
+        {
+          title: 'Mehendi on the terrace',
+          meta: 'Jharoka',
+          text: 'A covered terrace is kind to fresh henna. Book our mehendi artists for the morning and keep the chai coming.',
+          image: '',
+          label: 'Mehendi on the terrace',
+          alt: 'Mehendi on the terrace at Grand Hyatt Goa',
+        },
+        {
+          title: 'Sangeet in the Grand Ballroom',
+          meta: 'Grand Ballroom',
+          text: 'Here is your ballroom wedding in North Goa moment: lights down, stage up and no worry about a passing shower. Tell the DJ and music team who is dancing to what, and in which order.',
+          image: '',
+          label: 'Sangeet in the Grand Ballroom',
+          alt: 'Sangeet in the Grand Ballroom at Grand Hyatt Goa',
+        },
+        {
+          title: 'Pheras on the lawns',
+          meta: 'Lawns',
+          text: 'A lawn wedding by Bambolim Bay deserves an open view. Ask your decor team not to wall it off with heavy panels. Marigold, cane chairs and soft lamps will do.',
+          image: '',
+          label: 'Pheras on the lawns',
+          alt: 'Pheras on the lawns at Grand Hyatt Goa',
+        },
+      ],
+      knowTitle: 'Sort these early',
+      know: [
+        ['Guest count', 'Each space holds a different number. Match your list to the function before you send invitations.'],
+        ['Rooms', 'Ask how many rooms you can block, and whether the rate changes for extra nights. Early arrivals always happen.'],
+        ['Food', 'Plan a Goan spread next to your family favourites. Find out the hotel’s rules first, then look at catering ideas.'],
+        ['Transport and photos', 'Parking is listed for about 100 cars. Share your function timings with the drivers and your photographer.'],
+      ],
+      faqTitle: 'Your questions, answered',
+      faqs: [
+        ['What is the Grand Hyatt wedding cost?', 'Our listing starts from Rs 10 Lakh. Your dates, rooms, plates and decor decide the final bill, so ask for it line by line.'],
+        ['Where is it?', 'This wedding venue in Bambolim is near Goa University, in North Goa. Send the map pin to guests with their pick-up details.'],
+        ['Can we have a lawn wedding by Bambolim Bay?', 'The hotel has outdoor lawns beside the bay. Check how many can be seated, what time sound must stop and where to move if it rains.'],
+        ['Is the ballroom big enough for the reception?', 'Our listing shows up to 260 seated. For a larger sit-down dinner, ask about joining spaces or using the lawn.'],
+        ['When should we book a ballroom wedding in North Goa?', 'As early as you can, especially for November to February. Hold a second date in case the first is gone.'],
+        ['Is it a good choice for a destination wedding in North Goa?', 'Yes, if your families want hotel comfort with easy outdoor time. Plan airport transfers early, because the drive takes a while.'],
+        ['Which other venues can we compare?', 'See Taj Exotica, ITC Grand Goa and Alila Diwa Goa before you confirm your Grand Hyatt Goa wedding.'],
+      ],
+      ctaTitle: 'Terrace, lawn or ballroom first?',
+      ctaText: 'Tell us your month and roughly how many are coming. We will check the Grand Hyatt wedding cost and call you about your Grand Hyatt Goa wedding.',
+    },
+  },
 
-  // {
-  //   slug: 'alila-diwa-goa',
-  //   citySlug: 'goa',
-  //   name: 'Alila Diwa Goa - A Hyatt Brand',
-  //   location: 'Majorda, South Goa',
-  //   capacity: '14 - 450 guests',
-  //   startingPrice: 10,
-  //   startingPriceGuests: 275,
-  //   priceIncludes: [
-  //     'Venue rental for one day',
-  //     'Ballroom, lawn and poolside spaces',
-  //     'Guest rooms on site (70 to 153)',
-  //     'On-site parking (about 30 cars)',
-  //   ],
-  //   spaces: [
-  //     'Ballroom (up to 275 seated)',
-  //     'Ballroom Lawn (up to 80 seated)',
-  //     'Poolside Lawn (up to 50 seated)',
-  //     'Small ballroom (up to 14 seated)',
-  //   ],
-  //   images: [
-  //     '/images/Alila%20Diwa%20Goa%20-%20A%20Hyatt%20Brand/1455a250-e5b4-4b1a-aa6e-150befb0edfe.jpg',
-  //     '/images/Alila%20Diwa%20Goa%20-%20A%20Hyatt%20Brand/3b433da4-5fb0-4194-803c-8dd53f158c97.jpg',
-  //     '/images/Alila%20Diwa%20Goa%20-%20A%20Hyatt%20Brand/4f5cb036-852f-48c1-ba92-324755ad5c2d.jpg',
-  //     '/images/Alila%20Diwa%20Goa%20-%20A%20Hyatt%20Brand/59ddf25a-f034-42b9-a3df-838002a09118.jpg',
-  //     '/images/Alila%20Diwa%20Goa%20-%20A%20Hyatt%20Brand/f34b0bce-35b4-4d4b-a87e-2bcfc3d462ff.jpg',
-  //     '/images/Alila%20Diwa%20Goa%20-%20A%20Hyatt%20Brand/f835124d-5cde-4309-92dc-46a3ac1d191c.jpg',
-  //   ],
-  //   meta: {
-  //     title: 'Alila Diwa Goa Wedding Venue, Majorda | Weddings Vibe',
-  //     description: 'Paddy fields, palms and a ballroom for the big evening. See how your functions could run at Alila Diwa Goa in Majorda with Weddings Vibe.',
-  //   },
-  //   story: {
-  //     title: 'Alila Diwa Goa Wedding Venue in Majorda',
-  //     intro: 'Wake up to green fields, have a long breakfast, then remember there is a haldi at eleven. An Alila Diwa Goa wedding moves at that easy pace. It works nicely for an intimate wedding in South Goa, and it still has a ballroom for the evening you want to dress up.',
-  //     facts: '14 to 450 guests · Majorda · From Rs 10 Lakh',
-  //     heroAlt: 'Lawn and palm trees set for a wedding at Alila Diwa Goa in Majorda',
-  //     functionsTitle: 'Slow mornings, dressed-up nights',
-  //     functionsIntro: 'At a wedding resort in Majorda, guests can wander back to their rooms between functions and come down looking fresh. Plan with that in mind. Here is how Weddings Vibe would shape your Alila Diwa Goa wedding.',
-  //     functions: [
-  //       {
-  //         title: 'Haldi by the pool',
-  //         meta: 'Poolside Lawn · up to 50 seated',
-  //         text: 'A poolside wedding in South Goa begins best with a small, messy haldi. Wear something you will not miss, and keep phones away from the splashes.',
-  //         image: '',
-  //         label: 'Haldi by the pool',
-  //         alt: 'Haldi by the pool at Alila Diwa Goa - A Hyatt Brand',
-  //       },
-  //       {
-  //         title: 'Mehendi on the lawn',
-  //         meta: 'Ballroom Lawn · up to 80 seated',
-  //         text: 'Low chairs, cold drinks and a sea breeze if you are lucky. Our mehendi artists can work through the family while the gossip flows.',
-  //         image: '',
-  //         label: 'Mehendi on the lawn',
-  //         alt: 'Mehendi on the lawn at Alila Diwa Goa - A Hyatt Brand',
-  //       },
-  //       {
-  //         title: 'Sangeet in the ballroom',
-  //         meta: 'Ballroom · up to 275 seated',
-  //         text: 'A ballroom wedding in Majorda keeps your stage, lights and lehengas safe from the evening damp. Send the DJ and music team your list, and mark the songs nobody is allowed to skip.',
-  //         image: '',
-  //         label: 'Sangeet in the ballroom',
-  //         alt: 'Sangeet in the ballroom at Alila Diwa Goa - A Hyatt Brand',
-  //       },
-  //       {
-  //         title: 'Pheras for the close circle',
-  //         meta: 'Ballroom Lawn',
-  //         text: 'Keep the chairs near the mandap and let the elders sit first. Your decor team can use white blooms and banana leaves for a local touch.',
-  //         image: '',
-  //         label: 'Pheras for the close circle',
-  //         alt: 'Pheras for the close circle at Alila Diwa Goa - A Hyatt Brand',
-  //       },
-  //     ],
-  //     knowTitle: 'Sort these early',
-  //     know: [
-  //       ['Guest list', 'The lawns are for smaller groups. If everyone must attend the pheras, ask about a bigger space.'],
-  //       ['Rooms', 'Block rooms early for the winter months, and decide who gets the ones closest to the functions.'],
-  //       ['Food', 'Ask for a tasting with a couple of Goan dishes. Check the resort’s rules before you explore outside catering.'],
-  //       ['Cars and photos', 'Parking is listed for about 30 cars, so plan shuttles. Give your photographer time for a walk near the fields.'],
-  //     ],
-  //     faqTitle: 'Your questions, answered',
-  //     faqs: [
-  //       ['What is the Alila Diwa wedding cost?', 'Our listing starts from Rs 10 Lakh. Rooms, meals, dates and decor shift the total, so get a written breakup.'],
-  //       ['Where is the resort?', 'It is a wedding resort in Majorda, South Goa. Share the map pin and arrange airport pick-ups in one go.'],
-  //       ['Is it good for an intimate wedding in South Goa?', 'Yes. The smaller lawns suit close family and friends, and nobody feels lost in a huge ground.'],
-  //       ['Can we plan a poolside wedding in South Goa here?', 'The poolside lawn is listed for up to 50 seated. Use it for a haldi or brunch, and ask about pool access and timings.'],
-  //       ['What if it rains?', 'Shift inside. A ballroom wedding in Majorda is a safe backup, so reserve the room along with the lawn.'],
-  //       ['Which months are pleasant?', 'November to February is usually comfortable. Book early for those weekends.'],
-  //       ['Which other venues can we compare?', 'See Taj Exotica, ITC Grand Goa and Grand Hyatt Goa before you finalise your Alila Diwa Goa wedding.'],
-  //     ],
-  //     ctaTitle: 'Small and cosy, or the whole family?',
-  //     ctaText: 'Share your month and a rough guest count. We will check the Alila Diwa wedding cost and call you about your Alila Diwa Goa wedding.',
-  //   },
-  // },
+  {
+    slug: 'alila-diwa-goa',
+    citySlug: 'goa',
+    name: 'Alila Diwa Goa - A Hyatt Brand',
+    location: 'Majorda, South Goa',
+    capacity: '14 - 450 guests',
+    startingPrice: 10,
+    startingPriceGuests: 275,
+    priceIncludes: [
+      'Venue rental for one day',
+      'Ballroom, lawn and poolside spaces',
+      'Guest rooms on site (70 to 153)',
+      'On-site parking (about 30 cars)',
+    ],
+    spaces: [
+      'Ballroom (up to 275 seated)',
+      'Ballroom Lawn (up to 80 seated)',
+      'Poolside Lawn (up to 50 seated)',
+      'Small ballroom (up to 14 seated)',
+    ],
+    images: [
+      '/images/Alila%20Diwa%20Goa%20-%20A%20Hyatt%20Brand/1455a250-e5b4-4b1a-aa6e-150befb0edfe.jpg',
+      '/images/Alila%20Diwa%20Goa%20-%20A%20Hyatt%20Brand/3b433da4-5fb0-4194-803c-8dd53f158c97.jpg',
+      '/images/Alila%20Diwa%20Goa%20-%20A%20Hyatt%20Brand/4f5cb036-852f-48c1-ba92-324755ad5c2d.jpg',
+      '/images/Alila%20Diwa%20Goa%20-%20A%20Hyatt%20Brand/59ddf25a-f034-42b9-a3df-838002a09118.jpg',
+      '/images/Alila%20Diwa%20Goa%20-%20A%20Hyatt%20Brand/f34b0bce-35b4-4d4b-a87e-2bcfc3d462ff.jpg',
+      '/images/Alila%20Diwa%20Goa%20-%20A%20Hyatt%20Brand/f835124d-5cde-4309-92dc-46a3ac1d191c.jpg',
+    ],
+    meta: {
+      title: 'Alila Diwa Goa Wedding Venue, Majorda | Weddings Vibe',
+      description: 'Paddy fields, palms and a ballroom for the big evening. See how your functions could run at Alila Diwa Goa in Majorda with Weddings Vibe.',
+    },
+    schema: {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': 'https://weddingsvibe.com/#website',
+      url: 'https://weddingsvibe.com/',
+      name: 'Weddings Vibe',
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'WebPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/alila-diwa-goa#webpage',
+      url: 'https://weddingsvibe.com/wedding-venues/goa/alila-diwa-goa',
+      name: 'Alila Diwa Goa Wedding Venue, Majorda | Weddings Vibe',
+      description: 'Paddy fields, palms and a ballroom for the big evening. See how your functions could run at Alila Diwa Goa in Majorda with Weddings Vibe.',
+      isPartOf: {
+        '@id': 'https://weddingsvibe.com/#website',
+      },
+      about: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/alila-diwa-goa#venue',
+      },
+      breadcrumb: {
+        '@id': 'https://weddingsvibe.com/wedding-venues/goa/alila-diwa-goa#breadcrumb',
+      },
+      inLanguage: 'en-IN',
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/alila-diwa-goa#breadcrumb',
+      itemListElement: [
+        {
+          '@type': 'ListItem',
+          position: 1,
+          name: 'Home',
+          item: 'https://weddingsvibe.com/',
+        },
+        {
+          '@type': 'ListItem',
+          position: 2,
+          name: 'Wedding Venues',
+          item: 'https://weddingsvibe.com/wedding-venues',
+        },
+        {
+          '@type': 'ListItem',
+          position: 3,
+          name: 'Goa',
+          item: 'https://weddingsvibe.com/wedding-venues/goa',
+        },
+        {
+          '@type': 'ListItem',
+          position: 4,
+          name: 'Alila Diwa Goa Wedding Venue',
+          item: 'https://weddingsvibe.com/wedding-venues/goa/alila-diwa-goa',
+        },
+      ],
+    },
+    {
+      '@type': ['EventVenue', 'LocalBusiness'],
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/alila-diwa-goa#venue',
+      name: 'Alila Diwa Goa',
+      description: 'Alila Diwa Goa is a wedding venue in Majorda, South Goa, with poolside and ballroom lawns, a ballroom and accommodation for wedding guests.',
+      address: {
+        '@type': 'PostalAddress',
+        addressLocality: 'Majorda',
+        addressRegion: 'Goa',
+        addressCountry: 'IN',
+      },
+      maximumAttendeeCapacity: 450,
+      priceRange: 'Starting from INR 10,00,000',
+      amenityFeature: [
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Poolside Lawn',
+          value: 'Up to 50 seated guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Ballroom Lawn',
+          value: 'Up to 80 seated guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Ballroom',
+          value: 'Up to 275 seated guests',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Parking',
+          value: 'Approximately 30 cars',
+        },
+        {
+          '@type': 'LocationFeatureSpecification',
+          name: 'Wedding Guest Capacity',
+          value: 'Approximately 14 to 450 guests',
+        },
+      ],
+    },
+    {
+      '@type': 'FAQPage',
+      '@id': 'https://weddingsvibe.com/wedding-venues/goa/alila-diwa-goa#faq',
+      mainEntity: [
+        {
+          '@type': 'Question',
+          name: 'What is the Alila Diwa wedding cost?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The Weddings Vibe listing starts from Rs 10 Lakh. Rooms, meals, dates and decor can change the total cost, so request a written cost breakup.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Where is the resort?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Alila Diwa Goa is a wedding resort in Majorda, South Goa. Share the map pin with your guests and arrange airport pick-ups in advance.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Is it good for an intimate wedding in South Goa?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'Yes. The smaller lawns are suitable for close family and friends, while the resort also offers a ballroom for larger wedding functions.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Can we plan a poolside wedding in South Goa here?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The poolside lawn is listed for up to 50 seated guests. It can be considered for a haldi or brunch. Confirm pool access and event timings with the resort.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'What if it rains?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'The ballroom can serve as an indoor backup for an outdoor function. Reserve the indoor space in advance and confirm its availability with the resort.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which months are pleasant?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'November to February is usually a comfortable period for a Goa wedding. Book early if you are planning for these popular months.',
+          },
+        },
+        {
+          '@type': 'Question',
+          name: 'Which other venues can we compare?',
+          acceptedAnswer: {
+            '@type': 'Answer',
+            text: 'You can compare Taj Exotica, ITC Grand Goa and Grand Hyatt Goa before finalising your Alila Diwa Goa wedding venue.',
+          },
+        },
+      ],
+    },
+  ],
+},
+    story: {
+      title: 'Alila Diwa Goa Wedding Venue in Majorda',
+      intro: 'Wake up to green fields, have a long breakfast, then remember there is a haldi at eleven. An Alila Diwa Goa wedding moves at that easy pace. It works nicely for an intimate wedding in South Goa, and it still has a ballroom for the evening you want to dress up.',
+      facts: '14 to 450 guests · Majorda · From Rs 10 Lakh',
+      heroAlt: 'Lawn and palm trees set for a wedding at Alila Diwa Goa in Majorda',
+      functionsTitle: 'Slow mornings, dressed-up nights',
+      functionsIntro: 'At a wedding resort in Majorda, guests can wander back to their rooms between functions and come down looking fresh. Plan with that in mind. Here is how Weddings Vibe would shape your Alila Diwa Goa wedding.',
+      functions: [
+        {
+          title: 'Haldi by the pool',
+          meta: 'Poolside Lawn · up to 50 seated',
+          text: 'A poolside wedding in South Goa begins best with a small, messy haldi. Wear something you will not miss, and keep phones away from the splashes.',
+          image: '',
+          label: 'Haldi by the pool',
+          alt: 'Haldi by the pool at Alila Diwa Goa - A Hyatt Brand',
+        },
+        {
+          title: 'Mehendi on the lawn',
+          meta: 'Ballroom Lawn · up to 80 seated',
+          text: 'Low chairs, cold drinks and a sea breeze if you are lucky. Our mehendi artists can work through the family while the gossip flows.',
+          image: '',
+          label: 'Mehendi on the lawn',
+          alt: 'Mehendi on the lawn at Alila Diwa Goa - A Hyatt Brand',
+        },
+        {
+          title: 'Sangeet in the ballroom',
+          meta: 'Ballroom · up to 275 seated',
+          text: 'A ballroom wedding in Majorda keeps your stage, lights and lehengas safe from the evening damp. Send the DJ and music team your list, and mark the songs nobody is allowed to skip.',
+          image: '',
+          label: 'Sangeet in the ballroom',
+          alt: 'Sangeet in the ballroom at Alila Diwa Goa - A Hyatt Brand',
+        },
+        {
+          title: 'Pheras for the close circle',
+          meta: 'Ballroom Lawn',
+          text: 'Keep the chairs near the mandap and let the elders sit first. Your decor team can use white blooms and banana leaves for a local touch.',
+          image: '',
+          label: 'Pheras for the close circle',
+          alt: 'Pheras for the close circle at Alila Diwa Goa - A Hyatt Brand',
+        },
+      ],
+      knowTitle: 'Sort these early',
+      know: [
+        ['Guest list', 'The lawns are for smaller groups. If everyone must attend the pheras, ask about a bigger space.'],
+        ['Rooms', 'Block rooms early for the winter months, and decide who gets the ones closest to the functions.'],
+        ['Food', 'Ask for a tasting with a couple of Goan dishes. Check the resort’s rules before you explore outside catering.'],
+        ['Cars and photos', 'Parking is listed for about 30 cars, so plan shuttles. Give your photographer time for a walk near the fields.'],
+      ],
+      faqTitle: 'Your questions, answered',
+      faqs: [
+        ['What is the Alila Diwa wedding cost?', 'Our listing starts from Rs 10 Lakh. Rooms, meals, dates and decor shift the total, so get a written breakup.'],
+        ['Where is the resort?', 'It is a wedding resort in Majorda, South Goa. Share the map pin and arrange airport pick-ups in one go.'],
+        ['Is it good for an intimate wedding in South Goa?', 'Yes. The smaller lawns suit close family and friends, and nobody feels lost in a huge ground.'],
+        ['Can we plan a poolside wedding in South Goa here?', 'The poolside lawn is listed for up to 50 seated. Use it for a haldi or brunch, and ask about pool access and timings.'],
+        ['What if it rains?', 'Shift inside. A ballroom wedding in Majorda is a safe backup, so reserve the room along with the lawn.'],
+        ['Which months are pleasant?', 'November to February is usually comfortable. Book early for those weekends.'],
+        ['Which other venues can we compare?', 'See Taj Exotica, ITC Grand Goa and Grand Hyatt Goa before you finalise your Alila Diwa Goa wedding.'],
+      ],
+      ctaTitle: 'Small and cosy, or the whole family?',
+      ctaText: 'Share your month and a rough guest count. We will check the Alila Diwa wedding cost and call you about your Alila Diwa Goa wedding.',
+    },
+  },
 
 
 ];
