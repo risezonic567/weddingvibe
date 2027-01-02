@@ -2151,6 +2151,7 @@ export const venues = [
       ctaText: 'Share your dates and guest count. We will check the Resorts By The Baagh wedding cost and call you with options for your Resorts By The Baagh wedding.',
     },
   },
+  
   {
     slug: 'winsome-resort-and-spa',
     citySlug: 'jim-corbett',
